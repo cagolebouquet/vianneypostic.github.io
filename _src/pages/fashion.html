@@ -1,0 +1,215 @@
+---
+title: Fashion – Vianney Postic
+description: Menswear and the brands Vianney Postic follows.
+path: fashion.html
+---
+@@css
+.serif,h1,h2{font-family:"Literata",Georgia,"Times New Roman",serif}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{padding-bottom:1.75rem}
+nav{display:flex;gap:1.75rem;align-items:baseline}
+nav a,nav summary{color:var(--mute);text-decoration:none;cursor:pointer;list-style:none}
+nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
+.page{padding:3rem 0 2.5rem}
+h1{font-weight:600;font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 1rem}
+.lead{font-size:1.2rem;color:var(--mute);max-width:36rem;margin:0}
+.masonry{columns:3 280px;column-gap:16px;padding-bottom:5rem}
+.masonry a{display:block;margin:0 0 16px;break-inside:avoid;border-radius:4px;overflow:hidden;background:var(--rule)}
+.masonry img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.masonry a:hover img{transform:scale(1.03)}
+.fash{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:1rem 0 4rem}
+h2{font-weight:500;font-size:1.6rem;letter-spacing:-.01em;margin:0 0 1rem}
+.fash p{margin:0 0 1rem;max-width:34rem}
+.brands{margin:0;display:grid;gap:1.1rem}
+.brands dt{font-family:"Literata",Georgia,serif;font-size:1.35rem}
+.brands dd{margin:.1rem 0 0;color:var(--mute)}
+.ig-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding:2.5rem 0 1.5rem}
+.ig-head h2{margin:0}
+.lb{position:fixed;inset:0;display:none;flex-direction:column;background:rgba(12,12,13,.95);color:#F2F0EC;z-index:50}
+.lb.open{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.25rem;font-size:.9rem}
+.lb-top a{color:#F2F0EC;margin-left:auto}
+.lb button{font:inherit;color:inherit}
+.lb-close{width:40px;height:40px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.lb-stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 5rem}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:3px}
+.lb-arrow{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(242,240,236,.4);background:rgba(12,12,13,.4);cursor:pointer;display:grid;place-items:center}
+.lb-arrow:hover,.lb-close:hover{background:rgba(242,240,236,.14)}
+.lb-prev{left:1rem}
+.lb-next{right:1rem}
+.lb-thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 1.25rem 16px;scrollbar-width:thin}
+.lb-thumbs button{flex:0 0 auto;width:64px;height:64px;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;opacity:.5;cursor:pointer;background:none}
+.lb-thumbs button[aria-current="true"]{opacity:1;border-color:#F2F0EC}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:760px){
+header .wrap{gap:.9rem}nav{gap:1rem}.fash{grid-template-columns:1fr;gap:2rem}.lb-stage{padding:0 .75rem}.lb-arrow{top:auto;bottom:.5rem;transform:none;background:rgba(12,12,13,.7)}.masonry{columns:2 150px;column-gap:10px}.masonry a{margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.masonry img{transition:none}html{scroll-behavior:auto}}
+@@main
+<main><div class="wrap">
+<section class="page">
+  <h1>Fashion</h1>
+  <p class="lead">Menswear, and the brands I come back to.</p>
+</section>
+<section class="fash">
+  <div>
+    <h2>Why these brands</h2>
+    <p>I follow Japanese and Korean makers working in a minimal register, and I share what I wear on Instagram.</p>
+    <p>Why this matters to me: write two or three sentences here, in your own words.</p>
+  </div>
+  <dl class="brands">
+      <dt>Auralee</dt><dd>Your reason, one or two sentences.</dd>
+      <dt>Comoli</dt><dd>Your reason, one or two sentences.</dd>
+      <dt>Post Archive Faction</dt><dd>Your reason, one or two sentences.</dd>
+      <dt>Porter</dt><dd>Your reason, one or two sentences.</dd>
+  </dl>
+</section>
+<div class="ig-head"><h2>On Instagram</h2><a href="https://www.instagram.com/cagolebouquet/">@cagolebouquet</a></div>
+<div class="masonry" id="ig" data-gallery></div>
+</div></main>
+@@js
+<script>
+(function () {
+  var lb, img, count, thumbs, link, items = [], i = 0, opener = null, startX = 0;
+  var chev = function (d) { return '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+
+  function make() {
+    lb = document.createElement('div');
+    lb.className = 'lb';
+    lb.setAttribute('role', 'dialog');
+    lb.setAttribute('aria-modal', 'true');
+    lb.setAttribute('aria-label', 'Image viewer');
+    lb.innerHTML =
+      '<div class="lb-top"><span class="lb-count" aria-live="polite"></span>' +
+      '<a class="lb-link" target="_blank" rel="noopener" hidden>View on Instagram</a>' +
+      '<button type="button" class="lb-close" aria-label="Close">' + chev('M6 6l12 12M18 6L6 18') + '</button></div>' +
+      '<div class="lb-stage"><button type="button" class="lb-arrow lb-prev" aria-label="Previous image">' + chev('M15 18l-6-6 6-6') + '</button>' +
+      '<img alt=""><button type="button" class="lb-arrow lb-next" aria-label="Next image">' + chev('M9 6l6 6-6 6') + '</button></div>' +
+      '<div class="lb-thumbs" role="group" aria-label="Thumbnails"></div>';
+    document.body.appendChild(lb);
+    img = lb.querySelector('.lb-stage img');
+    img.addEventListener('error', function () { var t = items[i] && items[i].thumb; if (t && img.src !== t) img.src = t; });
+    count = lb.querySelector('.lb-count');
+    thumbs = lb.querySelector('.lb-thumbs');
+    link = lb.querySelector('.lb-link');
+    lb.querySelector('.lb-close').addEventListener('click', close);
+    lb.querySelector('.lb-prev').addEventListener('click', function () { show(i - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { show(i + 1); });
+    thumbs.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (b) show(+b.dataset.k);
+    });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target.classList.contains('lb-stage')) close();
+    });
+    var stage = lb.querySelector('.lb-stage');
+    stage.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(i - 1);
+      else if (e.key === 'ArrowRight') show(i + 1);
+      else if (e.key === 'Tab') {
+        var f = [].slice.call(lb.querySelectorAll('button, a:not([hidden])'));
+        var first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+  }
+
+  function show(n) {
+    i = (n + items.length) % items.length;
+    var it = items[i];
+    img.src = it.src;
+    img.alt = it.alt || '';
+    count.textContent = (i + 1) + ' / ' + items.length;
+    if (it.permalink) { link.href = it.permalink; link.hidden = false; } else { link.hidden = true; }
+    [].forEach.call(thumbs.children, function (b, k) {
+      b.setAttribute('aria-current', k === i ? 'true' : 'false');
+      if (k === i) b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    });
+    [i + 1, i - 1].forEach(function (k) { new Image().src = items[(k + items.length) % items.length].src; });
+  }
+
+  function open(list, n, from) {
+    if (!lb) make();
+    items = list;
+    opener = from;
+    thumbs.textContent = '';
+    items.forEach(function (it, k) {
+      var b = document.createElement('button');
+      var t = document.createElement('img');
+      b.type = 'button';
+      b.dataset.k = k;
+      b.setAttribute('aria-label', 'Image ' + (k + 1));
+      t.src = it.thumb;
+      t.alt = '';
+      b.appendChild(t);
+      thumbs.appendChild(b);
+    });
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    show(n);
+    lb.querySelector('.lb-close').focus();
+  }
+
+  function close() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    if (opener) opener.focus();
+  }
+
+  window.initGallery = function (box) {
+    box.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-lb]');
+      if (!a) return;
+      e.preventDefault();
+      var links = [].slice.call(box.querySelectorAll('a[data-lb]'));
+      var list = links.map(function (l) {
+        var im = l.querySelector('img');
+        return { src: l.href, thumb: im.currentSrc || im.src, alt: im.alt, permalink: l.dataset.permalink || '' };
+      });
+      open(list, links.indexOf(a), a);
+    });
+  };
+  document.querySelectorAll('[data-gallery]').forEach(window.initGallery);
+})();
+</script>
+<script>
+var FEED_URL = ''; // paste your Behold JSON feed URL here to load live posts
+var grid = document.getElementById('ig');
+var fallback = [];
+for (var n = 1; n <= 12; n++) {
+  var f = 'fashion/' + (n < 10 ? '0' : '') + n + '.jpg';
+  fallback.push({ full: f, thumb: f, n: (n < 10 ? '0' : '') + n, h: (n % 3 ? 640 : 800), link: 'https://www.instagram.com/cagolebouquet/' });
+}
+function render(list) {
+  grid.textContent = '';
+  list.forEach(function (p) {
+    var a = document.createElement('a');
+    var im = document.createElement('img');
+    a.href = p.full;
+    a.dataset.lb = '';
+    a.dataset.permalink = p.link;
+    im.src = p.thumb;
+    im.alt = '';
+    im.loading = 'lazy';
+    if (p.n) { im.width = 640; im.height = p.h; im.onerror = function () { im.onerror = null; im.src = phSrc(640, p.h, p.n); }; }
+    a.appendChild(im);
+    grid.appendChild(a);
+  });
+}
+if (FEED_URL) {
+  fetch(FEED_URL).then(function (r) { return r.json(); }).then(function (d) {
+    var list = (d.posts || []).filter(function (p) { return p.mediaType !== 'VIDEO'; }).map(function (p) {
+      var s = p.sizes || {};
+      return { full: (s.full || s.large || {}).mediaUrl || p.mediaUrl, thumb: (s.medium || s.small || {}).mediaUrl || p.mediaUrl, link: p.permalink };
+    });
+    render(list.length ? list : fallback);
+  }).catch(function () { render(fallback); });
+} else { render(fallback); }
+</script>

@@ -1,0 +1,111 @@
+---
+title: Vianney Postic – Senior Product Designer
+description: Senior product designer with 15+ years across B2B SaaS, enterprise tools and retail media. Based in Bordeaux, France.
+path: index.html
+---
+@@css
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header strong{font-weight:600;white-space:nowrap}
+nav{display:flex;gap:1.75rem}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover,nav summary:hover{color:var(--acc)}
+nav summary{color:var(--mute);cursor:pointer;list-style:none}
+.hero{display:grid;grid-template-columns:1fr 264px;gap:4rem;align-items:start;padding:4rem 0 6rem}
+h1{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.03;letter-spacing:-.025em;margin:0 0 1.25rem}
+h1 em{color:var(--acc);font-style:italic;font-weight:600}
+.statement{font-family:"Literata",Georgia,serif;font-weight:400;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.3;letter-spacing:-.012em;max-width:32rem;margin:0 0 1.75rem}
+.statement a{text-decoration-line:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.2em}
+.statement a:hover{color:var(--acc);text-decoration-thickness:2px}
+.lead{font-size:1.2rem;max-width:36rem;margin:0 0 2.25rem;color:var(--mute)}
+.lead b{color:var(--ink);font-weight:500}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.85rem 1.6rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}
+.cta span{position:relative}
+.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.cta .ar{position:relative;width:1.15em;height:1.15em;transition:transform .25s ease}
+.cta:hover,.cta:focus-visible{color:var(--btn)}
+.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+.alt{margin-left:1.75rem;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px;transition:color .25s,border-color .25s}
+.alt:hover{color:var(--acc);border-color:var(--acc)}
+.portrait{margin:.4rem 0 0}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%}
+h2{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.6rem;letter-spacing:-.01em;margin:0 0 2.5rem}
+.work{padding:0 0 5rem}
+.proj{display:grid;grid-template-columns:3.5rem 1fr 13rem;gap:1rem 2rem;align-items:baseline;padding:2.25rem 0;border-top:1px solid var(--rule)}
+.num{font-family:"Literata",Georgia,serif;font-size:1.1rem;color:var(--mute)}
+.ucs{display:flex;flex-wrap:wrap;gap:1.25rem;list-style:none;margin:1.5rem 0 0;padding:0}
+.uc{display:block;width:12rem;color:var(--ink);text-decoration:none}
+.uc .th{position:relative;display:block;aspect-ratio:4/3;padding:8px;transition:transform .3s ease}
+.uc .th .fr{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.uc .th .fr path{fill:none;stroke:color-mix(in srgb,var(--ink) 30%,var(--bg));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.uc:hover .th .fr path,.uc:focus-visible .th .fr path{stroke:var(--acc)}
+.uc .th img{display:block;width:100%;height:100%;object-fit:cover;border-radius:7px}
+.uc .ty{display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;box-sizing:border-box;border-radius:7px;padding:.9rem 1rem;background:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.uc .ty b{font:500 3.2rem/1 "Literata",Georgia,serif;letter-spacing:-.03em}
+.uc .ty i{display:flex;gap:.35rem;font-style:normal}
+.uc .ty u{width:1.1rem;height:1.1rem;border-radius:50%;background:var(--acc);opacity:.85;text-decoration:none}
+.uc .ty u:nth-child(2){opacity:.55}.uc .ty u:nth-child(3){opacity:.3}.uc .ty u:nth-child(4){background:var(--ink);opacity:.8}
+.uc .ty small{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.uc .t{display:flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.95rem;font-weight:500;transition:color .25s}
+.uc .t svg{width:.9em;height:.9em;transition:transform .25s ease}
+.uc:hover .th,.uc:focus-visible .th{transform:translateY(-3px)}
+.uc:hover .t,.uc:focus-visible .t{color:var(--acc)}
+.uc:hover .t svg,.uc:focus-visible .t svg{transform:translate(2px,-2px)}
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin:0 0 .5rem}
+.hd .role{flex-basis:100%;color:var(--mute);font-size:.8rem;line-height:1.4;font-weight:500;text-transform:uppercase;letter-spacing:.09em}
+.proj h3{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.9rem;line-height:1.1;letter-spacing:-.015em;margin:0}
+.proj p{margin:0;max-width:34rem;color:var(--mute)}
+.res{font-family:"Literata",Georgia,serif;font-size:2.2rem;line-height:1;letter-spacing:-.02em;text-align:right}
+.res .yrs{display:block;font:500 .8rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-bottom:.9rem}
+.res small{display:block;font:400 .85rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:.4rem}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:760px){
+header .wrap{gap:.9rem}nav{gap:1rem}
+.hero{grid-template-columns:1fr;gap:2.5rem;padding:3rem 0 4rem}
+.portrait{max-width:12rem;margin:0}
+.proj{grid-template-columns:2.5rem 1fr;}
+.res{grid-column:2;text-align:left}
+.alt{display:table;margin:1.25rem 0 0}
+}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
+@@main
+<main>
+<div class="wrap">
+
+<section class="hero">
+  <div class="hero-text">
+  <h1 class="rise" style="--d:0">Hello, I’m <em>Vianney.</em></h1>
+  <p class="statement rise" style="--d:1">I <a href="#work">design digital products</a>, increasingly by building them with AI. I <a href="art.html">draw</a>, and I love <a href="fashion.html">menswear</a>.</p>
+  <p class="lead rise" style="--d:2"><b>Senior product designer, 15+ years.</b> B2B SaaS, enterprise tools and retail media. Based in Bordeaux, open to full-time roles, remote or hybrid.</p>
+  <p class="rise" style="--d:3"><a class="cta" href="mailto:hello@vianneypostic.com"><svg class="ob" aria-hidden="true"><path d=""/></svg><span>Get in touch</span><svg class="ar" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 51C22 41.5 31 33 51 13.5"/><path d="M26 13.2C33 12.4 41.5 13.6 51.2 12.8C51.6 22 50.6 31 51.4 38.6"/></svg></a><a class="alt" href="https://www.linkedin.com/in/vianneypostic/">LinkedIn</a></p>
+  </div>
+  <figure class="portrait rise" style="--d:2"><img src="portrait.webp" alt="Portrait of Vianney Postic" width="720" height="720"></figure>
+</section>
+
+<section class="work" id="work">
+  <h2>Selected work</h2>
+  <article class="proj">
+    <span class="num">01</span>
+    <div><div class="hd"><h3>Kamino</h3><span class="role">Design Manager</span></div><p>Design manager on a next-generation retail media platform. Dense data, complex workflows, real money behind every decision. Details on request.</p></div>
+    <div class="res"><span class="yrs">2023–2026</span>3 years<small>in retail media</small></div>
+  </article>
+  <article class="proj">
+    <span class="num">02</span>
+    <div><div class="hd"><h3>Nfinite</h3><span class="role">Senior Product Designer</span></div><p>From local retailers to Amazon and Walmart. I led one of two product squads through the scale-up and overhauled the design system around the shift.</p><ul class="ucs"><li><a class="uc" href="work-nfinite.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>Aa</b><i><u></u><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Design system <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-nfinite-camera-angles.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>2→7</b><i><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Upload &amp; QA flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
+    <div class="res"><span class="yrs">2021–2022</span>+85%<small>US market share</small></div>
+  </article>
+  <article class="proj">
+    <span class="num">03</span>
+    <div><div class="hd"><h3>Halza</h3><span class="role">Lead Product Designer</span></div><p>A medical data app refocused as a social product. I led design through three versions, remotely, with a design system and UX methods the dev team could build on.</p></div>
+    <div class="res"><span class="yrs">2018–2021</span>0.8M → 3.8M<small>users</small></div>
+  </article>
+</section>
+
+
+
+</div>
+</main>
+@@js
+

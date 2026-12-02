@@ -4,201 +4,273 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vianney Postic – Senior Product Designer</title>
-<meta name="description" content="Senior product designer with 15+ years across B2B SaaS, enterprise tools and retail media. Based in Bordeaux.">
-<meta property="og:title" content="Vianney Postic – Senior Product Designer">
-<meta property="og:description" content="Complex platforms, shipped and measured. 15+ years across B2B SaaS, enterprise tools and retail media.">
+<meta name="description" content="Senior product designer with 15+ years across B2B SaaS, enterprise tools and retail media. Based in Bordeaux, France.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1815" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://vianneypostic.com/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F4FD8'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EV%3C/text%3E%3C/svg%3E">
+<meta property="og:site_name" content="Vianney Postic">
+<meta property="og:title" content="Vianney Postic – Senior Product Designer">
+<meta property="og:description" content="Senior product designer with 15+ years across B2B SaaS, enterprise tools and retail media. Based in Bordeaux, France.">
+<meta property="og:url" content="https://vianneypostic.com/">
+<meta property="og:image" content="https://vianneypostic.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vianney Postic, senior product designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vianneypostic.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";var h=document.documentElement;h.dataset.theme=t;})()</script>
+
 <style>
-:root{--bg:#F4F5F7;--ink:#101828;--mute:#566070;--rule:#D3D8E0;--acc:#1F4FD8;--bar:#C3CEF3;--now:#1F4FD8;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#0E1218;--ink:#E7EAF0;--mute:#9AA3B1;--rule:#252C37;--acc:#8AA4FF;--bar:#2A3550;--now:#8AA4FF}}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;padding-top:1.75rem}
+header strong a{white-space:nowrap;font-weight:600;text-decoration:none}
+:root{--bg:#F7F4EE;--ink:#1B1A18;--mute:#5E5A53;--rule:#DDD8CD;--acc:#2F5D50;--btn:#FFFFFF;--tx:70,52,28;--igc:#EFD3B4;--lic:#C9D7E8;--mail:#FFFFFF;--mailline:currentColor;--lens:rgba(255,255,255,.55);color-scheme:light}
+:root[data-theme=dark]{--bg:#1A1815;--ink:#EDE8DF;--mute:#A39C90;--rule:#37332C;--acc:#E2B567;--btn:#1A1815;--tx:235,215,180;--igc:#4F3825;--lic:#243448;--mail:#FFFFFF;--mailline:#2F2C28;--lens:rgba(0,0,0,0);color-scheme:dark}
 *{box-sizing:border-box}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(var(--tx),.03) .6px,transparent .9px),radial-gradient(rgba(var(--tx),.022) .5px,transparent .8px),radial-gradient(rgba(var(--tx),.016) 1px,transparent 1.4px),repeating-linear-gradient(0deg,rgba(var(--tx),.008) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(var(--tx),.006) 0 1px,transparent 1px 5px);background-size:7px 7px,11px 13px,23px 29px,auto,auto;background-position:0 0,3px 5px,9px 4px,0 0,0 0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.2em}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.22em;text-decoration-color:var(--rule)}
 a:hover{color:var(--acc);text-decoration-color:var(--acc)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem .75rem;z-index:5}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
-header .wrap{display:flex;justify-content:space-between;align-items:baseline;padding-top:1.5rem;padding-bottom:1.5rem}
-header strong{font-weight:600}
-nav{display:flex;gap:1.5rem}
-nav a{color:var(--mute);text-decoration:none}
-nav a:hover{color:var(--acc)}
-.hero{padding:4.5rem 0 3.5rem}
-h1{font-size:clamp(2.2rem,5.6vw,4rem);line-height:1.06;letter-spacing:-.03em;font-weight:600;margin:0 0 1.5rem;max-width:22ch}
-.lead{font-size:1.2rem;max-width:40rem;margin:0}
-.strip{margin:3.5rem 0 0}
-.strip ul{list-style:none;margin:0;padding:0;position:relative;height:5rem;border-bottom:1px solid var(--rule)}
-.strip li{position:absolute;top:0;left:var(--l);width:var(--w);height:4rem}
-.strip li::before{content:"";position:absolute;inset:0 0 auto 0;height:14px;background:var(--bar);transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*110ms)}
-.strip li.now::before{background:var(--now)}
-.strip li span{position:absolute;top:22px;left:0;font-size:.8rem;line-height:1.2;color:var(--mute);white-space:nowrap}
-.strip li.low span{top:44px}
-.years{position:relative;height:1.6rem;font-size:.8rem;color:var(--mute)}
-.years span{position:absolute;top:.35rem}
-.strip figcaption{font-size:.85rem;color:var(--mute);margin-top:.25rem}
-@keyframes grow{from{transform:scaleX(0)}}
-section{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;padding:2.75rem 0;border-top:1px solid var(--rule)}
-h2{font-size:1rem;font-weight:600;margin:0}
-.row{padding:0 0 2rem}
-.row+.row{padding-top:2rem;border-top:1px solid var(--rule)}
-.row:last-child{padding-bottom:0}
-.row h3{font-size:1.4rem;line-height:1.25;letter-spacing:-.015em;margin:.1rem 0 .6rem;font-weight:600;max-width:32ch}
-.row p{margin:0 0 .6rem;max-width:40rem}
-.meta{color:var(--mute);font-size:.92rem}
-.res{font-weight:500}
-dl{display:grid;grid-template-columns:8.5rem 1fr;gap:.7rem 1.25rem;margin:0}
-dt{color:var(--mute)}
-dd{margin:0;max-width:40rem}
-dd b{font-weight:600}
-.about p{margin:0 0 1rem;max-width:38rem}
-blockquote{margin:0 0 2rem;padding-left:1.25rem;border-left:2px solid var(--acc);max-width:38rem}
-blockquote p{margin:0 0 .5rem}
-blockquote footer{color:var(--mute);font-size:.92rem}
-.mail{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:600;letter-spacing:-.01em}
-.links{margin:1rem 0 0;color:var(--mute)}
-.foot{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);font-size:.85rem}
+nav summary::-webkit-details-marker{display:none}
+.play{position:relative}
+.sub{position:absolute;top:2rem;left:-1.1rem;display:block;min-width:9rem;padding:.25rem 0;background:var(--bg);border:1px solid var(--rule);border-radius:4px;box-shadow:0 8px 24px -10px rgba(27,26,24,.18);text-align:left;z-index:5}
+:root[data-theme=dark] .sub{box-shadow:0 8px 24px -8px rgba(0,0,0,.55)}
+.sub a{display:block;padding:.6rem 1.1rem;border-top:1px solid var(--rule)}
+.sub a:first-child{border-top:0}
+.tg{display:inline-flex;align-self:center;background:none;border:0;padding:0;color:var(--acc);cursor:pointer;transition:color .25s,transform .4s ease}
+.tg:hover{filter:brightness(1.15);transform:rotate(15deg)}
+.tg svg{display:none;width:1.45rem;height:1.45rem}
+html[data-theme=dark] .tg .m,html:not([data-theme=dark]) .tg .s{display:block}
+@media(max-width:420px){header{font-size:.9rem}nav{gap:.85rem}.tg svg{width:1.3rem;height:1.3rem}}
+.foot{padding:0 0 3rem;color:var(--mute);text-align:left}
+.foot .in{border-top:1px solid var(--rule);padding-top:4rem;display:grid;grid-template-columns:1fr auto;column-gap:2rem;align-items:center}
+.foot h2{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.6rem;letter-spacing:-.01em;margin:0 0 .6rem;color:var(--ink);grid-column:1}
+.foot h2 .arr{display:inline-flex;vertical-align:middle;margin-left:.9rem;color:var(--acc)}
+.foot h2 .arr svg{width:3rem;height:1.25rem;display:block}
+.foot p{margin:0;grid-column:1}
+.foot .icons{grid-column:2;grid-row:1/3;display:flex;justify-content:flex-end;align-items:center;gap:1rem}
+.foot small{display:block;font-size:.85rem;grid-column:1/-1;margin-top:3rem}
+@media(max-width:760px){.foot h2 .arr{margin-left:.2rem}.foot h2 .arr svg{width:1.2rem;stroke-width:6.2;transform:translateY(-.2rem) rotate(90deg)}.foot .in{grid-template-columns:1fr}.foot .icons{grid-column:1;grid-row:auto;justify-content:flex-start;margin-top:1.75rem}}
+.foot .soc{display:inline-flex;color:var(--acc);text-decoration:none}
+.foot .soc svg{width:3rem;height:3rem;transition:transform .3s ease}
+.foot .soc:hover{color:var(--acc);filter:brightness(1.15)}
+.foot .soc:hover svg{transform:rotate(-6deg) scale(1.06)}
+@media(prefers-reduced-motion:reduce){.foot .soc svg{transition:none}.foot .soc:hover svg{transform:none}}
+.bg{display:none;background:none;border:0;padding:0;margin:0;color:var(--acc);cursor:pointer;position:relative;z-index:60;align-self:center}
+.bg svg{width:2.4rem;height:2.4rem;display:block;overflow:visible}
+.bg path{transform-box:fill-box;transform-origin:center;transition:transform .4s cubic-bezier(.2,.7,.2,1),opacity .25s ease}
+html.menu-open .bg .l1{transform:translate(0,116px) rotate(37deg)}
+html.menu-open .bg .l2{opacity:0;transform:scaleX(.15)}
+html.menu-open .bg .l3{transform:translate(0,-108px) rotate(-44deg)}
+.scrim{display:none}
 @media(max-width:760px){
-section{grid-template-columns:1fr}
-dl{grid-template-columns:1fr;gap:.1rem}
-dt{margin-top:.6rem}
-.xp{grid-template-columns:1fr}
-.strip li span{display:none}
-.strip ul{height:1.5rem}
-.hero{padding-top:3rem}
+header .wrap{align-items:center}
+.bg{display:inline-flex;margin-right:-.4rem}
+.scrim{display:block;position:fixed;inset:0;z-index:40;background:rgba(27,26,24,.32);opacity:0;pointer-events:none;transition:opacity .35s ease}
+:root[data-theme=dark] .scrim{background:rgba(0,0,0,.55)}
+html.menu-open .scrim{opacity:1;pointer-events:auto}
+html.menu-open{overflow:hidden}
+header nav{position:fixed;top:0;right:0;bottom:0;z-index:50;width:min(84vw,20rem);flex-direction:column;align-items:flex-start;gap:1.5rem;padding:6rem 2rem 2.25rem;background:var(--bg);border-left:1px solid var(--rule);box-shadow:-12px 0 32px -16px rgba(27,26,24,.22);transform:translateX(105%);visibility:hidden;transition:transform .38s cubic-bezier(.2,.7,.2,1),visibility 0s .38s}
+:root[data-theme=dark] header nav{box-shadow:-12px 0 32px -12px rgba(0,0,0,.6)}
+html.menu-open header nav{transform:none;visibility:visible;transition:transform .38s cubic-bezier(.2,.7,.2,1),visibility 0s}
+header nav>a,header nav summary{font-family:"Literata",Georgia,serif;font-size:1.7rem;letter-spacing:-.01em;color:var(--ink);line-height:1.2}
+header nav .play{display:block}
+header nav .play summary{pointer-events:none}
+header nav .sub{position:static;min-width:0;padding:.5rem 0 0 .2rem;margin:0;background:none;border:0;box-shadow:none;border-radius:0}
+header nav .sub a{border:0;padding:.35rem 0;font-family:"Schibsted Grotesk",system-ui,sans-serif;font-size:1.05rem;color:var(--mute)}
+header nav .sub a:hover,header nav .sub a[aria-current]{color:var(--acc)}
+:root[data-theme=dark] header nav .sub{box-shadow:none}
+header nav .tg svg{width:2.2rem;height:2.2rem}
 }
-@media(prefers-reduced-motion:reduce){.strip li::before{animation:none}html{scroll-behavior:auto}}
+.cbtn{display:none}
+@media(max-width:760px){
+header nav>a.cbtn{display:inline-flex;position:relative;align-items:center;justify-content:center;gap:.8rem;padding:1.1rem 1.5rem;margin-top:auto;align-self:stretch;order:8;font-family:"Literata",Georgia,serif;font-size:1.7rem;font-weight:500;letter-spacing:-.01em;line-height:1.2;color:var(--ink);text-decoration:none;transition:color .25s}
+header nav>a.cbtn .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+header nav>a.cbtn .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+header nav>a.cbtn .mi{position:relative;width:2.3rem;height:2.3rem;margin:-.5rem 0;transition:transform .25s ease}
+header nav>a.cbtn span{position:relative}
+header nav>a.cbtn:hover,header nav>a.cbtn:focus-visible{color:var(--btn)}
+header nav>a.cbtn:hover .ob path,header nav>a.cbtn:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+header nav>a.cbtn:hover .mi,header nav>a.cbtn:focus-visible .mi{transform:translate(2px,-2px)}
+header nav>a.cbtn .mi .ms{fill:var(--mail)}
+header nav>a.cbtn .mi .ml{fill:var(--acc)}
+:root[data-theme=dark] header nav>a.cbtn .mi .ml{fill:var(--mailline)}
+header nav>a.cbtn .mi .mr{fill:var(--acc);transition:fill .25s}
+header nav>a.cbtn:hover .mi .mr,header nav>a.cbtn:focus-visible .mi .mr{fill:var(--btn)}
+}
+.mrow{display:contents}
+.mrow .soc{display:none}
+@media(max-width:760px){
+.mrow{display:flex;justify-content:center;align-items:center;gap:1.5rem;order:9;align-self:stretch;margin-top:1.5rem}
+.mrow .soc{display:inline-flex;color:var(--acc);text-decoration:none}
+.mrow .soc svg{width:2.6rem;height:2.6rem;translate:0 -.32rem;transition:transform .3s ease}
+.mrow .soc:hover{color:var(--acc);filter:brightness(1.15)}
+.mrow .soc:hover svg{transform:rotate(-6deg) scale(1.06)}
+}
+@media(prefers-reduced-motion:reduce){.bg path,.scrim,header nav{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.tg{transition:none}.tg:hover{transform:none}}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--acc);color:var(--btn);padding:.6rem 1rem;border-radius:6px;text-decoration:none;transition:top .15s}
+.skip:focus{top:1rem}
+.tg{position:relative}
+.tg::after,.bg::after{content:"";position:absolute;inset:-.7rem}
+.bg::after{inset:-.2rem}
+
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header strong{font-weight:600;white-space:nowrap}
+nav{display:flex;gap:1.75rem}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover,nav summary:hover{color:var(--acc)}
+nav summary{color:var(--mute);cursor:pointer;list-style:none}
+.hero{display:grid;grid-template-columns:1fr 264px;gap:4rem;align-items:start;padding:4rem 0 6rem}
+h1{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.03;letter-spacing:-.025em;margin:0 0 1.25rem}
+h1 em{color:var(--acc);font-style:italic;font-weight:600}
+.statement{font-family:"Literata",Georgia,serif;font-weight:400;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.3;letter-spacing:-.012em;max-width:32rem;margin:0 0 1.75rem}
+.statement a{text-decoration-line:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.2em}
+.statement a:hover{color:var(--acc);text-decoration-thickness:2px}
+.lead{font-size:1.2rem;max-width:36rem;margin:0 0 2.25rem;color:var(--mute)}
+.lead b{color:var(--ink);font-weight:500}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.85rem 1.6rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}
+.cta span{position:relative}
+.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.cta .ar{position:relative;width:1.15em;height:1.15em;transition:transform .25s ease}
+.cta:hover,.cta:focus-visible{color:var(--btn)}
+.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+.alt{margin-left:1.75rem;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px;transition:color .25s,border-color .25s}
+.alt:hover{color:var(--acc);border-color:var(--acc)}
+.portrait{margin:.4rem 0 0}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%}
+h2{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.6rem;letter-spacing:-.01em;margin:0 0 2.5rem}
+.work{padding:0 0 5rem}
+.proj{display:grid;grid-template-columns:3.5rem 1fr 13rem;gap:1rem 2rem;align-items:baseline;padding:2.25rem 0;border-top:1px solid var(--rule)}
+.num{font-family:"Literata",Georgia,serif;font-size:1.1rem;color:var(--mute)}
+.ucs{display:flex;flex-wrap:wrap;gap:1.25rem;list-style:none;margin:1.5rem 0 0;padding:0}
+.uc{display:block;width:12rem;color:var(--ink);text-decoration:none}
+.uc .th{position:relative;display:block;aspect-ratio:4/3;padding:8px;transition:transform .3s ease}
+.uc .th .fr{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.uc .th .fr path{fill:none;stroke:color-mix(in srgb,var(--ink) 30%,var(--bg));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.uc:hover .th .fr path,.uc:focus-visible .th .fr path{stroke:var(--acc)}
+.uc .th img{display:block;width:100%;height:100%;object-fit:cover;border-radius:7px}
+.uc .ty{display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;box-sizing:border-box;border-radius:7px;padding:.9rem 1rem;background:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.uc .ty b{font:500 3.2rem/1 "Literata",Georgia,serif;letter-spacing:-.03em}
+.uc .ty i{display:flex;gap:.35rem;font-style:normal}
+.uc .ty u{width:1.1rem;height:1.1rem;border-radius:50%;background:var(--acc);opacity:.85;text-decoration:none}
+.uc .ty u:nth-child(2){opacity:.55}.uc .ty u:nth-child(3){opacity:.3}.uc .ty u:nth-child(4){background:var(--ink);opacity:.8}
+.uc .ty small{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.uc .t{display:flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.95rem;font-weight:500;transition:color .25s}
+.uc .t svg{width:.9em;height:.9em;transition:transform .25s ease}
+.uc:hover .th,.uc:focus-visible .th{transform:translateY(-3px)}
+.uc:hover .t,.uc:focus-visible .t{color:var(--acc)}
+.uc:hover .t svg,.uc:focus-visible .t svg{transform:translate(2px,-2px)}
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin:0 0 .5rem}
+.hd .role{flex-basis:100%;color:var(--mute);font-size:.8rem;line-height:1.4;font-weight:500;text-transform:uppercase;letter-spacing:.09em}
+.proj h3{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.9rem;line-height:1.1;letter-spacing:-.015em;margin:0}
+.proj p{margin:0;max-width:34rem;color:var(--mute)}
+.res{font-family:"Literata",Georgia,serif;font-size:2.2rem;line-height:1;letter-spacing:-.02em;text-align:right}
+.res .yrs{display:block;font:500 .8rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-bottom:.9rem}
+.res small{display:block;font:400 .85rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:.4rem}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:760px){
+header .wrap{gap:.9rem}nav{gap:1rem}
+.hero{grid-template-columns:1fr;gap:2.5rem;padding:3rem 0 4rem}
+.portrait{max-width:12rem;margin:0}
+.proj{grid-template-columns:2.5rem 1fr;}
+.res{grid-column:2;text-align:left}
+.alt{display:table;margin:1.25rem 0 0}
+}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap">
-    <strong>Vianney Postic</strong>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <strong><a href="index.html">Vianney Postic</a></strong>
+    <nav aria-label="Main" id="mainnav"><a href="#work">Work</a><a class="cbtn" href="mailto:hello@vianneypostic.com"><svg class="ob" aria-hidden="true"><path d=""/></svg><svg class="mi" viewBox="0 0 512 512" fill-rule="evenodd" aria-hidden="true"><path class="ms" d="M255 40L436 212L456 472L56 464L50 210Z" fill-rule="nonzero"/><path class="ml" d="M326.0,480.0C80.8,474.5 86.5,474.7 69.7,470.4C59.4,467.8 56.8,466.8 50.3,462.5C42.6,457.5 41.7,456.6 39.1,451.1L36.5,445.5L36.5,326.2L36.5,206.9L40.0,203.9C41.9,202.3 56.1,189.6 71.6,175.7C144.0,110.6 188.0,73.4 228.4,43.2C254.1,24.0 258.8,24.0 279.5,42.6C295.0,56.6 325.6,86.7 350.4,112.5C378.3,141.6 447.0,215.7 449.6,219.5C451.0,221.6 452.0,268.0 453.6,398.5L454.2,451.5L451.6,455.3C448.4,459.9 448.4,459.8 451.6,461.0C459.8,464.1 470.4,474.2 472.4,480.8L473.1,483.0L460.8,482.9C454.0,482.8 393.4,481.5 326.0,480.0ZM433.0,453.6C433.0,453.4 415.6,437.1 394.3,417.4C353.5,379.6 337.4,364.3 312.0,339.3L296.5,324.1L285.0,331.5C270.1,341.2 264.8,343.3 254.5,343.4C241.1,343.5 233.2,339.9 210.6,323.7L202.8,318.0L196.4,323.8C137.0,377.2 55.4,451.6 55.7,452.0C56.4,452.8 433.0,454.4 433.0,453.6ZM443.6,416.2C442.6,367.4 441.0,267.4 441.0,249.2L441.0,232.9L435.2,236.1C432.1,237.8 427.9,240.5 426.0,242.0C410.9,253.6 385.3,270.0 340.5,296.9C322.9,307.5 307.9,316.7 307.2,317.4C306.2,318.4 309.6,322.3 325.2,337.6C355.5,367.2 441.8,447.9 443.4,447.9C443.8,448.0 443.9,433.9 443.6,416.2ZM126.7,372.6L194.0,311.8L187.7,307.0C176.0,298.2 144.6,276.4 101.0,247.0C77.1,230.9 56.7,217.0 55.7,216.2C54.8,215.4 53.7,215.0 53.3,215.3C52.8,215.9 51.3,351.6 51.1,418.9L51.0,441.3L55.2,437.4C57.6,435.2 89.8,406.1 126.7,372.6ZM251.7,327.9C253.2,327.4 284.4,309.9 320.8,289.2L387.2,251.5L386.6,241.8C384.5,208.2 372.7,180.7 361.0,182.3C355.8,183.0 343.1,189.1 333.5,195.5C329.0,198.5 324.5,201.0 323.4,201.0C320.6,201.0 315.5,195.3 307.0,182.7C298.6,170.4 293.7,165.5 288.3,164.1C278.8,161.6 249.7,160.3 162.1,158.4L130.7,157.7L131.3,179.6C131.7,191.7 132.0,213.7 132.0,228.5L132.1,255.5L184.5,291.0C213.4,310.5 238.2,327.0 239.8,327.7C243.2,329.2 248.0,329.3 251.7,327.9ZM232.2,308.8C230.5,307.1 230.7,303.4 232.6,301.6C235.1,299.1 257.1,299.3 259.3,301.8C261.4,304.1 261.5,306.4 259.4,308.4C257.4,310.4 234.1,310.7 232.2,308.8ZM195.4,276.5C193.9,274.2 193.9,273.8 195.4,271.5L197.0,269.0L238.9,269.0C279.6,269.0 280.7,269.1 282.5,271.0C284.0,272.6 284.2,273.6 283.4,275.8L282.5,278.5L239.8,278.8L197.1,279.0L195.4,276.5ZM121.1,196.6L120.0,150.5L122.1,148.7C124.5,146.8 119.8,146.8 214.5,149.1C254.8,150.0 278.4,151.3 286.9,153.0C289.4,153.5 300.2,155.1 310.8,156.5C355.5,162.3 376.8,172.2 386.1,191.6C390.9,201.8 397.0,228.8 397.0,240.2C397.0,242.8 397.3,245.0 397.6,245.0C399.7,245.0 437.7,222.4 437.2,221.4C433.6,215.4 334.9,111.0 303.9,80.5C265.8,43.1 260.4,38.7 253.0,39.8C247.8,40.6 195.7,81.1 154.7,116.3C117.3,148.5 56.8,203.0 57.2,204.2C57.4,204.6 71.9,214.6 89.5,226.5C120.6,247.5 121.5,248.0 121.8,245.4C122.0,243.9 121.7,221.9 121.1,196.6ZM159.7,244.2C157.3,241.5 157.2,213.0 159.6,210.6C161.9,208.2 195.1,208.2 197.0,210.6C199.2,213.2 197.1,242.7 194.5,244.6C191.3,247.0 161.8,246.6 159.7,244.2ZM228.8,234.8C226.0,232.5 225.9,230.0 228.5,227.4L230.9,225.0L286.5,225.0C340.7,225.0 342.0,225.0 344.0,227.0C346.5,229.5 346.6,232.2 344.2,234.3C341.8,236.5 231.5,236.9 228.8,234.8ZM186.4,233.4C186.7,232.5 187.0,228.9 187.0,225.4L187.0,219.0L178.0,219.0L169.0,219.0L169.0,227.0L169.0,235.0L177.4,235.0C184.1,235.0 185.9,234.7 186.4,233.4ZM429.6,159.4C426.8,156.6 427.6,153.3 431.8,150.6C437.3,147.1 467.3,131.2 469.0,130.9C473.5,130.0 477.0,134.3 475.0,138.1C474.0,140.0 435.1,161.0 432.6,161.0C431.8,161.0 430.4,160.3 429.6,159.4ZM408.2,134.8C405.1,131.7 406.9,128.6 421.1,112.5C428.9,103.7 436.1,96.1 437.1,95.6C439.6,94.4 444.0,97.3 444.0,100.3C444.0,102.3 418.4,132.7 414.6,135.2C412.9,136.4 409.5,136.1 408.2,134.8ZM388.2,114.8C387.5,114.1 387.0,112.7 387.0,111.5C387.0,107.7 396.8,72.7 398.2,71.9C400.6,70.3 403.9,71.0 405.4,73.3C406.8,75.4 406.5,77.1 401.9,94.5C399.1,105.0 396.3,114.1 395.8,114.8C394.5,116.3 389.8,116.4 388.2,114.8Z"/><path class="mr" d="M326.0,480.0C80.8,474.5 86.5,474.7 69.7,470.4C59.4,467.8 56.8,466.8 50.3,462.5C42.6,457.5 41.7,456.6 39.1,451.1L36.5,445.5L36.5,326.2L36.5,206.9L40.0,203.9C41.9,202.3 56.1,189.6 71.6,175.7C144.0,110.6 188.0,73.4 228.4,43.2C254.1,24.0 258.8,24.0 279.5,42.6C295.0,56.6 325.6,86.7 350.4,112.5C378.3,141.6 447.0,215.7 449.6,219.5C451.0,221.6 452.0,268.0 453.6,398.5L454.2,451.5L451.6,455.3C448.4,459.9 448.4,459.8 451.6,461.0C459.8,464.1 470.4,474.2 472.4,480.8L473.1,483.0L460.8,482.9C454.0,482.8 393.4,481.5 326.0,480.0ZM433.0,453.6C433.0,453.4 415.6,437.1 394.3,417.4C353.5,379.6 337.4,364.3 312.0,339.3L296.5,324.1L285.0,331.5C270.1,341.2 264.8,343.3 254.5,343.4C241.1,343.5 233.2,339.9 210.6,323.7L202.8,318.0L196.4,323.8C137.0,377.2 55.4,451.6 55.7,452.0C56.4,452.8 433.0,454.4 433.0,453.6ZM443.6,416.2C442.6,367.4 441.0,267.4 441.0,249.2L441.0,232.9L435.2,236.1C432.1,237.8 427.9,240.5 426.0,242.0C410.9,253.6 385.3,270.0 340.5,296.9C322.9,307.5 307.9,316.7 307.2,317.4C306.2,318.4 309.6,322.3 325.2,337.6C355.5,367.2 441.8,447.9 443.4,447.9C443.8,448.0 443.9,433.9 443.6,416.2ZM126.7,372.6L194.0,311.8L187.7,307.0C176.0,298.2 144.6,276.4 101.0,247.0C77.1,230.9 56.7,217.0 55.7,216.2C54.8,215.4 53.7,215.0 53.3,215.3C52.8,215.9 51.3,351.6 51.1,418.9L51.0,441.3L55.2,437.4C57.6,435.2 89.8,406.1 126.7,372.6ZM251.7,327.9C253.2,327.4 284.4,309.9 320.8,289.2L387.2,251.5L386.6,241.8C384.5,208.2 372.7,180.7 361.0,182.3C355.8,183.0 343.1,189.1 333.5,195.5C329.0,198.5 324.5,201.0 323.4,201.0C320.6,201.0 315.5,195.3 307.0,182.7C298.6,170.4 293.7,165.5 288.3,164.1C278.8,161.6 249.7,160.3 162.1,158.4L130.7,157.7L131.3,179.6C131.7,191.7 132.0,213.7 132.0,228.5L132.1,255.5L184.5,291.0C213.4,310.5 238.2,327.0 239.8,327.7C243.2,329.2 248.0,329.3 251.7,327.9ZM232.2,308.8C230.5,307.1 230.7,303.4 232.6,301.6C235.1,299.1 257.1,299.3 259.3,301.8C261.4,304.1 261.5,306.4 259.4,308.4C257.4,310.4 234.1,310.7 232.2,308.8ZM195.4,276.5C193.9,274.2 193.9,273.8 195.4,271.5L197.0,269.0L238.9,269.0C279.6,269.0 280.7,269.1 282.5,271.0C284.0,272.6 284.2,273.6 283.4,275.8L282.5,278.5L239.8,278.8L197.1,279.0L195.4,276.5ZM121.1,196.6L120.0,150.5L122.1,148.7C124.5,146.8 119.8,146.8 214.5,149.1C254.8,150.0 278.4,151.3 286.9,153.0C289.4,153.5 300.2,155.1 310.8,156.5C355.5,162.3 376.8,172.2 386.1,191.6C390.9,201.8 397.0,228.8 397.0,240.2C397.0,242.8 397.3,245.0 397.6,245.0C399.7,245.0 437.7,222.4 437.2,221.4C433.6,215.4 334.9,111.0 303.9,80.5C265.8,43.1 260.4,38.7 253.0,39.8C247.8,40.6 195.7,81.1 154.7,116.3C117.3,148.5 56.8,203.0 57.2,204.2C57.4,204.6 71.9,214.6 89.5,226.5C120.6,247.5 121.5,248.0 121.8,245.4C122.0,243.9 121.7,221.9 121.1,196.6ZM159.7,244.2C157.3,241.5 157.2,213.0 159.6,210.6C161.9,208.2 195.1,208.2 197.0,210.6C199.2,213.2 197.1,242.7 194.5,244.6C191.3,247.0 161.8,246.6 159.7,244.2ZM228.8,234.8C226.0,232.5 225.9,230.0 228.5,227.4L230.9,225.0L286.5,225.0C340.7,225.0 342.0,225.0 344.0,227.0C346.5,229.5 346.6,232.2 344.2,234.3C341.8,236.5 231.5,236.9 228.8,234.8ZM186.4,233.4C186.7,232.5 187.0,228.9 187.0,225.4L187.0,219.0L178.0,219.0L169.0,219.0L169.0,227.0L169.0,235.0L177.4,235.0C184.1,235.0 185.9,234.7 186.4,233.4ZM429.6,159.4C426.8,156.6 427.6,153.3 431.8,150.6C437.3,147.1 467.3,131.2 469.0,130.9C473.5,130.0 477.0,134.3 475.0,138.1C474.0,140.0 435.1,161.0 432.6,161.0C431.8,161.0 430.4,160.3 429.6,159.4ZM408.2,134.8C405.1,131.7 406.9,128.6 421.1,112.5C428.9,103.7 436.1,96.1 437.1,95.6C439.6,94.4 444.0,97.3 444.0,100.3C444.0,102.3 418.4,132.7 414.6,135.2C412.9,136.4 409.5,136.1 408.2,134.8ZM388.2,114.8C387.5,114.1 387.0,112.7 387.0,111.5C387.0,107.7 396.8,72.7 398.2,71.9C400.6,70.3 403.9,71.0 405.4,73.3C406.8,75.4 406.5,77.1 401.9,94.5C399.1,105.0 396.3,114.1 395.8,114.8C394.5,116.3 389.8,116.4 388.2,114.8Z" clip-path="url(#cRays)"/></svg><span>Contact</span></a><div class="mrow"><a class="soc" href="https://www.linkedin.com/in/vianneypostic/" aria-label="LinkedIn"><svg viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(240 480) scale(1.1) translate(-240 -480)"><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216Z" style="fill:var(--lic)" stroke="none"/><path d="M415 172C423 160 429 149 436 137"/><path d="M432 193C444 188 458 183 470 178"/><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216"/><path d="M126 300C120 360 118 410 124 452C131 479 160 483 200 481C260 485 330 479 372 479" stroke-width="10"/><path d="M300 481C360 491 410 491 447 484C420 475 390 473 360 474Z" fill="currentColor" stroke-width="5"/><g transform="translate(0 10)"><path d="M178 259C186 258 192 264 191 272C189 279 181 281 175 277C170 272 171 261 178 259Z" fill="currentColor" stroke-width="7"/><path d="M179 305C181 338 177 368 180 400" stroke-width="18"/><path d="M225 400C227 368 223 338 226 304" stroke-width="18"/><path d="M227 332C245 297 300 294 316 326C328 350 323 378 325 402" stroke-width="18"/></g></g></svg></a><button class="tg" id="tg" type="button" aria-label="Switch to light theme" title="Switch theme"><svg class="m" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" fill-rule="evenodd"><path d="M278.6,491.4C276.5,489.4 276.6,486.7 278.7,482.7C279.8,480.6 280.4,477.0 280.4,472.4C280.5,462.7 276.8,455.4 268.7,449.2C262.6,444.6 261.5,441.6 264.7,438.5C266.5,436.7 267.6,436.8 277.4,439.5C288.4,442.6 299.7,438.4 307.0,428.5C314.4,418.5 322.1,422.3 317.4,433.5C312.7,444.9 317.2,459.2 328.0,467.3C333.4,471.3 334.4,474.4 331.3,477.5C329.5,479.3 328.4,479.2 318.5,476.4C307.5,473.3 296.4,477.6 288.7,487.9C284.7,493.4 281.6,494.4 278.6,491.4ZM303.0,465.5C310.3,464.1 310.1,464.4 307.9,459.5C306.9,457.1 305.7,453.1 305.4,450.6C305.0,448.1 304.6,446.0 304.6,446.0C304.5,446.0 302.5,446.9 300.2,448.0C297.9,449.1 294.0,450.3 291.5,450.7C286.4,451.3 286.4,451.4 288.5,456.4C289.3,458.3 290.5,462.2 291.1,465.0L292.2,470.0L295.8,468.1C297.8,467.1 301.1,465.9 303.0,465.5ZM295.0,407.0C222.9,398.2 161.4,352.4 135.5,288.3C97.3,193.9 138.4,85.9 230.0,40.0C270.8,19.5 320.5,12.4 325.4,26.2C327.1,31.2 324.6,36.0 314.9,46.6C288.5,75.2 273.0,98.9 261.2,128.6C233.6,197.9 251.2,266.1 304.5,296.2C327.1,309.0 350.5,313.7 386.4,312.7C420.6,311.7 435.1,308.1 457.2,295.2C478.4,282.9 486.8,282.9 485.8,295.3C483.8,319.4 442.5,362.9 400.0,385.7C368.0,402.9 328.0,411.0 295.0,407.0ZM345.2,394.1C390.2,385.1 433.8,357.1 462.5,318.5C468.6,310.3 474.5,300.2 473.7,299.3C473.3,299.0 468.5,301.3 463.0,304.5C417.9,330.2 360.9,336.1 312.3,319.9C256.3,301.3 222.7,247.6 229.0,186.5C233.6,141.2 256.9,95.7 300.8,46.1C307.8,38.2 313.7,31.3 313.9,30.7C314.6,28.9 292.3,30.7 280.8,33.4C207.3,50.4 151.4,106.0 136.2,177.0C113.6,282.5 186.1,382.2 295.3,396.0C307.2,397.5 333.0,396.5 345.2,394.1ZM276.7,370.9C253.1,367.5 228.2,351.0 214.6,329.8C210.7,323.7 210.3,321.4 212.3,318.6C215.0,314.9 219.1,316.9 224.3,324.5C238.1,344.6 257.5,356.8 281.0,360.1C291.4,361.6 294.8,365.2 290.0,370.0C287.9,372.1 286.0,372.3 276.7,370.9ZM40.8,317.9C38.6,316.6 38.5,313.4 40.6,308.4C45.5,296.8 40.9,282.4 29.9,274.5C20.4,267.7 24.7,260.1 35.5,264.6C47.3,269.5 64.6,263.2 70.6,251.8C71.8,249.5 72.8,249.0 75.5,249.0C80.6,249.0 81.9,252.3 79.4,258.7C74.6,271.1 78.5,284.6 89.3,292.8C95.5,297.5 96.5,300.3 93.2,303.3C90.9,305.4 88.8,305.4 85.2,303.6C74.2,298.0 59.1,302.4 50.6,313.8C46.6,319.1 44.4,320.0 40.8,317.9ZM58.4,293.5C60.3,292.7 64.2,291.5 66.9,290.9L71.8,289.9L70.0,286.2C69.0,284.2 67.9,280.9 67.5,279.0C66.1,271.7 66.6,272.0 60.2,274.6C57.1,275.9 53.0,277.0 51.2,277.0C49.5,277.0 48.0,277.1 48.0,277.2C48.0,277.4 49.1,280.2 50.5,283.5C51.8,286.8 53.0,290.7 53.0,292.2C53.0,295.4 53.5,295.5 58.4,293.5ZM412.5,257.0C411.5,255.9 411.0,254.3 411.3,253.3C411.7,252.3 413.1,248.3 414.4,244.5C420.5,227.7 416.1,214.6 398.8,197.9C390.7,190.1 389.6,187.6 392.7,184.5C394.6,182.6 396.7,182.8 405.5,186.0C414.8,189.4 428.3,188.6 437.3,184.2C444.5,180.6 450.9,175.0 455.6,168.0C457.7,164.8 459.3,163.4 461.3,163.2C467.4,162.5 468.2,166.1 464.1,177.0C457.4,195.0 465.8,217.5 483.2,227.9C487.4,230.4 488.4,234.5 485.4,237.4C483.3,239.5 482.4,239.4 474.9,236.3C469.7,234.1 466.9,233.6 460.0,233.6C447.6,233.5 440.8,236.9 428.2,249.5C418.2,259.5 415.8,260.7 412.5,257.0ZM434.5,228.9C441.1,225.4 449.3,223.0 454.6,223.0C460.2,223.0 460.5,222.3 457.0,215.9C453.6,209.5 451.0,200.3 451.0,194.3C451.0,189.3 450.9,189.3 445.6,192.4C439.8,195.7 428.7,199.0 422.9,199.0C420.2,199.0 418.0,199.1 418.0,199.3C418.0,199.5 419.5,202.7 421.4,206.4C424.9,213.3 426.3,218.3 427.5,227.3C427.9,230.0 428.4,232.0 428.8,231.8C429.2,231.6 431.8,230.3 434.5,228.9Z"/></svg><svg class="s" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" fill-rule="evenodd"><path d="M235.3,510.9C233.6,510.4 231.0,508.6 229.6,506.9C226.4,503.1 226.3,501.5 228.9,470.0C230.0,457.1 231.4,436.6 232.0,424.5C233.3,399.3 233.3,399.2 236.0,395.7C241.3,389.0 253.1,390.9 256.4,399.0C257.7,402.4 257.8,405.5 257.0,422.2C254.9,462.5 251.6,501.0 249.8,504.7C247.2,509.9 241.1,512.5 235.3,510.9ZM173.3,439.4C164.1,434.8 164.5,426.8 174.8,410.4C179.1,403.4 185.6,401.2 191.9,404.4C199.6,408.4 200.0,415.9 193.2,428.0C186.4,440.1 181.0,443.2 173.3,439.4ZM319.9,436.6C315.7,434.2 305.5,415.5 305.6,410.5C305.7,405.0 308.3,401.4 313.5,399.4C322.1,396.2 326.5,399.6 334.9,416.2C339.7,425.7 339.6,430.2 334.5,435.0C331.4,437.9 323.7,438.7 319.9,436.6ZM418.5,435.3C410.2,433.2 356.9,386.4 353.3,378.1C350.6,371.9 353.6,365.2 360.2,362.5C367.0,359.8 369.0,360.9 384.6,376.0C392.3,383.5 406.0,395.4 414.9,402.4C434.2,417.7 436.0,420.3 432.6,428.3C430.5,433.5 424.0,436.7 418.5,435.3ZM89.9,428.7C84.2,424.9 82.5,418.8 85.4,413.2C86.2,411.7 92.8,405.1 100.2,398.5C107.5,391.9 120.1,380.3 128.2,372.7C137.2,364.3 144.1,358.5 146.0,358.0C156.3,355.1 164.7,367.2 159.0,376.5C156.2,381.1 106.9,426.8 101.7,429.7C98.3,431.6 93.6,431.2 89.9,428.7ZM238.0,373.5C237.2,373.3 233.1,372.6 229.0,372.0C158.8,360.6 125.0,277.6 163.9,211.6C182.8,179.5 231.2,156.2 280.5,155.6L291.6,155.5L300.0,159.7C316.9,168.1 334.7,187.1 344.9,207.6C376.7,271.2 341.2,353.4 274.5,370.6C265.3,373.0 243.1,374.8 238.0,373.5ZM264.5,347.5C295.6,340.9 319.5,316.5 329.2,281.2C332.2,270.6 332.4,246.8 329.6,236.5C324.2,216.2 307.9,192.7 292.9,183.7L286.5,179.8L277.0,180.4C256.9,181.6 232.7,187.6 217.8,195.1C189.0,209.5 172.8,236.3 172.7,270.0C172.6,286.4 174.1,293.2 181.0,307.6C195.8,338.4 230.1,354.7 264.5,347.5ZM410.8,338.7C397.8,332.4 394.5,328.1 397.0,320.5C400.1,311.0 407.9,309.7 421.6,316.4C432.4,321.6 434.1,323.5 434.8,329.9C435.2,334.4 434.9,335.1 431.8,338.5C426.7,344.1 422.0,344.2 410.8,338.7ZM80.9,334.5C77.3,332.5 74.6,326.7 75.4,322.2C76.3,316.6 80.3,313.5 92.4,309.0C105.1,304.1 109.5,304.5 113.7,310.9C119.6,319.7 115.2,326.8 100.2,332.5C90.2,336.2 85.1,336.8 80.9,334.5ZM16.9,274.6C10.2,270.8 9.4,260.8 15.3,255.3C20.0,251.1 26.1,250.5 67.5,250.5C97.2,250.5 100.8,250.7 103.7,252.3C110.9,256.2 112.3,265.9 106.5,271.7L103.0,275.2L80.8,274.8C68.5,274.7 49.7,274.8 39.0,275.3C22.6,275.9 19.1,275.8 16.9,274.6ZM459.0,272.0C446.1,270.5 428.6,268.9 420.2,268.5C406.0,267.8 404.7,267.6 402.0,265.3C396.1,260.4 396.3,251.5 402.3,246.4L405.5,243.7L423.5,244.3C440.7,244.8 483.5,249.1 491.2,251.1C501.4,253.7 503.3,268.7 494.0,273.5C490.3,275.4 487.3,275.3 459.0,272.0ZM83.5,205.4C70.5,200.0 67.0,197.1 66.3,190.9C65.5,183.1 72.9,175.8 79.9,177.5C86.9,179.1 104.7,187.3 107.2,190.1C111.5,194.7 111.2,202.0 106.6,206.6C101.8,211.4 97.5,211.2 83.5,205.4ZM400.3,206.0C392.8,201.4 392.8,190.5 400.4,185.5C403.8,183.3 428.9,175.0 432.3,175.0C441.6,175.0 447.1,185.5 442.0,193.7C439.6,197.6 439.5,197.7 422.9,203.4C407.6,208.5 404.9,208.9 400.3,206.0ZM135.0,155.6C133.6,154.8 131.0,152.1 129.1,149.5C124.4,143.0 109.1,127.6 92.6,113.0C77.3,99.4 75.0,96.1 76.9,90.0C79.2,82.3 88.5,78.5 94.8,82.6C107.8,91.0 147.7,130.8 152.1,139.8C157.4,150.5 145.6,161.3 135.0,155.6ZM363.4,151.0C359.3,149.4 356.0,144.2 356.0,139.3C356.0,135.0 356.4,134.4 364.2,126.3C373.1,117.2 409.8,84.3 413.4,82.3C420.9,78.0 431.0,84.1 431.0,93.0C431.0,98.3 428.6,101.2 412.3,115.5C403.6,123.2 391.7,134.0 385.9,139.7C373.4,151.8 369.8,153.6 363.4,151.0ZM182.2,117.7C179.0,115.9 177.9,113.9 172.3,100.5C166.2,85.9 165.9,84.8 167.1,80.5C168.5,75.6 173.2,72.0 178.3,72.0C186.1,72.0 188.0,74.2 194.9,90.3C201.5,106.1 201.8,107.5 199.4,112.6C196.6,118.4 188.0,120.9 182.2,117.7ZM317.2,110.0C313.3,107.6 310.6,101.9 311.4,97.9C312.1,94.2 322.5,76.2 325.9,72.7C333.4,65.0 346.0,70.6 346.0,81.7C346.0,86.9 334.9,106.5 330.1,109.7C325.9,112.5 321.5,112.6 317.2,110.0ZM241.3,105.0C234.2,100.7 233.9,97.3 237.5,54.5C241.8,4.2 243.5,-0.9 255.8,0.3C265.4,1.3 267.7,6.7 265.6,23.2C263.4,40.8 262.1,55.6 260.6,78.6C259.1,100.7 258.6,102.5 252.5,105.4C248.1,107.5 245.2,107.4 241.3,105.0Z"/></svg></button><a class="soc" href="https://www.instagram.com/cagolebouquet/" aria-label="Instagram"><svg viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(240 480) scale(1.1) translate(-240 -480)"><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216Z" style="fill:var(--igc)" stroke="none"/><path d="M389 168C387 156 385 143 383 130"/><path d="M409 169C413 156 418 143 424 130"/><path d="M425 181C436 173 445 164 455 156"/><path d="M433 198C447 197 461 194 474 191"/><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216"/><path d="M126 300C120 360 118 410 124 452C131 479 160 483 200 481C260 485 330 479 372 479" stroke-width="10"/><path d="M300 481C360 491 410 491 447 484C420 475 390 473 360 474Z" fill="currentColor" stroke-width="5"/><path d="M255 282C292 279 320 308 318 344C316 380 288 405 254 403C220 401 192 375 194 340C196 304 222 284 255 282Z" style="fill:var(--lens)"/><path d="M349 238C358 236 365 243 364 252C362 260 353 263 346 258C341 252 342 241 349 238Z" fill="currentColor" stroke-width="7"/></g></svg></a></div></nav><button class="bg" id="bg" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="l1" d="M70 150C150 139 260 157 330 146C380 141 420 151 444 147"/><path class="l2" d="M96 263C150 271 230 253 300 263C350 270 385 259 410 265"/><path class="l3" d="M74 374C140 365 250 381 320 370C380 361 428 377 442 372"/></svg></button>
   </div>
-</header>
-
-<main>
+<div class="scrim" id="scrim"></div></header>
+<main id="main">
 <div class="wrap">
 
-<div class="hero">
-  <h1>Complex platforms, designed to ship and built to scale.</h1>
-  <p class="lead">I’m a senior product designer with 15+ years across B2B SaaS, enterprise tools and consumer apps. The last three years went into a retail media platform. I’m based in Bordeaux and used to distributed teams.</p>
+<section class="hero">
+  <div class="hero-text">
+  <h1 class="rise" style="--d:0">Hello, I’m <em>Vianney.</em></h1>
+  <p class="statement rise" style="--d:1">I <a href="#work">design digital products</a>, increasingly by building them with AI. I draw, and I love menswear.</p>
+  <p class="lead rise" style="--d:2"><b>Senior product designer, 15+ years.</b> B2B SaaS, enterprise tools and retail media. Based in Bordeaux, open to full-time roles, remote or hybrid.</p>
+  <p class="rise" style="--d:3"><a class="cta" href="mailto:hello@vianneypostic.com"><svg class="ob" aria-hidden="true"><path d=""/></svg><span>Get in touch</span><svg class="ar" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 51C22 41.5 31 33 51 13.5"/><path d="M26 13.2C33 12.4 41.5 13.6 51.2 12.8C51.6 22 50.6 31 51.4 38.6"/></svg></a><a class="alt" href="https://www.linkedin.com/in/vianneypostic/">LinkedIn</a></p>
+  </div>
+  <figure class="portrait rise" style="--d:2"><img src="portrait.webp" alt="Portrait of Vianney Postic" width="720" height="720"></figure>
+</section>
 
-  <figure class="strip">
-    <ul aria-hidden="true">
-      <li style="--l:2.9%;--w:7.9%;--i:0"><span>PROVA</span></li>
-      <li class="low" style="--l:11.3%;--w:5%;--i:1"><span>La Poste</span></li>
-      <li style="--l:16.7%;--w:7.5%;--i:2"><span>Sculpteo</span></li>
-      <li style="--l:25.8%;--w:27.5%;--i:3"><span>Halza</span></li>
-      <li style="--l:56.3%;--w:16.3%;--i:4"><span>Nfinite</span></li>
-      <li class="now" style="--l:72.9%;--w:26.3%;--i:5"><span>Kamino</span></li>
-    </ul>
-    <div class="years" aria-hidden="true">
-      <span style="left:0">2015</span>
-      <span style="left:41.7%">2020</span>
-      <span style="right:0">2026</span>
-    </div>
-    <figcaption>Main roles since 2015, to scale. Freelance consulting since 2010.</figcaption>
-  </figure>
-</div>
-
-<section id="work">
+<section class="work" id="work">
   <h2>Selected work</h2>
-  <div>
-    <article class="row">
-      <p class="meta">Nfinite, Senior Product Designer, 2021–2023</p>
-      <h3>Taking a B2B SaaS from local retailers to Amazon and Walmart</h3>
-      <p>I led one of two product squads through the scale-up that followed a $150M Series B, under demanding OKRs. I completely overhauled the design system and led two projects from ideation to dev implementation, in three four-week sprints.</p>
-      <p class="res">+600% customer acquisition and revenue in 2022. 89% average user satisfaction in internal tests.</p>
-      <p class="meta">Figma, Protopie, ZeroHeight, Amplitude</p>
-    </article>
-    <article class="row">
-      <p class="meta">Halza, Lead Product Designer, 2018–2021</p>
-      <h3>Refocusing a medical data app as a social product</h3>
-      <p>Contracted to overhaul the app, I led its design through three versions from Singapore, remotely. I redesigned how user data is managed and entered, built the working relationship with the dev team on Xamarin, and put a design system and UX methods in place.</p>
-      <p class="res">0.8M to 3.8M users. +78% customer acquisition.</p>
-      <p class="meta">Figma, Protopie, Trello, atomic design</p>
-    </article>
-    <article class="row">
-      <p class="meta">Sculpteo, Senior Product Designer, 2017</p>
-      <h3>A rewards experience and a better buying journey for Europe’s B2B 3D printing leader</h3>
-      <p>I redesigned the buying and delivery journey and introduced a subscription-based rewards experience for premium users. I ran four months of user testing, built a standing pool of test users, and introduced the dev team to sprints and epics.</p>
-      <p class="res">+73% average basket. +17% conversion into premium or rewards.</p>
-      <p class="meta">Figma, Hotjar, Google Analytics</p>
-    </article>
-  </div>
+  <article class="proj">
+    <span class="num">01</span>
+    <div><div class="hd"><h3>Kamino</h3><span class="role">Design Manager</span></div><p>Design manager on a next-generation retail media platform. Dense data, complex workflows, real money behind every decision. Details on request.</p></div>
+    <div class="res"><span class="yrs">2023–2026</span>3 years<small>in retail media</small></div>
+  </article>
+  <article class="proj">
+    <span class="num">02</span>
+    <div><div class="hd"><h3>Nfinite</h3><span class="role">Senior Product Designer</span></div><p>From local retailers to Amazon and Walmart. I led one of two product squads through the scale-up and overhauled the design system around the shift.</p><ul class="ucs"><li><a class="uc" href="work-nfinite.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>Aa</b><i><u></u><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Design system <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-nfinite-camera-angles.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>2→7</b><i><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Upload &amp; QA flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
+    <div class="res"><span class="yrs">2021–2022</span>+85%<small>US market share</small></div>
+  </article>
+  <article class="proj">
+    <span class="num">03</span>
+    <div><div class="hd"><h3>Halza</h3><span class="role">Lead Product Designer</span></div><p>A medical data app refocused as a social product. I led design through three versions, remotely, with a design system and UX methods the dev team could build on.</p></div>
+    <div class="res"><span class="yrs">2018–2021</span>0.8M → 3.8M<small>users</small></div>
+  </article>
 </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <dl class="xp">
-    <dt>2023–2026</dt><dd><b>Kamino</b>, Lead Product Designer. Led product design on a next-generation retail media platform.</dd>
-    <dt>2021–2023</dt><dd><b>Nfinite</b>, Senior Product Designer. Virtual product photography, B2B SaaS.</dd>
-    <dt>2018–2021</dt><dd><b>Halza</b>, Lead Product Designer. Remote, Singapore.</dd>
-    <dt>2017</dt><dd><b>Sculpteo</b>, Senior Product Designer. Freelance, 11 months.</dd>
-    <dt>2016</dt><dd><b>La Poste Groupe</b>, Senior Product Designer. m@vieRH, internal management processes, 8 months. 95% user satisfaction in internal tests.</dd>
-    <dt>2015–2016</dt><dd><b>PROVA</b>, Senior Product Designer. Freelance. Website redesign for the world leader in vanilla and cocoa aroma extraction. +43% customer retention.</dd>
-    <dt>2013–2021</dt><dd><b>Bonnegueule</b>, Product consultant. Eight years, on and off, advising France’s leading men’s fashion blog (now a brand) on identity, website UI and editorial.</dd>
-    <dt>2010–now</dt><dd><b>Freelance</b>, Product consultant. Clients include HSBC, Armani, ApprendreLaPhoto and Propal (Journal du CNRS website).</dd>
-  </dl>
-</section>
 
-<section id="about" class="about">
-  <h2>About</h2>
-  <div>
-    <p>I get brought in when a product needs structure: a design system that doesn’t exist yet, a working rhythm between design and dev, a user journey that leaks.</p>
-    <p>I audit fast, prototype to test interaction models early, make trade-offs explicit, ship in short cycles, then measure. AI is part of my daily workflow, and I know where it speeds things up and where it doesn’t.</p>
-    <dl style="margin-top:2rem">
-      <dt>Design</dt><dd>Figma, Sketch, Adobe Creative Suite, Protopie, ZeroHeight, atomic design</dd>
-      <dt>Research</dt><dd>User interviews, card sorting, personas, experience maps, heuristic evaluation, double diamond, future workshops, PICTIVE</dd>
-      <dt>Analytics</dt><dd>Amplitude, MixPanel, Pendo, Hotjar, Google Analytics</dd>
-      <dt>Delivery</dt><dd>Scrum, Jira, Confluence, Trello</dd>
-      <dt>AI and code</dt><dd>Claude, Cursor, Subframe. HTML/CSS and React at a working level.</dd>
-      <dt>Languages</dt><dd>French and English, native or fluent. Spanish and Italian, basic.</dd>
-      <dt>Education</dt><dd>Rubika, Master 1 in Game Design, 2010. Lycée Henri IV, École des Chartes preparatory class, 2006.</dd>
-    </dl>
-  </div>
-</section>
-
-<section id="clients">
-  <h2>What clients say</h2>
-  <div>
-    <blockquote>
-      <p>“Vianney was very listening-forward and was able to suggest and tailor his solutions until we got the final product, now available on all appstores. His integration in particular with our dev team was flawless.”</p>
-      <footer>Richard Nijkerk, CEO, Halza</footer>
-    </blockquote>
-    <blockquote>
-      <p>“Not only was he able to deliver on-time with excellent specs but he went above and beyond to suggest new functionalities in our 3D printing app to match the new features. Our average buying basket saw a boom thanks to his intervention.”</p>
-      <footer>Nicolas Mathian, Sculpteo</footer>
-    </blockquote>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <div>
-    <a class="mail" href="mailto:vianney.postic@gmail.com">vianney.postic@gmail.com</a>
-    <p class="links"><a href="https://www.linkedin.com/in/vianneypostic/">LinkedIn</a>. Portfolio and case studies on request.</p>
-  </div>
-</section>
 
 </div>
 </main>
+<footer class="foot" id="contact"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="cRays"><path d="M385 20L512 20L512 180L440 170L400 125L385 100Z"/></clipPath></defs></svg><div class="wrap"><div class="in"><h2>Let’s connect<span class="arr" aria-hidden="true"><svg viewBox="0 0 96 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22C26 18 48 24 84 19"/><path d="M70 6C76 11 82 15 88 19C82 24 76 29 69 34"/></svg></span></h2><p>Get in touch for opportunities, or just to say hi.</p><div class="icons"><a class="soc" href="mailto:hello@vianneypostic.com" aria-label="Email"><svg viewBox="0 0 512 512" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M255 40L436 212L456 472L56 464L50 210Z" fill-rule="nonzero" style="fill:var(--mail)" stroke="none"/><path d="M326.0,480.0C80.8,474.5 86.5,474.7 69.7,470.4C59.4,467.8 56.8,466.8 50.3,462.5C42.6,457.5 41.7,456.6 39.1,451.1L36.5,445.5L36.5,326.2L36.5,206.9L40.0,203.9C41.9,202.3 56.1,189.6 71.6,175.7C144.0,110.6 188.0,73.4 228.4,43.2C254.1,24.0 258.8,24.0 279.5,42.6C295.0,56.6 325.6,86.7 350.4,112.5C378.3,141.6 447.0,215.7 449.6,219.5C451.0,221.6 452.0,268.0 453.6,398.5L454.2,451.5L451.6,455.3C448.4,459.9 448.4,459.8 451.6,461.0C459.8,464.1 470.4,474.2 472.4,480.8L473.1,483.0L460.8,482.9C454.0,482.8 393.4,481.5 326.0,480.0ZM433.0,453.6C433.0,453.4 415.6,437.1 394.3,417.4C353.5,379.6 337.4,364.3 312.0,339.3L296.5,324.1L285.0,331.5C270.1,341.2 264.8,343.3 254.5,343.4C241.1,343.5 233.2,339.9 210.6,323.7L202.8,318.0L196.4,323.8C137.0,377.2 55.4,451.6 55.7,452.0C56.4,452.8 433.0,454.4 433.0,453.6ZM443.6,416.2C442.6,367.4 441.0,267.4 441.0,249.2L441.0,232.9L435.2,236.1C432.1,237.8 427.9,240.5 426.0,242.0C410.9,253.6 385.3,270.0 340.5,296.9C322.9,307.5 307.9,316.7 307.2,317.4C306.2,318.4 309.6,322.3 325.2,337.6C355.5,367.2 441.8,447.9 443.4,447.9C443.8,448.0 443.9,433.9 443.6,416.2ZM126.7,372.6L194.0,311.8L187.7,307.0C176.0,298.2 144.6,276.4 101.0,247.0C77.1,230.9 56.7,217.0 55.7,216.2C54.8,215.4 53.7,215.0 53.3,215.3C52.8,215.9 51.3,351.6 51.1,418.9L51.0,441.3L55.2,437.4C57.6,435.2 89.8,406.1 126.7,372.6ZM251.7,327.9C253.2,327.4 284.4,309.9 320.8,289.2L387.2,251.5L386.6,241.8C384.5,208.2 372.7,180.7 361.0,182.3C355.8,183.0 343.1,189.1 333.5,195.5C329.0,198.5 324.5,201.0 323.4,201.0C320.6,201.0 315.5,195.3 307.0,182.7C298.6,170.4 293.7,165.5 288.3,164.1C278.8,161.6 249.7,160.3 162.1,158.4L130.7,157.7L131.3,179.6C131.7,191.7 132.0,213.7 132.0,228.5L132.1,255.5L184.5,291.0C213.4,310.5 238.2,327.0 239.8,327.7C243.2,329.2 248.0,329.3 251.7,327.9ZM232.2,308.8C230.5,307.1 230.7,303.4 232.6,301.6C235.1,299.1 257.1,299.3 259.3,301.8C261.4,304.1 261.5,306.4 259.4,308.4C257.4,310.4 234.1,310.7 232.2,308.8ZM195.4,276.5C193.9,274.2 193.9,273.8 195.4,271.5L197.0,269.0L238.9,269.0C279.6,269.0 280.7,269.1 282.5,271.0C284.0,272.6 284.2,273.6 283.4,275.8L282.5,278.5L239.8,278.8L197.1,279.0L195.4,276.5ZM121.1,196.6L120.0,150.5L122.1,148.7C124.5,146.8 119.8,146.8 214.5,149.1C254.8,150.0 278.4,151.3 286.9,153.0C289.4,153.5 300.2,155.1 310.8,156.5C355.5,162.3 376.8,172.2 386.1,191.6C390.9,201.8 397.0,228.8 397.0,240.2C397.0,242.8 397.3,245.0 397.6,245.0C399.7,245.0 437.7,222.4 437.2,221.4C433.6,215.4 334.9,111.0 303.9,80.5C265.8,43.1 260.4,38.7 253.0,39.8C247.8,40.6 195.7,81.1 154.7,116.3C117.3,148.5 56.8,203.0 57.2,204.2C57.4,204.6 71.9,214.6 89.5,226.5C120.6,247.5 121.5,248.0 121.8,245.4C122.0,243.9 121.7,221.9 121.1,196.6ZM159.7,244.2C157.3,241.5 157.2,213.0 159.6,210.6C161.9,208.2 195.1,208.2 197.0,210.6C199.2,213.2 197.1,242.7 194.5,244.6C191.3,247.0 161.8,246.6 159.7,244.2ZM228.8,234.8C226.0,232.5 225.9,230.0 228.5,227.4L230.9,225.0L286.5,225.0C340.7,225.0 342.0,225.0 344.0,227.0C346.5,229.5 346.6,232.2 344.2,234.3C341.8,236.5 231.5,236.9 228.8,234.8ZM186.4,233.4C186.7,232.5 187.0,228.9 187.0,225.4L187.0,219.0L178.0,219.0L169.0,219.0L169.0,227.0L169.0,235.0L177.4,235.0C184.1,235.0 185.9,234.7 186.4,233.4ZM429.6,159.4C426.8,156.6 427.6,153.3 431.8,150.6C437.3,147.1 467.3,131.2 469.0,130.9C473.5,130.0 477.0,134.3 475.0,138.1C474.0,140.0 435.1,161.0 432.6,161.0C431.8,161.0 430.4,160.3 429.6,159.4ZM408.2,134.8C405.1,131.7 406.9,128.6 421.1,112.5C428.9,103.7 436.1,96.1 437.1,95.6C439.6,94.4 444.0,97.3 444.0,100.3C444.0,102.3 418.4,132.7 414.6,135.2C412.9,136.4 409.5,136.1 408.2,134.8ZM388.2,114.8C387.5,114.1 387.0,112.7 387.0,111.5C387.0,107.7 396.8,72.7 398.2,71.9C400.6,70.3 403.9,71.0 405.4,73.3C406.8,75.4 406.5,77.1 401.9,94.5C399.1,105.0 396.3,114.1 395.8,114.8C394.5,116.3 389.8,116.4 388.2,114.8Z" style="fill:var(--mailline)"/><path d="M326.0,480.0C80.8,474.5 86.5,474.7 69.7,470.4C59.4,467.8 56.8,466.8 50.3,462.5C42.6,457.5 41.7,456.6 39.1,451.1L36.5,445.5L36.5,326.2L36.5,206.9L40.0,203.9C41.9,202.3 56.1,189.6 71.6,175.7C144.0,110.6 188.0,73.4 228.4,43.2C254.1,24.0 258.8,24.0 279.5,42.6C295.0,56.6 325.6,86.7 350.4,112.5C378.3,141.6 447.0,215.7 449.6,219.5C451.0,221.6 452.0,268.0 453.6,398.5L454.2,451.5L451.6,455.3C448.4,459.9 448.4,459.8 451.6,461.0C459.8,464.1 470.4,474.2 472.4,480.8L473.1,483.0L460.8,482.9C454.0,482.8 393.4,481.5 326.0,480.0ZM433.0,453.6C433.0,453.4 415.6,437.1 394.3,417.4C353.5,379.6 337.4,364.3 312.0,339.3L296.5,324.1L285.0,331.5C270.1,341.2 264.8,343.3 254.5,343.4C241.1,343.5 233.2,339.9 210.6,323.7L202.8,318.0L196.4,323.8C137.0,377.2 55.4,451.6 55.7,452.0C56.4,452.8 433.0,454.4 433.0,453.6ZM443.6,416.2C442.6,367.4 441.0,267.4 441.0,249.2L441.0,232.9L435.2,236.1C432.1,237.8 427.9,240.5 426.0,242.0C410.9,253.6 385.3,270.0 340.5,296.9C322.9,307.5 307.9,316.7 307.2,317.4C306.2,318.4 309.6,322.3 325.2,337.6C355.5,367.2 441.8,447.9 443.4,447.9C443.8,448.0 443.9,433.9 443.6,416.2ZM126.7,372.6L194.0,311.8L187.7,307.0C176.0,298.2 144.6,276.4 101.0,247.0C77.1,230.9 56.7,217.0 55.7,216.2C54.8,215.4 53.7,215.0 53.3,215.3C52.8,215.9 51.3,351.6 51.1,418.9L51.0,441.3L55.2,437.4C57.6,435.2 89.8,406.1 126.7,372.6ZM251.7,327.9C253.2,327.4 284.4,309.9 320.8,289.2L387.2,251.5L386.6,241.8C384.5,208.2 372.7,180.7 361.0,182.3C355.8,183.0 343.1,189.1 333.5,195.5C329.0,198.5 324.5,201.0 323.4,201.0C320.6,201.0 315.5,195.3 307.0,182.7C298.6,170.4 293.7,165.5 288.3,164.1C278.8,161.6 249.7,160.3 162.1,158.4L130.7,157.7L131.3,179.6C131.7,191.7 132.0,213.7 132.0,228.5L132.1,255.5L184.5,291.0C213.4,310.5 238.2,327.0 239.8,327.7C243.2,329.2 248.0,329.3 251.7,327.9ZM232.2,308.8C230.5,307.1 230.7,303.4 232.6,301.6C235.1,299.1 257.1,299.3 259.3,301.8C261.4,304.1 261.5,306.4 259.4,308.4C257.4,310.4 234.1,310.7 232.2,308.8ZM195.4,276.5C193.9,274.2 193.9,273.8 195.4,271.5L197.0,269.0L238.9,269.0C279.6,269.0 280.7,269.1 282.5,271.0C284.0,272.6 284.2,273.6 283.4,275.8L282.5,278.5L239.8,278.8L197.1,279.0L195.4,276.5ZM121.1,196.6L120.0,150.5L122.1,148.7C124.5,146.8 119.8,146.8 214.5,149.1C254.8,150.0 278.4,151.3 286.9,153.0C289.4,153.5 300.2,155.1 310.8,156.5C355.5,162.3 376.8,172.2 386.1,191.6C390.9,201.8 397.0,228.8 397.0,240.2C397.0,242.8 397.3,245.0 397.6,245.0C399.7,245.0 437.7,222.4 437.2,221.4C433.6,215.4 334.9,111.0 303.9,80.5C265.8,43.1 260.4,38.7 253.0,39.8C247.8,40.6 195.7,81.1 154.7,116.3C117.3,148.5 56.8,203.0 57.2,204.2C57.4,204.6 71.9,214.6 89.5,226.5C120.6,247.5 121.5,248.0 121.8,245.4C122.0,243.9 121.7,221.9 121.1,196.6ZM159.7,244.2C157.3,241.5 157.2,213.0 159.6,210.6C161.9,208.2 195.1,208.2 197.0,210.6C199.2,213.2 197.1,242.7 194.5,244.6C191.3,247.0 161.8,246.6 159.7,244.2ZM228.8,234.8C226.0,232.5 225.9,230.0 228.5,227.4L230.9,225.0L286.5,225.0C340.7,225.0 342.0,225.0 344.0,227.0C346.5,229.5 346.6,232.2 344.2,234.3C341.8,236.5 231.5,236.9 228.8,234.8ZM186.4,233.4C186.7,232.5 187.0,228.9 187.0,225.4L187.0,219.0L178.0,219.0L169.0,219.0L169.0,227.0L169.0,235.0L177.4,235.0C184.1,235.0 185.9,234.7 186.4,233.4ZM429.6,159.4C426.8,156.6 427.6,153.3 431.8,150.6C437.3,147.1 467.3,131.2 469.0,130.9C473.5,130.0 477.0,134.3 475.0,138.1C474.0,140.0 435.1,161.0 432.6,161.0C431.8,161.0 430.4,160.3 429.6,159.4ZM408.2,134.8C405.1,131.7 406.9,128.6 421.1,112.5C428.9,103.7 436.1,96.1 437.1,95.6C439.6,94.4 444.0,97.3 444.0,100.3C444.0,102.3 418.4,132.7 414.6,135.2C412.9,136.4 409.5,136.1 408.2,134.8ZM388.2,114.8C387.5,114.1 387.0,112.7 387.0,111.5C387.0,107.7 396.8,72.7 398.2,71.9C400.6,70.3 403.9,71.0 405.4,73.3C406.8,75.4 406.5,77.1 401.9,94.5C399.1,105.0 396.3,114.1 395.8,114.8C394.5,116.3 389.8,116.4 388.2,114.8Z" clip-path="url(#cRays)"/></svg></a><a class="soc" href="https://www.linkedin.com/in/vianneypostic/" aria-label="LinkedIn"><svg viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(240 480) scale(1.1) translate(-240 -480)"><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216Z" style="fill:var(--lic)" stroke="none"/><path d="M415 172C423 160 429 149 436 137"/><path d="M432 193C444 188 458 183 470 178"/><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216"/><path d="M126 300C120 360 118 410 124 452C131 479 160 483 200 481C260 485 330 479 372 479" stroke-width="10"/><path d="M300 481C360 491 410 491 447 484C420 475 390 473 360 474Z" fill="currentColor" stroke-width="5"/><g transform="translate(0 10)"><path d="M178 259C186 258 192 264 191 272C189 279 181 281 175 277C170 272 171 261 178 259Z" fill="currentColor" stroke-width="7"/><path d="M179 305C181 338 177 368 180 400" stroke-width="18"/><path d="M225 400C227 368 223 338 226 304" stroke-width="18"/><path d="M227 332C245 297 300 294 316 326C328 350 323 378 325 402" stroke-width="18"/></g></g></svg></a><a class="soc" href="https://www.instagram.com/cagolebouquet/" aria-label="Instagram"><svg viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(240 480) scale(1.1) translate(-240 -480)"><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216Z" style="fill:var(--igc)" stroke="none"/><path d="M389 168C387 156 385 143 383 130"/><path d="M409 169C413 156 418 143 424 130"/><path d="M425 181C436 173 445 164 455 156"/><path d="M433 198C447 197 461 194 474 191"/><path d="M150 211C200 202 270 215 340 206C380 202 399 228 392 268C398 330 388 390 394 432C398 468 372 484 336 480C270 487 196 474 146 482C106 487 112 452 118 420C111 360 125 300 116 256C111 221 127 207 170 216"/><path d="M126 300C120 360 118 410 124 452C131 479 160 483 200 481C260 485 330 479 372 479" stroke-width="10"/><path d="M300 481C360 491 410 491 447 484C420 475 390 473 360 474Z" fill="currentColor" stroke-width="5"/><path d="M255 282C292 279 320 308 318 344C316 380 288 405 254 403C220 401 192 375 194 340C196 304 222 284 255 282Z" style="fill:var(--lens)"/><path d="M349 238C358 236 365 243 364 252C362 260 353 263 346 258C341 252 342 241 349 238Z" fill="currentColor" stroke-width="7"/></g></svg></a></div><small>© 2026 Vianney Postic · Bordeaux, France<span id="clock"></span></small></div></div></footer>
 
-<footer class="foot">
-  <div class="wrap">© 2026 Vianney Postic. Bordeaux, France.</div>
-</footer>
+
+<script>
+document.addEventListener("click",function(e){document.querySelectorAll("details.play[open]").forEach(function(d){if(!matchMedia("(max-width:760px)").matches&&!d.contains(e.target))d.open=false})});
+(function(){var h=document.documentElement,b=document.getElementById("tg");function l(){b.setAttribute("aria-label",h.dataset.theme==="dark"?"Switch to light theme":"Switch to dark theme")}l();b.addEventListener("click",function(){var t=h.dataset.theme==="dark"?"light":"dark";h.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}l()})})();
+(function(){var c=document.getElementById("clock");if(!c)return;function t(){try{c.textContent=" · "+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Paris"}).format(new Date())}catch(e){}}t();setInterval(t,30000)})();
+(function(){var h=document.documentElement,b=document.getElementById("bg"),sc=document.getElementById("scrim"),nav=document.getElementById("mainnav"),mq=matchMedia("(max-width:760px)"),pl=document.querySelector("details.play");
+function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close menu":"Open menu")}
+function sync(){if(mq.matches){if(pl)pl.open=true}else{if(pl)pl.open=false;set(false)}}
+b.addEventListener("click",function(){set(!h.classList.contains("menu-open"))});
+sc.addEventListener("click",function(){set(false)});
+nav.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+var inertEls=document.querySelectorAll("main,footer.foot,.skip");
+function trap(o){inertEls.forEach(function(el){if(o)el.setAttribute("inert","");else el.removeAttribute("inert")})}
+b.addEventListener("click",function(){var o=h.classList.contains("menu-open");trap(o);if(o){var f=nav.querySelector("a");if(f)setTimeout(function(){f.focus()},50)}});
+sc.addEventListener("click",function(){trap(false)});
+nav.addEventListener("click",function(e){if(e.target.closest("a"))trap(false)});
+document.addEventListener("keydown",function(e){
+if(h.classList.contains("menu-open")){
+if(e.key==="Escape"){set(false);trap(false);b.focus();return}
+if(e.key==="Tab"){var fs=[b].concat([].slice.call(nav.querySelectorAll("a[href],button,summary"))).filter(function(x){return x.offsetParent!==null||x===b});
+var i=fs.indexOf(document.activeElement),n=fs.length;if(!n)return;
+if(e.shiftKey&&(i<=0)){e.preventDefault();fs[n-1].focus()}else if(!e.shiftKey&&(i===n-1||i<0)){e.preventDefault();fs[0].focus()}}
+}else if(e.key==="Escape"&&pl&&pl.open&&!mq.matches){pl.open=false;pl.querySelector("summary").focus()}});
+if(mq.addEventListener)mq.addEventListener("change",sync);sync()})();
+document.querySelectorAll(".cbtn,.cta").forEach(function(a){var sv=a.querySelector(".ob");if(!sv)return;var p=sv.querySelector("path");
+function draw(){var w=a.offsetWidth,h=a.offsetHeight;if(!w||!h)return;var r=h/2,k=.5523*r;sv.setAttribute("viewBox","0 0 "+w+" "+h);
+p.setAttribute("d","M"+(r+2)+" 2.2C"+(w*.3)+" .6 "+(w*.66)+" 3.4 "+(w-r)+" 1.9C"+(w-r+k+1)+" 1.6 "+(w-.6)+" "+(r-k)+" "+(w-1)+" "+(r+1)+"C"+(w+.4)+" "+(r+k)+" "+(w-r+k)+" "+(h-1.2)+" "+(w-r)+" "+(h-2)+"C"+(w*.7)+" "+(h-.4)+" "+(w*.3)+" "+(h-3.2)+" "+(r+2)+" "+(h-1.6)+"C"+(r-k-1)+" "+(h-1.4)+" 1 "+(r+k+1.5)+" 1.6 "+(r-1)+"C1.2 "+(r-k)+" "+(r-k)+" 2.6 "+(r+6)+" 1.1")}
+draw();if(window.ResizeObserver)new ResizeObserver(draw).observe(a);addEventListener("load",draw);addEventListener("resize",draw)});
+document.querySelectorAll(".uc .th").forEach(function(t,n){var sv=t.querySelector(".fr");if(!sv)return;var p=sv.querySelector("path"),o=n*1.7;
+function draw(){var w=t.offsetWidth,h=t.offsetHeight;if(!w||!h)return;var r=14,k=.5523*r;sv.setAttribute("viewBox","0 0 "+w+" "+h);
+p.setAttribute("d","M"+(r+3)+" 1.8C"+(w*.3)+" .4 "+(w*.66)+" 2.8 "+(w-r)+" 1.4C"+(w-r+k)+" 1.2 "+(w-.8)+" "+(r-k)+" "+(w-1.2)+" "+r+"C"+(w+.2)+" "+(h*.4)+" "+(w-2)+" "+(h*.7)+" "+(w-1)+" "+(h-r)+"C"+(w-.6)+" "+(h-r+k)+" "+(w-r+k)+" "+(h-.8)+" "+(w-r)+" "+(h-1.6)+"C"+(w*.7)+" "+(h-.2)+" "+(w*.3)+" "+(h-2.8)+" "+(r+2)+" "+(h-1.2)+"C"+(r-k)+" "+(h-1.4)+" 1.2 "+(h-r+k)+" 1.6 "+(h-r)+"C2.4 "+(h*.65)+" .4 "+(h*.35)+" 1.4 "+(r+1)+"C1.6 "+(r-k)+" "+(r-k)+" 2.4 "+(r+7)+" 1.2")}
+draw();if(window.ResizeObserver)new ResizeObserver(draw).observe(t);addEventListener("load",draw)});
+window.phSrc=function(w,h,t){return"data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'"><rect width="100%" height="100%" fill="#E9E3D6"/><text x="50%" y="50%" fill="#8C8577" font-family="Georgia,serif" font-size="'+Math.round(w/12)+'" text-anchor="middle" dominant-baseline="middle">'+t+'</text></svg>')};
+
+</script>
 </body>
 </html>

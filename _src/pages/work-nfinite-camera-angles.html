@@ -1,0 +1,167 @@
+---
+title: Nfinite Upload and QA Flow – Vianney Postic
+description: How I redesigned the upload and quality-control flow for Nfinite's scene templates, taking a team from 2 to 7 templates a day.
+path: work-nfinite-camera-angles.html
+---
+@@css
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{padding-bottom:1.75rem}
+nav{display:flex;gap:1.75rem;align-items:baseline}
+nav a,nav summary{color:var(--mute);text-decoration:none;cursor:pointer;list-style:none}
+nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
+.cs{padding:3rem 1.5rem 5rem}
+.cs .back{display:inline-block;color:var(--mute);text-decoration:none;font-size:.95rem;margin-bottom:2.5rem}
+.cs .back:hover{color:var(--acc)}
+.cs .kicker{color:var(--acc);font-weight:500;margin:0 0 .75rem}
+.cs h1{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 1.25rem;max-width:18ch}
+.cs .lede{font-size:1.2rem;line-height:1.55;color:var(--mute);max-width:40rem;margin:0 0 2.5rem}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem 2rem;margin:0 0 3rem;padding:1.5rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.meta dt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 .35rem}
+.meta dd{margin:0}
+.cs figure{margin:2.5rem 0}
+.cs figure .img{border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.cs figure img{display:block;width:100%;height:auto}
+.cs figcaption{color:var(--mute);font-size:.9rem;margin-top:.75rem}
+.txt{max-width:40rem;margin:0 auto 0 0}
+.cs h2{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.015em;line-height:1.2;margin:4rem 0 1rem}
+.cs h3{font-family:"Literata",Georgia,serif;font-weight:600;font-size:1.25rem;letter-spacing:-.01em;margin:2.25rem 0 .75rem}
+:root{--band:#EFE6D4}
+:root[data-theme=dark]{--band:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.glance,.band{background:var(--band);border-radius:14px;padding:2rem 2rem 2.25rem;margin:0 0 1rem}
+.band{margin:4rem 0}
+.band h2{margin:0 0 .5rem}
+.band .lab{color:var(--mute);margin:0 0 1.5rem}
+.band .res{margin:0}
+.band .res div{border-top:0;padding-top:0}
+.band .res b{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:.6rem}
+.band .res3{grid-template-columns:repeat(3,1fr)}
+.band .res2{grid-template-columns:repeat(2,1fr);max-width:32rem}
+.band hr{border:0;border-top:1px solid var(--rule);margin:2rem 0 1.5rem}
+.band .caveat{margin:1.5rem 0 0;color:var(--mute);max-width:36rem}
+.glance .kicker{margin:0 0 1.5rem}
+.glance .res{margin:0}
+.glance .res div{border-top:0;padding-top:0}
+.glance .res b{font-size:clamp(2.8rem,6vw,4.6rem);margin-bottom:.6rem}
+.cs figure .img{background:color-mix(in srgb,var(--ink) 5%,var(--bg));border:0;border-radius:14px;padding:1.25rem}
+.cs figure img{border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.09)}
+.split{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start;margin:4rem 0}
+.split .txt{position:sticky;top:2rem}
+.split .txt h3{margin-top:0}
+.split figure{margin:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;margin:4rem 0 0}
+.duo figure{margin:0}
+@media(max-width:760px){.split,.duo{grid-template-columns:1fr;gap:1.5rem;margin:3rem 0}.split .txt{position:static}.glance,.band{padding:1.5rem 1.25rem}.band .res3{grid-template-columns:repeat(2,1fr)}.cs figure .img{padding:.75rem}}
+.cs p{line-height:1.7;margin:0 0 1.1rem}
+.cs .txt a{color:var(--acc)}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
+.res div{border-top:2px solid var(--acc);padding-top:.9rem}
+.res b{display:block;font-family:"Literata",Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:600;letter-spacing:-.02em;line-height:1;color:var(--acc);margin-bottom:.5rem}
+.res span{color:var(--mute);font-size:.95rem;line-height:1.4;display:block}
+.pull{border-left:2px solid var(--acc);padding:.25rem 0 .25rem 1.25rem;margin:2rem 0;font-family:"Literata",Georgia,serif;font-size:1.25rem;line-height:1.5;max-width:36rem}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.85rem 1.6rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}
+.cta span{position:relative}
+.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.cta .ar{position:relative;width:1.15em;height:1.15em;transition:transform .25s ease}
+.cta:hover,.cta:focus-visible{color:var(--btn)}
+.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+@media(max-width:760px){header .wrap{gap:.9rem}nav{gap:1rem}.meta,.res{grid-template-columns:repeat(2,1fr)}.cs{padding-top:2rem}.cs h2{margin-top:3rem}}
+
+@@main
+<main id="main"><article class="wrap cs">
+<a class="back" href="index.html#work">← Selected work</a>
+<p class="kicker">Case study · SaaS user flow</p>
+<h1>A faster upload and QA flow for Nfinite's scene templates</h1>
+<p class="lede">Adding camera angles to our scene templates exposed an upload and quality-control process that was already too slow. I redesigned it with the people who ran it every day, and they went from 2 to 7 templates a day.</p>
+<dl class="meta">
+<div><dt>Company</dt><dd>Nfinite</dd></div>
+<div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+<div><dt>Year</dt><dd>2022</dd></div>
+<div><dt>Scope</dt><dd>UX research, UX &amp; UI, user flows</dd></div>
+</dl>
+<div class="glance"><p class="kicker">At a glance</p>
+<div class="res">
+<div><b>×3.5</b><span>templates uploaded per day, from 2 to 7</span></div>
+<div><b>100%</b><span>satisfaction in prototype tests with the QA and implementation team</span></div>
+<div><b>80%</b><span>of the four key roles excited about the new flow</span></div>
+<div><b>10</b><span>uploaders and QA members interviewed and involved</span></div>
+</div></div>
+<div class="txt">
+<h2>Context</h2>
+<p>Nfinite sells a B2B platform for 3D commercial imagery, often described as Canva for marketing departments. Its main feature is a mini-app called Scene Master, where marketing teams build still images or dynamic displays by placing pre-rendered products, from a retailer's catalogue for instance, into a ready-made scene.</p>
+<p>Those scenes start from scene templates: a 2D background with products overlaid, one template per ambience. A QA team prepares each one by uploading the 3D product models and the scripted files that drive camera angles and backgrounds, placing the products, and delivering a customizable scene to the client.</p>
+<p>Until then, a template had a single static background. The decision to offer up to four camera angles per template meant more files for every template, and the existing process would not hold.</p>
+</div>
+<figure><div class="img"><img src="work/nfinite/cam-scene.webp" alt="A living-room scene with six armchair products placed on selectable points" loading="lazy"></div><figcaption>A dynamic display as the client sees it: products placed on a scene template. Each camera angle needs its own set of files behind the scenes.</figcaption></figure>
+<div class="txt">
+<h2>My role</h2>
+<p>I designed and oversaw the project as the Senior Product Designer, covering research, UX and UI. I worked day to day with my product manager, ran the research and workshops with the ten people who use the process (uploaders and QA), and validated the new components with the development team.</p>
+<h2>The problem</h2>
+<p>Interviews with five uploaders and five QA team members surfaced two problems. Uploaders could not track the status of the models they had sent, and they could not upload several files at once.</p>
+<p>The numbers were clear. 70% of the uploading team found the process needlessly complicated, and it kept them from multitasking. 50% of QA members struggled to find the information they needed to approve a model. With camera angles on the way, a process that already slowed people down was about to get heavier.</p>
+</div>
+<div class="txt">
+<h2>Approach</h2>
+<p>Three decisions shaped the flow.</p>
+</div>
+<div class="split">
+<div class="txt">
+<h3>Design with the people who run the process</h3>
+<p><b>Why.</b> Uploaders and QA depended on each other, yet neither could see the other's progress.</p>
+<p><b>What I did.</b> After the interviews I ran a card-sorting workshop to sort tasks and features into categories. Both groups asked to follow each other's progress, so tracking and notifications became one category. We then built four personas for the roles in the process: uploader, file integrity control, product integration and final quality control. Each participant took on at least two of these roles, to understand what the others need. A whiteboarding session with the product team grouped the ideas, and quick low-fidelity sketches fed a PICTIVE workshop.</p>
+<p><b>Effect.</b> 80% of the four key roles, on a ten-person team, said they were excited and felt their daily problems were understood. The remaining 20% were senior members, unhappy about starting over on a process they had mastered despite its complexity.</p>
+</div>
+<figure><div class="img"><img src="work/nfinite/cam-lofi-upload.webp" alt="Low-fidelity upload screen with a file drop area and a confirmation message" loading="lazy"></div><figcaption>One of the low-fidelity screens we used in the PICTIVE workshop: a drop area for files and a clear confirmation once they arrive.</figcaption></figure>
+</div>
+<div class="split">
+<div class="txt">
+<h3>Split the process into three entry points</h3>
+<p><b>Why.</b> The old process only covered creating a template from scratch. Updating existing files, which are sometimes corrupted, and adding camera angles had no flow of their own.</p>
+<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short A/B tests with the user panel. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Inside each, the steps run through a new order, upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
+<p><b>Effect.</b> We ended with a clear view of the whole flow and a precise one of each section, including which parts to rebuild and which to simply update.</p>
+</div>
+<figure><div class="img"><img src="work/nfinite/cam-flows.webp" alt="Three parallel user flows: create a new scene template, update a scene template, add a variation" loading="lazy"></div><figcaption>The three entry points as parallel flows, with the quality-control loops going back to the previous step.</figcaption></figure>
+</div>
+<div class="split">
+<div class="txt">
+<h3>Prototype one flow, then adapt it</h3>
+<p><b>Why.</b> A full redesign only works if the team trusts it, including those who had doubts in the workshops.</p>
+<p><b>What I did.</b> I built a quick prototype of the first flow (Create) with our existing design system. Once feedback came in, we adapted it to Update and Add Camera Angle, then took a step back to create the new components, add them to the design system and validate them with the developers so the tokens were set up correctly in their Storybook. A final, complete prototype took two more weeks and was tested with the whole QA and implementation team.</p>
+<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by at least three, and implementation confirmed it.</p>
+</div>
+<figure><div class="img"><img src="work/nfinite/cam-upload.webp" alt="Final upload screen for updating a template with one drop zone per camera angle" loading="lazy"></div><figcaption>The final upload step in the Update flow: one drop zone per variation, with the default angle first, and an option to add another.</figcaption></figure>
+</div>
+<div class="duo">
+<figure><div class="img"><img src="work/nfinite/cam-location.webp" alt="Edit template location screen with a scene, thumbnails of each angle and a list of products with toggles" loading="lazy"></div><figcaption>Template editor: place and toggle each product on the scene, one angle at a time.</figcaption></figure>
+<figure><div class="img"><img src="work/nfinite/cam-update-flow.webp" alt="Detail of the Update flow showing the order, update and upload-failure paths" loading="lazy"></div><figcaption>Part of the Update flow, including the path taken when an upload fails.</figcaption></figure>
+</div>
+<div class="txt">
+<h2>Constraints and trade-offs</h2>
+<p>The final validation steps involve several people and, for compatibility reasons, still had to run in the legacy mini-apps. Compared with the fluid first steps of the flow, that part felt jarring, and testers said so.</p>
+<p>I see that as the right trade-off: improving an existing process, rather than wiping the slate every time something needs updating, is part of the job. The work ran in two blocks: about two weeks of ideation, with back-and-forth with my PM on priorities and on which new components to add to the design system, then two weeks for the final prototype. Implementation went smoothly, helped by Figma's dev mode, and the flow was in production a month later.</p>
+</div>
+<div class="band">
+<h2>Results</h2>
+<p class="lab">After implementation</p>
+<div class="res res3">
+<div><b>7</b><span>templates uploaded per day, variations included, against 2 before</span></div>
+<div><b>100%</b><span>satisfaction from the QA and implementation team in prototype tests</span></div>
+<div><b>80%</b><span>of the four key roles excited and felt understood</span></div>
+</div>
+<hr>
+<p class="lab">Before the project</p>
+<div class="res res2">
+<div><b>70%</b><span>of uploaders found the process needlessly complicated</span></div>
+<div><b>50%</b><span>of QA members struggled to find the information needed to approve a model</span></div>
+</div>
+<p class="caveat">The ×3.5 compares the average before and after implementation: 7 templates uploaded a day, variations included, against 2.</p>
+</div>
+<div class="txt">
+<h2>What I learned</h2>
+<p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save.</p>
+<p><b>Legacy is part of the brief.</b> Some of the old tools had to stay. Making the new flow work with them, rather than pretending they did not exist, is what let it reach production.</p>
+<p class="pull">The people who resisted were the ones who had mastered the old process. A prototype convinced them where the workshops could not.</p>
+</div>
+</article></main>
+@@js
