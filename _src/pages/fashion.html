@@ -17,12 +17,11 @@ h1{font-weight:600;font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.04;letter-
 .masonry a{display:block;margin:0 0 16px;break-inside:avoid;border-radius:4px;overflow:hidden;background:var(--rule)}
 .masonry img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .masonry a:hover img{transform:scale(1.03)}
-.fash{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:1rem 0 4rem}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.55rem 1.2rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}.cta span{position:relative}.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}.cta .ar{position:relative;width:1.05em;height:1.05em;transition:transform .25s ease}.cta:hover,.cta:focus-visible{color:var(--btn)}.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+.fash{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:1rem 0 4rem}.fash p{font-size:1.05rem}.fash a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule)}.fash a:hover{color:var(--acc)}
 h2{font-weight:500;font-size:1.6rem;letter-spacing:-.01em;margin:0 0 1rem}
 .fash p{margin:0 0 1rem;max-width:34rem}
-.brands{margin:0;display:grid;gap:1.1rem}
-.brands dt{font-family:"Literata",Georgia,serif;font-size:1.35rem}
-.brands dd{margin:.1rem 0 0;color:var(--mute)}
+.ig-off{color:var(--mute);margin:0 0 3rem}.fash>div:first-child p:last-child{margin-bottom:0}.ig-off a{display:inline;margin:0;background:none;text-decoration:underline;text-underline-offset:4px}.brands{margin:0}.brands dt:first-child{margin-top:0}.brands dd+dt{margin-top:1.3rem}.brands dt{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding-top:.9rem;border-top:1px solid var(--rule)}.brands dd{margin:.35rem 0 0;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;font-family:"Literata",Georgia,serif;font-size:1.2rem}.brands small{font-family:"Inter",system-ui,sans-serif;font-size:.78rem;color:var(--mute);margin-left:.15rem}.fash>div:last-child{display:flex;flex-direction:column}.fash .more{align-self:flex-start;margin:auto 0 0;padding:.9rem 0 0;background:none;border:0;font:inherit;font-size:.85rem;color:var(--mute);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}.fash .more:hover{color:var(--acc)}.brands a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}.brands a:hover{color:var(--acc)}
 .ig-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding:2.5rem 0 1.5rem}
 .ig-head h2{margin:0}
 .lb{position:fixed;inset:0;display:none;flex-direction:column;background:rgba(12,12,13,.95);color:#F2F0EC;z-index:50}
@@ -52,21 +51,62 @@ header .wrap{gap:.9rem}nav{gap:1rem}.fash{grid-template-columns:1fr;gap:2rem}.lb
 </section>
 <section class="fash">
   <div>
-    <h2>Why these brands</h2>
-    <p>I follow Japanese and Korean makers working in a minimal register, and I share what I wear on Instagram.</p>
-    <p>Why this matters to me: write two or three sentences here, in your own words.</p>
+    <h2>Why</h2>
+    <p>I have long been in love with art, especially comics and fashion, where stories are woven on the page or in the fabric. Early in my career I wrote about how these mediums intersect for the French blog <a href="https://www.BonneGueule.fr">BonneGueule</a>, now defunct. I now run a <a href="https://substack.com/@cagolebouquet">Substack</a>, though I've had little time lately to share my thoughts there.</p>
+    <p>So these days I mostly post my fits on <a href="https://instagram.com/cagolebouquet">Instagram</a>.</p>
+    <p>I'm especially drawn to Japanese and Indian artisanal makers. I spend a lot of time (and money 💸) hunting down their pieces, and I like to showcase them in my own way.</p>
   </div>
-  <dl class="brands">
-      <dt>Auralee</dt><dd>Your reason, one or two sentences.</dd>
-      <dt>Comoli</dt><dd>Your reason, one or two sentences.</dd>
-      <dt>Post Archive Faction</dt><dd>Your reason, one or two sentences.</dd>
-      <dt>Porter</dt><dd>Your reason, one or two sentences.</dd>
-  </dl>
+  <div>
+    <h2>Brands</h2>
+    <dl class="brands">
+      <dt>Japan</dt><dd><span class="b"><a href="https://apresse.jp/">A.Presse</a></span> <span class="b"><a href="https://en.nestrobe.com">Confect</a></span> <span class="b"><a href="https://thathobo.com/">Hobo</a></span> <span class="b"><a href="https://store.innat.jp">Innat</a></span> <span class="b"><a href="https://mittan.asia">Mittan</a></span> <span class="b"><a href="http://niceness.jp/">Niceness</a></span> <span class="b"><a href="https://orslow.jp/">Orslow</a></span> <span class="b"><a href="https://seuvas.jp">Seuvas</a></span></dd>
+      <dt>India</dt><dd><span class="b"><a href="https://itoh.in">Itoh</a></span> <span class="b"><a href="https://towards.website">toward(s)</a></span></dd>
+      <dt>United States &amp; Oceania</dt><dd><span class="b"><a href="https://11-11.us">11-11</a> <small>US</small></span> <span class="b"><a href="https://www.7115byszeki.com">7115</a> <small>US</small></span> <span class="b"><a href="https://www.evankinori.com">Evan Kinori</a> <small>US</small></span> <span class="b"><a href="https://man-tle.com/">Man-tle</a> <small>Australia</small></span> <span class="b"><a href="https://www.ralphlauren.com">RRL</a> <small>US</small></span></dd>
+      <dt>Europe</dt><dd><span class="b"><a href="https://www.conkers.club">Conkers</a> <small>UK</small></span> <span class="b"><a href="https://www.eastharboursurplus.com/">East Harbour Surplus</a> <small>Italy</small></span> <span class="b"><a href="https://guidi.it/">Guidi</a> <small>Italy</small></span> <span class="b"><a href="https://www.ateliersolarshop.be/">Jan Jan Van Essche</a> <small>Belgium</small></span> <span class="b"><a href="https://www.instagram.com/k.i.n.z.z.z.a/">Kinzzza</a> <small>Ukraine</small></span> <span class="b"><a href="https://www.marsell.com/">Marséll</a> <small>Italy</small></span> <span class="b"><a href="https://www.ourlegacy.com">Our Legacy</a> <small>Sweden</small></span></dd>
+    </dl>
+  </div>
 </section>
-<div class="ig-head"><h2>On Instagram</h2><a href="https://www.instagram.com/cagolebouquet/">@cagolebouquet</a></div>
+<div class="ig-head"><h2>On Instagram</h2><a class="cta" href="https://www.instagram.com/cagolebouquet/" aria-label="Follow @cagolebouquet on Instagram"><svg class="ob" aria-hidden="true"><path d=""/></svg><span>Follow</span><svg class="ar" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 51C22 41.5 31 33 51 13.5"/><path d="M26 13.2C33 12.4 41.5 13.6 51.2 12.8C51.6 22 50.6 31 51.4 38.6"/></svg></a></div>
 <div class="masonry" id="ig" data-gallery></div>
 </div></main>
 @@js
+<script>
+(function () {
+  // Brands column: show as many whole sections as fit in the height of the "Why" column, one button reveals the rest.
+  var wrap = document.querySelector(".fash");
+  var dl = wrap && wrap.querySelector(".brands");
+  if (!dl) return;
+  var col = dl.parentNode, why = wrap.firstElementChild, btn = null, open = false;
+  var pairs = [].slice.call(dl.querySelectorAll("dt")).map(function (dt) { return [dt, dt.nextElementSibling]; });
+  function show(all) { pairs.forEach(function (p) { p[0].style.display = p[1].style.display = all ? "" : "none"; }); }
+  function fit() {
+    show(true);
+    if (btn) { btn.remove(); btn = null; }
+    if (open) { addBtn(); return; }
+    var single = getComputedStyle(wrap).gridTemplateColumns.split(" ").length < 2;
+    var limit = single ? null : why.lastElementChild.getBoundingClientRect().bottom;
+    var reserve = 36, keep = 0;
+    pairs.forEach(function (p, i) {
+      var ok = single ? i < 2 : p[1].getBoundingClientRect().bottom + reserve <= limit;
+      if (ok && keep === i) keep = i + 1;
+    });
+    if (keep === 0) keep = 1;
+    if (keep >= pairs.length) return;
+    pairs.forEach(function (p, i) { if (i >= keep) p[0].style.display = p[1].style.display = "none"; });
+    addBtn();
+  }
+  function addBtn() {
+    btn = document.createElement("button");
+    btn.type = "button"; btn.className = "more";
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "See less" : "See more";
+    btn.addEventListener("click", function () { open = !open; fit(); });
+    col.appendChild(btn);
+  }
+  fit(); addEventListener("load", fit); addEventListener("resize", fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
+</script>
 <script>
 (function () {
   var lb, img, count, thumbs, link, items = [], i = 0, opener = null, startX = 0;
@@ -182,12 +222,16 @@ header .wrap{gap:.9rem}nav{gap:1rem}.fash{grid-template-columns:1fr;gap:2rem}.lb
 })();
 </script>
 <script>
-var FEED_URL = ''; // paste your Behold JSON feed URL here to load live posts
+var FEED_URL = 'https://feeds.behold.so/tWT36O2gL3B64mFIlKvd'; // paste your Behold JSON feed URL here to load live posts
 var grid = document.getElementById('ig');
 var fallback = [];
-for (var n = 1; n <= 12; n++) {
+for (var n = 1; n <= 6; n++) {
   var f = 'fashion/' + (n < 10 ? '0' : '') + n + '.jpg';
-  fallback.push({ full: f, thumb: f, n: (n < 10 ? '0' : '') + n, h: (n % 3 ? 640 : 800), link: 'https://www.instagram.com/cagolebouquet/' });
+  fallback.push({ full: f, thumb: f, n: (n < 10 ? '0' : '') + n, h: (n % 2 ? 640 : 800), link: 'https://www.instagram.com/cagolebouquet/' });
+}
+function msg() {
+  grid.style.columns = 'auto';
+  grid.innerHTML = '<p class="ig-off">The feed is unavailable right now. <a href="https://www.instagram.com/cagolebouquet/">See it on Instagram</a>.</p>';
 }
 function render(list) {
   grid.textContent = '';
@@ -198,7 +242,7 @@ function render(list) {
     a.dataset.lb = '';
     a.dataset.permalink = p.link;
     im.src = p.thumb;
-    im.alt = '';
+    im.alt = p.alt || 'Instagram post';
     im.loading = 'lazy';
     if (p.n) { im.width = 640; im.height = p.h; im.onerror = function () { im.onerror = null; im.src = phSrc(640, p.h, p.n); }; }
     a.appendChild(im);
@@ -206,12 +250,17 @@ function render(list) {
   });
 }
 if (FEED_URL) {
-  fetch(FEED_URL).then(function (r) { return r.json(); }).then(function (d) {
-    var list = (d.posts || []).filter(function (p) { return p.mediaType !== 'VIDEO'; }).map(function (p) {
+  fetch(FEED_URL).then(function (r) {
+    if (!r.ok) throw new Error('Feed HTTP ' + r.status);
+    return r.json();
+  }).then(function (d) {
+    var list = (d.posts || []).map(function (p) {
       var s = p.sizes || {};
-      return { full: (s.full || s.large || {}).mediaUrl || p.mediaUrl, thumb: (s.medium || s.small || {}).mediaUrl || p.mediaUrl, link: p.permalink };
-    });
-    render(list.length ? list : fallback);
-  }).catch(function () { render(fallback); });
+      var thumb = (s.medium || s.small || {}).mediaUrl || p.thumbnailUrl || p.mediaUrl;
+      return { full: (s.full || s.large || {}).mediaUrl || p.thumbnailUrl || p.mediaUrl, thumb: thumb, link: p.permalink, alt: p.altText };
+    }).filter(function (p) { return p.thumb; });
+    if (!list.length) throw new Error('Feed returned no posts');
+    render(list.slice(0, 6));
+  }).catch(function (e) { console.warn('[feed]', e && e.message || e); msg(); });
 } else { render(fallback); }
 </script>
