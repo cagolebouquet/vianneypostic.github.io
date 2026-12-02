@@ -35,6 +35,10 @@ def strip_hidden(html):
         html = re.sub(r'<a href="%s\.html"[^>]*>(.*?)</a>' % n, r'\1', html, flags=re.S)
     return html
 
+def clean(html):  # internal links without .html (GitHub Pages serves /art for art.html); the preview build keeps them for local files
+    html = re.sub(r'href="(/?)index\.html(#[^"]*)?"', lambda m: 'href="%s%s"' % (m.group(1) or './', m.group(2) or ''), html)
+    return re.sub(r'href="(/?[\w-]+)\.html(#[^"]*)?"', lambda m: 'href="%s%s"' % (m.group(1), m.group(2) or ''), html)
+
 def parse(path):
     t = open(path, encoding='utf-8').read()
     fm, rest = re.match(r'---\n(.*?)\n---\n(.*)', t, re.S).groups()
@@ -53,7 +57,7 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
     name = os.path.basename(p)
     if name[:-5] in HIDDEN: continue
     base = meta.get('base', '')
-    url = SITE + ('' if name == 'index.html' else name) if meta.get('canonical', 'yes') == 'yes' else ''
+    url = SITE + ('' if name == 'index.html' else name[:-5]) if meta.get('canonical', 'yes') == 'yes' else ''
     cur = lambda n: ' aria-current="page"' if name == n + '.html' else ''
     vals = dict(
         title=meta['title'], description=meta['description'], url=url, base=base,
@@ -71,18 +75,19 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
             f = os.path.join(os.path.dirname(SRC), m.group(1))
             if not os.path.isfile(f): return m.group(0)
             raw = open(f, 'rb').read()
-            if m.group(1).startswith('art/'):  # keep the preview light: smaller, lossier copy
+            if m.group(1).startswith('artwork/'):  # keep the preview light: smaller, lossier copy
                 from PIL import Image; import io
                 im = Image.open(f); im.thumbnail((420, 640)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=62); raw = buf.getvalue()
             return 'src="data:%s;base64,%s"' % (mimetypes.guess_type(f)[0], base64.b64encode(raw).decode())
-        html = re.sub(r'src="((?:work|art)/[^"]+)"', emb, html)
+        html = re.sub(r'src="((?:work|artwork)/[^"]+)"', emb, html)
         def emb_href(m):  # lightbox links: embed the small version so the preview works alone
             f = os.path.join(os.path.dirname(SRC), m.group(1).replace('.webp', '-s.webp'))
             if not os.path.isfile(f): return m.group(0)
             from PIL import Image; import io
             im = Image.open(f); im.thumbnail((420, 640)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=62)
             return 'href="data:image/webp;base64,%s"' % base64.b64encode(buf.getvalue()).decode()
-        html = re.sub(r'href="(art/\d+\.webp)"', emb_href, html)
+        html = re.sub(r'href="(artwork/\d+\.webp)"', emb_href, html)
+    if not os.environ.get('INLINE_IMAGES'): html = clean(html)
     if meta.get('canonical') == 'no':
         html = re.sub(r'<link rel="canonical" href="">\n?', '', html)
         html = re.sub(r'<meta property="og:url" content="">\n?', '', html)
