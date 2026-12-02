@@ -169,6 +169,8 @@ header .wrap{gap:.9rem}nav{gap:1rem}.fash{grid-template-columns:1fr;gap:2rem}.lb
       if (!a) return;
       e.preventDefault();
       var links = [].slice.call(box.querySelectorAll('a[data-lb]'));
+      // Navigate in the order the eye reads the grid (top to bottom, left to right), whatever the number of columns
+      links.sort(function (p, q) { var a = p.getBoundingClientRect(), b = q.getBoundingClientRect(); return (Math.round(a.top / 40) - Math.round(b.top / 40)) || (a.left - b.left); });
       var list = links.map(function (l) {
         var im = l.querySelector('img');
         return { src: l.href, thumb: im.currentSrc || im.src, alt: im.alt, permalink: l.dataset.permalink || '' };
