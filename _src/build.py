@@ -16,12 +16,15 @@ shared_css, shared_js = rd('shared.css'), rd('shared.js')
 
 # Pages not ready yet: not built, not in the sitemap, and removed from the menu and from links.
 # To publish one, delete its name from this set and rebuild.
-HIDDEN = {'art', 'fashion', 'about'}
+HIDDEN = {'fashion', 'about'}
+HIDDEN -= set(filter(None, os.environ.get('SHOW', '').split(',')))  # preview a hidden page: SHOW=art python3 _src/build.py <dir>
 for stale in HIDDEN:
     f = os.path.join(OUT, stale + '.html')
     if os.path.isfile(f): os.remove(f)
 
 def strip_hidden(html):
+    if 'fashion' in HIDDEN and 'art' not in HIDDEN:  # Play would hold a single link: show Art directly
+        html = re.sub(r'<!--@play-->.*?<!--@/play-->', '<a href="{{base}}art.html"{{cur_art}}>Art</a>', html, flags=re.S)
     for blk, gone in (('play', {'art', 'fashion'} <= HIDDEN), ('about', 'about' in HIDDEN)):
         pat = r'<!--@%s-->(.*?)<!--@/%s-->' % (blk, blk)
         html = re.sub(pat, '' if gone else r'\1', html, flags=re.S)
@@ -59,16 +62,27 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
         cur_art=cur('art'), cur_fashion=cur('fashion'), cur_about=cur('about'))
     html = '<!doctype html>\n<html lang="en">\n<head>\n%s\n<style>\n%s\n%s\n</style>\n</head>\n<body>\n%s\n%s\n%s\n%s\n<script>\n%s\n</script>\n</body>\n</html>\n' % (
         head, shared_css, parts.get('css', ''), header, parts.get('main', ''), footer, parts.get('js', ''), shared_js)
-    html = fill(html, vals)
     html = strip_hidden(html)
+    html = fill(html, vals)
     html = html.replace('<main>', '<main id="main">', 1)
     if os.environ.get('INLINE_IMAGES'):  # preview build: embed local images so a single file renders alone
         import base64, mimetypes
         def emb(m):
             f = os.path.join(os.path.dirname(SRC), m.group(1))
             if not os.path.isfile(f): return m.group(0)
-            return 'src="data:%s;base64,%s"' % (mimetypes.guess_type(f)[0], base64.b64encode(open(f, 'rb').read()).decode())
-        html = re.sub(r'src="(work/[^"]+)"', emb, html)
+            raw = open(f, 'rb').read()
+            if m.group(1).startswith('art/'):  # keep the preview light: smaller, lossier copy
+                from PIL import Image; import io
+                im = Image.open(f); im.thumbnail((420, 640)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=62); raw = buf.getvalue()
+            return 'src="data:%s;base64,%s"' % (mimetypes.guess_type(f)[0], base64.b64encode(raw).decode())
+        html = re.sub(r'src="((?:work|art)/[^"]+)"', emb, html)
+        def emb_href(m):  # lightbox links: embed the small version so the preview works alone
+            f = os.path.join(os.path.dirname(SRC), m.group(1).replace('.webp', '-s.webp'))
+            if not os.path.isfile(f): return m.group(0)
+            from PIL import Image; import io
+            im = Image.open(f); im.thumbnail((420, 640)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=62)
+            return 'href="data:image/webp;base64,%s"' % base64.b64encode(buf.getvalue()).decode()
+        html = re.sub(r'href="(art/\d+\.webp)"', emb_href, html)
     if meta.get('canonical') == 'no':
         html = re.sub(r'<link rel="canonical" href="">\n?', '', html)
         html = re.sub(r'<meta property="og:url" content="">\n?', '', html)
