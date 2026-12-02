@@ -25,6 +25,9 @@ def strip_hidden(html):
     for blk, gone in (('play', {'art', 'fashion'} <= HIDDEN), ('about', 'about' in HIDDEN)):
         pat = r'<!--@%s-->(.*?)<!--@/%s-->' % (blk, blk)
         html = re.sub(pat, '' if gone else r'\1', html, flags=re.S)
+    # the download button only appears once the PDF is in the site folder
+    ok = os.path.isfile(os.path.join(os.path.dirname(SRC), 'vianney-postic-resume.pdf'))
+    html = re.sub(r'<!--@resume-->(.*?)<!--@/resume-->', r'\1' if ok else '', html, flags=re.S)
     for n in HIDDEN:  # plain text instead of a link to a page that is not published
         html = re.sub(r'<a href="%s\.html"[^>]*>(.*?)</a>' % n, r'\1', html, flags=re.S)
     return html
