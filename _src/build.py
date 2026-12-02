@@ -16,7 +16,7 @@ shared_css, shared_js = rd('shared.css'), rd('shared.js')
 
 # Pages not ready yet: not built, not in the sitemap, and removed from the menu and from links.
 # To publish one, delete its name from this set and rebuild.
-HIDDEN = {'fashion', 'about'}
+HIDDEN = {'about'}
 HIDDEN -= set(filter(None, os.environ.get('SHOW', '').split(',')))  # preview a hidden page: SHOW=art python3 _src/build.py <dir>
 for stale in HIDDEN:
     f = os.path.join(OUT, stale + '.html')
