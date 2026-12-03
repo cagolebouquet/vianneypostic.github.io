@@ -57,7 +57,7 @@ def job(when,loc,co,role,body,res=None,tools=None):
     return f'<article class="job"><div class="when"><b>{when}</b>{loc}</div><div><h3>{co}<span>{role}</span></h3>{body}{r}{t}</div></article>'
 sq='<svg class="squig" viewBox="0 0 248 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9C40 4 86 12 130 7C170 3 212 10 246 5"/></svg>'
 P1=f'''<div class="page">
-<header class="top"><div><h1>Vianney Postic</h1><p class="role">Senior Product Designer &middot; Retail media, B2B SaaS, enterprise tools</p></div>
+<header class="top"><div><h1>Vianney Postic</h1><p class="role">Staff Product Designer &middot; Retail media, B2B SaaS, enterprise tools</p></div>
 <div class="contact"><b>Bordeaux, France</b><br><a href="mailto:hello@vianneypostic.com">hello@vianneypostic.com</a><br><a href="https://vianneypostic.com">vianneypostic.com</a><br><a href="https://www.linkedin.com/in/vianneypostic/">linkedin.com/in/vianneypostic</a></div></header>
 <section><h2 class="lab">Experience</h2>
 {job("2023 &ndash; 2026","Remote","Kamino","Staff Product Designer","<p>Led product design on a next-generation retail media platform.</p>",None,"Figma, ZeroHeight, MixPanel, Pendo, Jira, Confluence, Cursor, Claude, Subframe")}
@@ -84,4 +84,4 @@ P2=f'''<div class="page"><section style="margin-top:0"><h2 class="lab">Experienc
 <div><h2 class="lab">Languages</h2><p class="small"><b>French, English</b><br>Native or fluent</p><p class="small"><b>Spanish, Italian</b><br>Basic</p>
 <h2 class="lab" style="margin-top:6mm">Education</h2><p class="small"><b>Rubika</b><br>Master 1 in Game Design, 2010</p><p class="small"><b>Lyc&eacute;e Henri IV</b><br>&Eacute;cole des Chartes preparatory class, 2006</p></div></div></section>
 <div class="folio"><span>Vianney Postic</span><span>2 / 2</span></div></div>'''
-open('cv.html','w',encoding='utf-8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vianney Postic, Senior Product Designer</title><style>{fonts}{css}</style></head><body>{P1}{P2}</body></html>')
+open('cv.html','w',encoding='utf-8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vianney Postic, Staff Product Designer</title><style>{fonts}{css}</style></head><body>{P1}{P2}</body></html>')
