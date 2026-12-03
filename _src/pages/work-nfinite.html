@@ -86,7 +86,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div><b>60%</b><span>less design iteration time</span></div>
 <div><b>45%</b><span>fewer design inconsistencies</span></div>
 <div><b>40%</b><span>fewer post-launch design-related bugs</span></div>
-<div><b>35%</b><span>shorter onboarding for new designers</span></div>
+<div><b>35%</b><span>fewer design-related communication bottlenecks</span></div>
 </div></div>
 <div class="txt">
 <h2>Context</h2>
@@ -125,7 +125,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Codify the design with tokens</h3>
 <p><b>Why.</b> Documentation alone doesn't keep a growing product consistent.</p>
 <p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. We also built a custom pipeline that generates tokens and carries them from design into code.</p>
-<p><b>Effect.</b> Design inconsistencies fell by 45% and the mini-apps looked noticeably more polished. A design change now reaches the product without manual translation, which reduced design-implementation discrepancies and saved about 20% of development time.</p>
+<p><b>Effect.</b> Design inconsistencies fell by 45% and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which reduced design-implementation discrepancies and saved about 20% of development time.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/tokens.gif" alt="Animated view of colour tokens defined in JSON" loading="lazy"></div><figcaption>Colour tokens as they are defined, then consumed by the pipeline.</figcaption></figure>
 </div>
@@ -137,7 +137,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h2>Constraints and trade-offs</h2>
 <p>The business wanted this fast and excellent, not fast and cheap. That gave us room to invest in proper tooling rather than patching the old system, but it also meant the result had to be good enough on the first launch to justify the investment.</p>
-<p>Development capacity set the other limit. Anything that needed engineering time had to earn its place, which shaped the order of the work: documentation first, because it was quick and benefited everyone immediately, then the move to Figma, and the token pipeline last, once the design side was stable enough to automate.</p>
+<p>Development capacity set the other limit. Anything that needed engineering time had to earn its place, and I sized each step with the developers before committing to it. That shaped the order of the work: documentation first, because it was quick and benefited everyone immediately, then the move to Figma, and the token pipeline last, once the design side was stable enough to automate.</p>
 </div>
 <div class="band">
 <h2>Results</h2>
@@ -157,7 +157,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 </div>
 <div class="txt">
 <h2>What I learned</h2>
-<p><b>Developer adoption took the most time.</b> Restructuring the components meant engineering had to adapt their libraries to match. A design system isn't finished when the Figma file is: it is finished when it lives in the code. If I did it again, I would involve developers earlier, while the component structure is still being defined, rather than after it is set.</p>
+<p><b>Developer adoption took the most time.</b> Restructuring the components meant engineering had to adapt their libraries to match, and that work sat in their sprints, not mine. If I did it again, I would involve developers earlier, while the component structure is still being defined, rather than after it is set.</p>
 </div>
 </article></main>
 @@js

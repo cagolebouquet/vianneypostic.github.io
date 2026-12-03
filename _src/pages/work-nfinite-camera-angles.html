@@ -100,7 +100,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <p>I designed and oversaw the project as the Senior Product Designer, covering research, UX and UI. I worked day to day with my product manager, ran the research and workshops with the ten people who use the process (uploaders and QA), and validated the new components with the development team.</p>
 <h2>The problem</h2>
 <p>Interviews with five uploaders and five QA team members surfaced two problems. Uploaders could not track the status of the models they had sent, and they could not upload several files at once.</p>
-<p>The numbers were clear. 70% of the uploading team found the process needlessly complicated, and it kept them from multitasking. 50% of QA members struggled to find the information they needed to approve a model. With camera angles on the way, a process that already slowed people down was about to get heavier.</p>
+<p>The numbers were clear. 7 of the 10 interviewees found the process needlessly complicated, and it kept them from multitasking. 5 of the 10 struggled to find the information they needed to approve a model. With camera angles on the way, a process that already slowed people down was about to get heavier.</p>
 </div>
 <div class="txt">
 <h2>Approach</h2>
@@ -119,8 +119,8 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Split the process into three entry points</h3>
 <p><b>Why.</b> The old process only covered creating a template from scratch. Updating existing files, which are sometimes corrupted, and adding camera angles had no flow of their own.</p>
-<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short A/B tests with the user panel. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Inside each, the steps run through a new order, upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
-<p><b>Effect.</b> We ended with a clear view of the whole flow and a precise one of each section, including which parts to rebuild and which to simply update.</p>
+<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short A/B tests with the user panel. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Each entry point runs through the same sequence: upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
+<p><b>Effect.</b> We had the whole flow mapped and, for each section, we knew with the developers which parts to rebuild and which to update.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-flows.webp" alt="Three parallel user flows: create a new scene template, update a scene template, add a variation" loading="lazy"></div><figcaption>The three entry points as parallel flows, with the quality-control loops going back to the previous step.</figcaption></figure>
 </div>
@@ -129,7 +129,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Prototype one flow, then adapt it</h3>
 <p><b>Why.</b> A full redesign only works if the team trusts it, including those who had doubts in the workshops.</p>
 <p><b>What I did.</b> I built a quick prototype of the first flow (Create) with our existing design system. Once feedback came in, we adapted it to Update and Add Camera Angle, then took a step back to create the new components, add them to the design system and validate them with the developers so the tokens were set up correctly in their Storybook. A final, complete prototype took two more weeks and was tested with the whole QA and implementation team.</p>
-<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by at least three, and implementation confirmed it.</p>
+<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by a factor of at least three, and implementation confirmed it.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-upload.webp" alt="Final upload screen for updating a template with one drop zone per camera angle" loading="lazy"></div><figcaption>The final upload step in the Update flow: one drop zone per variation, with the default angle first, and an option to add another.</figcaption></figure>
 </div>
@@ -140,7 +140,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h2>Constraints and trade-offs</h2>
 <p>The final validation steps involve several people and, for compatibility reasons, still had to run in the legacy mini-apps. Compared with the fluid first steps of the flow, that part felt jarring, and testers said so.</p>
-<p>I see that as the right trade-off: improving an existing process, rather than wiping the slate every time something needs updating, is part of the job. The work ran in two blocks: about two weeks of ideation, with back-and-forth with my PM on priorities and on which new components to add to the design system, then two weeks for the final prototype. Implementation went smoothly, helped by Figma's dev mode, and the flow was in production a month later.</p>
+<p>I accepted that trade-off: the legacy mini-apps could not be replaced within this project, so I improved what surrounds them. The work ran in two blocks: about two weeks of ideation, with back-and-forth with my PM on priorities and on which new components to add to the design system, then two weeks for the final prototype. Implementation went smoothly, helped by Figma&rsquo;s dev mode and by the components the developers had already validated in Storybook, and the flow was in production a month later.</p>
 </div>
 <div class="band">
 <h2>Results</h2>
@@ -153,15 +153,15 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <hr>
 <p class="lab">Before the project</p>
 <div class="res res2">
-<div><b>70%</b><span>of uploaders found the process needlessly complicated</span></div>
-<div><b>50%</b><span>of QA members struggled to find the information needed to approve a model</span></div>
+<div><b>7 of 10</b><span>interviewees found the process needlessly complicated</span></div>
+<div><b>5 of 10</b><span>interviewees struggled to find the information needed to approve a model</span></div>
 </div>
 <p class="caveat">The ×3.5 compares the average before and after implementation: 7 templates uploaded a day, variations included, against 2.</p>
 </div>
 <div class="txt">
 <h2>What I learned</h2>
 <p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save.</p>
-<p><b>Legacy is part of the brief.</b> Some of the old tools had to stay. Making the new flow work with them, rather than pretending they did not exist, is what let it reach production.</p>
+<p><b>Legacy tools stayed.</b> Some of the old mini-apps had to remain for compatibility. Designing the new flow around them, instead of ignoring them, is what let it reach production.</p>
 </div>
 </article></main>
 @@js
