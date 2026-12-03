@@ -49,24 +49,36 @@ h2{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.6rem;letter-
 .uc .ty small{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
 .uc .t{display:flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.95rem;font-weight:500;transition:color .25s}
 .uc .t svg{width:.9em;height:.9em;transition:transform .25s ease}
+.uc.s{cursor:default}.uc.s:hover .th{transform:none}.uc.s .t{display:block}.uc .t small{display:block;font-weight:400;font-size:.82rem;line-height:1.35;color:var(--mute);margin-top:.15rem}
+.uc .th img{object-fit:cover;object-position:top left;border:1px solid var(--rule);box-sizing:border-box;background:#fff}
+.uc .tags{position:absolute;left:15px;bottom:15px;right:15px;display:flex;flex-wrap:nowrap;gap:.3rem}
+.uc .tags em{font-style:normal;font-size:.58rem;line-height:1;font-weight:600;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;color:#fff;background:rgba(74,74,72,.88);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.34rem .52rem;box-shadow:none}
 .uc:hover .th,.uc:focus-visible .th{transform:translateY(-3px)}
 .uc:hover .t,.uc:focus-visible .t{color:var(--acc)}
 .uc:hover .t svg,.uc:focus-visible .t svg{transform:translate(2px,-2px)}
-.hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin:0 0 .5rem}
-.hd .role{flex-basis:100%;color:var(--mute);font-size:.8rem;line-height:1.4;font-weight:500;text-transform:uppercase;letter-spacing:.09em}
-.proj h3{font-family:"Literata",Georgia,serif;font-weight:500;font-size:1.9rem;line-height:1.1;letter-spacing:-.015em;margin:0}
+.hd{margin:0 0 .6rem}
+.side{text-align:right;display:flex;flex-direction:column;gap:.35rem;align-items:flex-end}
+.side .role{white-space:nowrap;color:var(--acc);font-size:.7rem;line-height:1.4;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.side .yrs{font-size:.85rem;color:var(--mute);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+@media(max-width:760px){.side{align-items:flex-start}}
+:root{--band:#EFE6D4}:root[data-theme=dark]{--band:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.glance{background:var(--band);border-radius:14px;padding:1.75rem 1.75rem 1.5rem;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.75rem}.glance>div{display:flex;flex-direction:column}
+.glance b{display:block;font:500 clamp(2.2rem,4vw,3rem)/1 "Literata",Georgia,serif;letter-spacing:-.03em;margin:0 0 .6rem;white-space:nowrap;color:var(--ink)}
+.glance span{display:block;margin-bottom:.9rem;font-size:.9rem;line-height:1.4;color:var(--ink)}
+.glance small{display:block;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--rule);font-size:.74rem;line-height:1.45;color:var(--mute)}
+.glance small em{display:block;margin-bottom:.1rem;font-style:normal;font-weight:600;color:var(--ink);letter-spacing:.02em}
+@media(max-width:760px){.glance{grid-template-columns:repeat(2,1fr);padding:1.25rem}}
+.proj h3{font-family:"Literata",Georgia,serif;font-weight:500;font-size:2.4rem;line-height:1.05;letter-spacing:-.02em;margin:0}
+.proj h3 .aka{font:400 .95rem/1 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-left:.7rem;white-space:nowrap}
 .proj p{margin:0;max-width:34rem;color:var(--mute)}
-.res{font-family:"Literata",Georgia,serif;font-size:2.2rem;line-height:1;letter-spacing:-.02em;text-align:right}
-.res .yrs{display:block;font:500 .8rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-bottom:.9rem}
-.res small{display:block;font:400 .85rem/1.4 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:.4rem}
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*120ms)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 @media(max-width:760px){
 header .wrap{gap:.9rem}nav{gap:1rem}
 .hero{grid-template-columns:1fr;gap:2.5rem;padding:3rem 0 4rem}
 .portrait{max-width:12rem;margin:0}
-.proj{grid-template-columns:2.5rem 1fr;}
-.res{grid-column:2;text-align:left}
+.proj{grid-template-columns:2.5rem 1fr}.side{grid-column:2;text-align:left!important}
+
 .alt{display:table;margin:1.25rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
@@ -89,18 +101,18 @@ header .wrap{gap:.9rem}nav{gap:1rem}
   <h2>Selected work</h2>
   <article class="proj">
     <span class="num">01</span>
-    <div><div class="hd"><h3>Kamino</h3><span class="role">Design Manager</span></div><p>Design manager on a next-generation retail media platform. Dense data, complex workflows, real money behind every decision. I designed the AI recommendation system that turns alerts into one-click fixes, and the landing page that tells AdOps where to act each morning.</p><ul class="ucs"><li><a class="uc" href="work-kamino-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>AI</b><i><u></u><u></u><u></u><u></u></i><small>Kamino</small></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-kamino-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>10′</b><i><u></u><u></u><u></u><u></u></i><small>Kamino</small></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
-    <div class="res"><span class="yrs">2023–2026</span>3 years<small>in retail media</small></div>
+    <div><div class="hd"><h3>Equativ<span class="aka">(Ex-Kamino Retail)</span></h3></div><p>The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision.</p><ul class="ucs"><li><a class="uc" href="work-kamino-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/smart-optimizations.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Recommendations</em></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-kamino-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/start-your-day.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Workflow</em></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-kamino-attribution-dashboard.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/attribution.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>Analytics</em><em>Data viz</em></span></span><span class="t">Attribution Dashboard <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
+    <div class="side"><span class="role">Design Manager</span><span class="yrs">2023 – 2026</span></div>
   </article>
   <article class="proj">
     <span class="num">02</span>
-    <div><div class="hd"><h3>Nfinite</h3><span class="role">Senior Product Designer</span></div><p>From local retailers to Amazon and Walmart. I led one of two product squads through the scale-up and overhauled the design system around the shift.</p><ul class="ucs"><li><a class="uc" href="work-nfinite.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>Aa</b><i><u></u><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Design system <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-nfinite-camera-angles.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><span class="ty" aria-hidden="true"><b>2→7</b><i><u></u><u></u><u></u></i><small>Nfinite</small></span></span><span class="t">Upload &amp; QA flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
-    <div class="res"><span class="yrs">2021–2023</span>+85%<small>US market share</small></div>
+    <div><div class="hd"><h3>Nfinite</h3></div><p>3D &amp; AI adtech product placement and creation SaaS platform, from local retailers to Amazon and Walmart.</p><ul class="ucs"><li><a class="uc" href="work-nfinite.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/design-system.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>Colors</em><em>Tokens</em></span></span><span class="t">Design system <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-nfinite-camera-angles.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/upload-qa.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>3D</em><em>Workflow</em></span></span><span class="t">Upload &amp; QA flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
+    <div class="side"><span class="role">Senior Product Designer</span><span class="yrs">2021 – 2023</span></div>
   </article>
   <article class="proj">
     <span class="num">03</span>
-    <div><div class="hd"><h3>Halza</h3><span class="role">Lead Product Designer</span></div><p>A medical data app refocused as a social product. I led design through three versions, remotely, with a design system and UX methods the dev team could build on.</p></div>
-    <div class="res"><span class="yrs">2018–2021</span>0.8M → 3.8M<small>users</small></div>
+    <div><div class="hd"><h3>Earlier experience</h3></div><p>Before Nfinite: a medical data app taken from 0.8M to 3.8M users, a B2B 3D printing journey, an internal tool for the French postal service and a luxury aroma maker&rsquo;s website, plus product consulting since 2010. Details are in the <a href="vianney-postic-resume.pdf">resume</a>.</p><div class="glance"><div><b>3.8M</b><span>users on a medical data app, up from 0.8M</span><small><em>Halza</em>Lead Product Designer<br>2018–2021</small></div><div><b>+73%</b><span>average basket on a B2B 3D printing journey</span><small><em>Sculpteo</em>Senior Product Designer<br>2017</small></div><div><b>95%</b><span>satisfaction on an internal HR management tool</span><small><em>La Poste Groupe</em>Senior Product Designer<br>2016</small></div><div><b>+43%</b><span>customer retention on an aroma maker website</span><small><em>PROVA</em>Senior Product Designer<br>2015–2016</small></div></div></div>
+    <div class="side"><span class="role">Product Designer</span><span class="yrs">2015 – 2021</span></div>
   </article>
 </section>
 
