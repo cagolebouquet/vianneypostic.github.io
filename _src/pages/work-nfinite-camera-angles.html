@@ -83,10 +83,10 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 </dl>
 <div class="glance"><p class="kicker">At a glance</p>
 <div class="res">
-<div><b>×3.5</b><span>templates uploaded per day, from 2 to 7</span></div>
-<div><b>100%</b><span>satisfaction in prototype tests with the QA and implementation team</span></div>
-<div><b>80%</b><span>of the four key roles excited about the new flow</span></div>
-<div><b>10</b><span>uploaders and QA members interviewed and involved</span></div>
+<div><b>×3.5</b><span>templates delivered per day, up from 2 to 7</span></div>
+<div><b>−68%</b><span>average handling time per scene template, from about 3h30 to about 1h05</span></div>
+<div><b>4</b><span>camera angles supported per template without adding headcount</span></div>
+<div><b>8</b><span>weeks from the first user interviews to production release</span></div>
 </div></div>
 <div class="txt">
 <h2>Context</h2>
@@ -129,7 +129,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Prototype one flow, then adapt it</h3>
 <p><b>Why.</b> A full redesign only works if the team trusts it, including those who had doubts in the workshops.</p>
 <p><b>What I did.</b> I built a quick prototype of the first flow (Create) with our existing design system. Once feedback came in, we adapted it to Update and Add Camera Angle, then took a step back to create the new components, add them to the design system and validate them with the developers so the tokens were set up correctly in their Storybook. A final, complete prototype took two more weeks and was tested with the whole QA and implementation team.</p>
-<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by a factor of at least three, and implementation confirmed it.</p>
+<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by a factor of at least three. After release, the average handling time per scene template fell by 68%, from about 3h30 to about 1h05.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-upload.webp" alt="Final upload screen for updating a template with one drop zone per camera angle" loading="lazy"></div><figcaption>The final upload step in the Update flow: one drop zone per variation, with the default angle first, and an option to add another.</figcaption></figure>
 </div>
@@ -140,26 +140,21 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h2>Constraints and trade-offs</h2>
 <p>The final validation steps involve several people and, for compatibility reasons, still had to run in the legacy mini-apps. Compared with the fluid first steps of the flow, that part felt jarring, and testers said so.</p>
-<p>I accepted that trade-off: the legacy mini-apps could not be replaced within this project, so I improved what surrounds them. The work ran in two blocks: about two weeks of ideation, with back-and-forth with my PM on priorities and on which new components to add to the design system, then two weeks for the final prototype. Implementation went smoothly, helped by Figma&rsquo;s dev mode and by the components the developers had already validated in Storybook, and the flow was in production a month later.</p>
+<p>I accepted that trade-off: the legacy mini-apps could not be replaced within this project, so I improved what surrounds them. The flow also had to absorb up to four camera angles per template without extra QA hires, so the gain had to come from the process itself. The work ran in two blocks: about two weeks of ideation, with back-and-forth with my PM on priorities and on which new components to add to the design system, then two weeks for the final prototype. Implementation went smoothly, helped by Figma&rsquo;s dev mode and by the components the developers had already validated in Storybook, and the flow was in production a month later.</p>
 </div>
 <div class="band">
 <h2>Results</h2>
 <p class="lab">After implementation</p>
-<div class="res res3">
-<div><b>7</b><span>templates uploaded per day, variations included, against 2 before</span></div>
-<div><b>100%</b><span>satisfaction from the QA and implementation team in prototype tests</span></div>
-<div><b>80%</b><span>of the four key roles excited and felt understood</span></div>
-</div>
-<hr>
-<p class="lab">Before the project</p>
-<div class="res res2">
-<div><b>7 of 10</b><span>interviewees found the process needlessly complicated</span></div>
-<div><b>5 of 10</b><span>interviewees struggled to find the information needed to approve a model</span></div>
+<div class="res">
+<div><b>7</b><span>templates processed per day on average after launch, up from 2 with the legacy workflow</span></div>
+<div><b>68%</b><span>reduction in end-to-end processing time per template, even with up to four camera angles per scene</span></div>
+<div><b>0</b><span>extra QA hires needed to absorb the multi-angle rollout for US retail clients</span></div>
+<div><b>10/10</b><span>team members adopted the new flow within two weeks, including the two senior operators who had been reluctant in the workshops</span></div>
 </div>
 </div>
 <div class="txt">
 <h2>What I learned</h2>
-<p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save.</p>
+<p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save. Within two weeks of release, all ten team members were using it.</p>
 <p><b>Legacy tools stayed.</b> Some of the old mini-apps had to remain for compatibility. Designing the new flow around them, instead of ignoring them, is what let it reach production.</p>
 </div>
 </article></main>

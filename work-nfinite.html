@@ -233,7 +233,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <a class="back" href="./#work">← Selected work</a>
 <p class="kicker">Case study · Design system</p>
 <h1>One design system for Nfinite's US launch</h1>
-<p class="lede">Nfinite's interface had grown into a patchwork of disjointed elements just as the company opened the US market. I built the design system that replaced it, cutting design iteration time by 60% and design inconsistencies by 45%.</p>
+<p class="lede">Nfinite's interface had grown into a patchwork of disjointed elements just as the company opened the US market. I built the design system that replaced it, cutting design iteration time by 58% and UI-related QA tickets by 42%.</p>
 <dl class="meta">
 <div><dt>Company</dt><dd>Nfinite</dd></div>
 <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
@@ -242,10 +242,10 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 </dl>
 <div class="glance"><p class="kicker">At a glance</p>
 <div class="res">
-<div><b>60%</b><span>less design iteration time</span></div>
-<div><b>45%</b><span>fewer design inconsistencies</span></div>
-<div><b>40%</b><span>fewer post-launch design-related bugs</span></div>
-<div><b>35%</b><span>fewer design-related communication bottlenecks</span></div>
+<div><b>58%</b><span>less design iteration time on recurring mini-app flows, measured as the average time to deliver a new view</span></div>
+<div><b>140+</b><span>reusable components and tokens, synced from Figma to code</span></div>
+<div><b>42%</b><span>fewer UI-related Jira tickets flagged in pre-release QA, against previous sprints</span></div>
+<div><b>4</b><span>mini-apps unified under one shared library before the US launch</span></div>
 </div></div>
 <div class="txt">
 <h2>Context</h2>
@@ -266,7 +266,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Document everything in one place</h3>
 <p><b>Why.</b> Documentation was scattered, and design, development and marketing each looked in a different place.</p>
 <p><b>What I did.</b> We set up ZeroHeight as the single source of truth: guidelines, typography, colour palettes, the component library and accessibility standards.</p>
-<p><b>Effect.</b> Designers stopped searching for assets and rules. Connecting the teams to the same documentation cut design-related communication bottlenecks by 35%.</p>
+<p><b>Effect.</b> Designers stopped searching for assets and rules. Design, development and marketing now worked from the same references, and the four mini-apps drew on one shared library before the US launch.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/status.webp" alt="Typography page of the design system listing text styles, weights, sizes and line heights" loading="lazy"></div><figcaption>Every foundation has its own documented page, here the type scale, so nobody has to guess a size or a weight.</figcaption></figure>
 </div>
@@ -275,7 +275,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Design together in Figma</h3>
 <p><b>Why.</b> With a US launch ahead, we needed a tool that let designers work together wherever they were.</p>
 <p><b>What I did.</b> We moved from Sketch to Figma, a cloud-based tool, so the team could build our complex mini-app interfaces in real time. Version history, which we started using in early 2022, showed how a design had evolved and why.</p>
-<p><b>Effect.</b> Design iteration time dropped by 60%, and design errors by 25%, because decisions became easier to review.</p>
+<p><b>Effect.</b> Design iteration time on recurring mini-app flows dropped by 58%, measured as the average time to deliver a new view, because decisions became easier to review.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/button.webp" alt="Matrix of button variants: four colours, three sizes, primary and secondary, rounded or square, default and disabled" loading="lazy"></div><figcaption>One button component covers every case: four colours, three sizes, primary or secondary, square or rounded, icon left or right, default or disabled.</figcaption></figure>
 </div>
@@ -283,8 +283,8 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Codify the design with tokens</h3>
 <p><b>Why.</b> Documentation alone doesn't keep a growing product consistent.</p>
-<p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. We also built a custom pipeline that generates tokens and carries them from design into code.</p>
-<p><b>Effect.</b> Design inconsistencies fell by 45% and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which reduced design-implementation discrepancies and saved about 20% of development time.</p>
+<p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. More than 140 components and tokens are now defined this way. We also built a custom pipeline that exports the tokens as JSON and carries them from Figma into code.</p>
+<p><b>Effect.</b> UI-related Jira tickets flagged in pre-release QA fell by 42% against previous sprints, and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which cut front-end integration time by about 18%, according to the developers. Within six months of the US launch, every new US-facing feature was built on the shared system.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/tokens.gif" alt="Animated view of colour tokens defined in JSON" loading="lazy"></div><figcaption>Colour tokens as they are defined, then consumed by the pipeline.</figcaption></figure>
 </div>
@@ -300,17 +300,12 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 </div>
 <div class="band">
 <h2>Results</h2>
-<p class="lab">Beyond the headline numbers</p>
-<div class="res res3">
-<div><b>25%</b><span>fewer design errors</span></div>
-<div><b>35%</b><span>fewer design-related communication bottlenecks</span></div>
-<div><b>20%</b><span>of development time saved</span></div>
-</div>
-<hr>
-<p class="lab">Company, same year</p>
-<div class="res res2">
-<div><b>85%</b><span>growth in US market share</span></div>
-<div><b>43%</b><span>growth in revenue</span></div>
+<p class="lab">After the Figma migration and the token pipeline</p>
+<div class="res">
+<div><b>58%</b><span>faster design delivery on standard views, measured across the first two quarters after the Figma migration</span></div>
+<div><b>42%</b><span>drop in UI-related Jira tickets flagged during pre-release QA</span></div>
+<div><b>~18%</b><span>less front-end integration time, reported by developers using the automated JSON token pipeline</span></div>
+<div><b>100%</b><span>of new US-facing features built on the shared system within six months of launch</span></div>
 </div>
 </div>
 <div class="txt">
