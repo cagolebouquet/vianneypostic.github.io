@@ -39,6 +39,13 @@ def clean(html):  # internal links without .html (GitHub Pages serves /art for a
     html = re.sub(r'href="(/?)index\.html(#[^"]*)?"', lambda m: 'href="%s%s"' % (m.group(1) or './', m.group(2) or ''), html)
     return re.sub(r'href="(/?[\w-]+)\.html(#[^"]*)?"', lambda m: 'href="%s%s"' % (m.group(1), m.group(2) or ''), html)
 
+def ext_links(html):  # external links open in a new tab
+    def f(m):
+        a = m.group(0)
+        if 'target=' in a or re.search(r'href="https?://(www\.)?vianneypostic\.com', a): return a
+        return a[:-1] + ' target="_blank" rel="noopener noreferrer">'
+    return re.sub(r'<a\b[^>]*\bhref="https?://[^"]+"[^>]*>', f, html)
+
 def parse(path):
     t = open(path, encoding='utf-8').read()
     fm, rest = re.match(r'---\n(.*?)\n---\n(.*)', t, re.S).groups()
@@ -66,6 +73,8 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
         cur_art=cur('art'), cur_fashion=cur('fashion'), cur_about=cur('about'))
     html = '<!doctype html>\n<html lang="en">\n<head>\n%s\n<style>\n%s\n%s\n</style>\n</head>\n<body>\n%s\n%s\n%s\n%s\n<script>\n%s\n</script>\n</body>\n</html>\n' % (
         head, shared_css, parts.get('css', ''), header, parts.get('main', ''), footer, parts.get('js', ''), shared_js)
+    sk = os.environ.get('STICKY') or ('scroll' if meta.get('sticky') == 'yes' else '')  # contact bar: pages with sticky: yes
+    if sk: html = html.replace('<html lang="en">', '<html lang="en" data-sk="%s">' % sk, 1)
     html = strip_hidden(html)
     html = fill(html, vals)
     html = html.replace('<main>', '<main id="main">', 1)
@@ -87,6 +96,7 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
             im = Image.open(f); im.thumbnail((420, 640)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=62)
             return 'href="data:image/webp;base64,%s"' % base64.b64encode(buf.getvalue()).decode()
         html = re.sub(r'href="(artwork/\d+\.webp)"', emb_href, html)
+    html = ext_links(html)
     if not os.environ.get('INLINE_IMAGES'): html = clean(html)
     if meta.get('canonical') == 'no':
         html = re.sub(r'<link rel="canonical" href="">\n?', '', html)

@@ -43,3 +43,12 @@ z.querySelector(".zm-close").addEventListener("click",close);z.querySelector(".z
 z.addEventListener("click",function(e){if(e.target===z||e.target.classList.contains("zm-stage")||e.target===cap)close()});
 addEventListener("keydown",function(e){if(!z.classList.contains("open"))return;if(e.key==="Escape")close();else if(e.key==="ArrowLeft")show(i-1);else if(e.key==="ArrowRight")show(i+1);else if(e.key==="Tab"){var b=[].slice.call(z.querySelectorAll("button")).filter(function(x){return x.offsetParent});var a=document.activeElement,j=b.indexOf(a);e.preventDefault();b[(j+(e.shiftKey?-1:1)+b.length)%b.length].focus()}});
 })();
+(function(){var m=document.documentElement.dataset.sk;if(!m)return;var f=document.getElementById("contact"),ic=f&&f.querySelector(".icons");if(!ic)return;
+var b=document.createElement("div");b.className="sk off";b.setAttribute("role","complementary");b.setAttribute("aria-label","Contact");
+var w=document.createElement("div");w.className="wrap";var t=document.createElement("a");t.className="sk-t";t.href="#contact";t.innerHTML='Let’s connect<svg viewBox="0 0 96 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22C24 18 52 21 90 20M70 6c8 7 14 10 20 14-7 5-13 9-19 15"/></svg>';
+var c=ic.cloneNode(true);c.querySelectorAll("[id]").forEach(function(e){e.removeAttribute("id")});
+w.appendChild(t);w.appendChild(c);b.appendChild(w);document.body.appendChild(b);
+var past=m==="always",atFoot=false;function upd(){b.classList.toggle("off",!(past&&!atFoot))}
+if(m==="scroll"){var sn=document.createElement("div");sn.setAttribute("aria-hidden","true");sn.style.cssText="position:absolute;left:0;top:max(200px,30vh);width:1px;height:1px;pointer-events:none";document.body.style.position=document.body.style.position||"relative";document.body.appendChild(sn);var chk=function(){past=sn.getBoundingClientRect().top<0;upd()};addEventListener("scroll",chk,{passive:true,capture:true});if("IntersectionObserver"in window)new IntersectionObserver(function(e){past=e[0].boundingClientRect.top<0;upd()}).observe(sn);chk()}
+if("IntersectionObserver"in window)new IntersectionObserver(function(e){atFoot=e[0].isIntersecting;upd()},{threshold:.6}).observe(ic);
+upd()})();
