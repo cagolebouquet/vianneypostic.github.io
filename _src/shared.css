@@ -113,3 +113,14 @@ header nav>a.cbtn:hover .mi .mr,header nav>a.cbtn:focus-visible .mi .mr{fill:var
 .sk .soc svg{width:2rem;height:2rem}
 .sk.off{transform:translateY(110%);opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.sk{transition:none}}
+.foot .totop{display:none;grid-column:2;justify-self:end;align-self:end;margin-top:3rem;color:var(--mute);text-decoration:none;font-size:.9rem;align-items:center;gap:.5rem}
+.foot .totop:hover{color:var(--acc)}
+.foot .totop svg,.tt svg{width:1.1rem;height:1.1rem;flex:none}
+html[data-sk] .foot .totop{display:inline-flex}
+html[data-sk] .foot small{grid-column:1}
+.tt{position:fixed;right:1rem;bottom:4.8rem;z-index:39;display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .85rem;border:1px solid var(--rule);border-radius:999px;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--mute);font:inherit;font-size:.85rem;text-decoration:none;cursor:pointer;transition:opacity .3s ease,transform .3s ease,color .2s}
+.tt:hover{color:var(--acc)}
+.tt.off{opacity:0;transform:translateY(8px);pointer-events:none}
+@media(max-width:1279px){.tt span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.tt{padding:.6rem}}
+@media(max-width:760px){.foot .totop{grid-column:1;justify-self:start;margin-top:1.25rem}}
+@media(prefers-reduced-motion:reduce){.tt{transition:none}}

@@ -52,3 +52,13 @@ var past=m==="always",atFoot=false;function upd(){b.classList.toggle("off",!(pas
 if(m==="scroll"){var sn=document.createElement("div");sn.setAttribute("aria-hidden","true");sn.style.cssText="position:absolute;left:0;top:max(200px,30vh);width:1px;height:1px;pointer-events:none";document.body.style.position=document.body.style.position||"relative";document.body.appendChild(sn);var chk=function(){past=sn.getBoundingClientRect().top<0;upd()};addEventListener("scroll",chk,{passive:true,capture:true});if("IntersectionObserver"in window)new IntersectionObserver(function(e){past=e[0].boundingClientRect.top<0;upd()}).observe(sn);chk()}
 if("IntersectionObserver"in window)new IntersectionObserver(function(e){atFoot=e[0].isIntersecting;upd()},{threshold:.6}).observe(ic);
 upd()})();
+(function(){if(!document.documentElement.dataset.sk)return;var f=document.querySelector(".foot .totop");
+function up(e){e.preventDefault();scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+if(f)f.addEventListener("click",up);
+var t=document.createElement("a");t.className="tt off";t.href="#";t.setAttribute("aria-label","Back to top");t.innerHTML='<span>Back to top</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5.5 11.5L12 5l6.5 6.5"/></svg>';
+t.addEventListener("click",up);document.body.appendChild(t);
+var past=false,atFoot=false;function upd(){t.classList.toggle("off",!(past&&!atFoot))}
+function chk(){var d=document.documentElement,max=d.scrollHeight-innerHeight;past=scrollY>Math.max(innerHeight*.9,max*.25);upd()}
+addEventListener("scroll",chk,{passive:true});addEventListener("resize",chk);chk();
+if(f&&"IntersectionObserver"in window)new IntersectionObserver(function(e){atFoot=e[0].isIntersecting;upd()},{threshold:.9}).observe(f);
+})();
