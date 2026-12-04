@@ -181,6 +181,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 .glance,.band{background:var(--band);border-radius:14px;padding:2rem 2rem 2.25rem;margin:0 0 1rem}
 .band{margin:4rem 0}
 .band h2{margin:0 0 .5rem}
+.notes{margin:-2.9rem 0 3rem!important;max-width:36rem}.notes p{margin:0 0 .3rem!important;color:var(--mute);font-size:.8rem;line-height:1.5}
 .band .lab{color:var(--mute);margin:0 0 1.5rem}
 .band .res{margin:0}
 .band .res div{border-top:0;padding-top:0}
@@ -283,7 +284,8 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Codify the design with tokens</h3>
 <p><b>Why.</b> Documentation alone doesn't keep a growing product consistent.</p>
-<p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. More than 140 components and tokens are now defined this way. We also built a custom pipeline that exports the tokens as JSON and carries them from Figma into code.</p>
+<p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. More than 140 components and tokens are now defined this way. I defined the token format: standard JSON, with names built from the component (button, for example), the colour level (primary) and the opacity when needed. Tokens are exported from Figma with the Tokens Studio plugin straight to ZeroHeight, and the developers sync them from there to the GitHub repository.</p>
+<p>Components follow standard Figma practice: one main component (a button, for example) with size variants aligned on Material Design guidelines, in multiples of 4. Sizes run S, M, L and XL, with heights going 32, 40, 48 and 56, for example. The structure runs component, size, with or without icon, start or end icon, then states: default, hover, focused and disabled. Boolean toggles handle the icon options, which keeps the number of variants in the main component down. I am the only person who changes the components. Each change goes to a staging repository connected to the developers&rsquo; Storybook variations. The developers compare the two states by hand and validate the change or not.</p>
 <p><b>Effect.</b> UI-related Jira tickets flagged in pre-release QA fell by 42% against previous sprints, and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which cut front-end integration time by about 18%, according to the developers. Within six months of the US launch, every new US-facing feature was built on the shared system.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/tokens.gif" alt="Animated view of colour tokens defined in JSON" loading="lazy"></div><figcaption>Colour tokens as they are defined, then consumed by the pipeline.</figcaption></figure>
@@ -302,12 +304,13 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h2>Results</h2>
 <p class="lab">After the Figma migration and the token pipeline</p>
 <div class="res">
-<div><b>58%</b><span>faster design delivery on standard views, measured across the first two quarters after the Figma migration</span></div>
+<div><b>58%</b><span>less time to deliver a standard view after the Figma migration*</span></div>
 <div><b>42%</b><span>drop in UI-related Jira tickets flagged during pre-release QA</span></div>
 <div><b>~18%</b><span>less front-end integration time, reported by developers using the automated JSON token pipeline</span></div>
 <div><b>100%</b><span>of new US-facing features built on the shared system within six months of launch</span></div>
 </div>
 </div>
+<div class="notes"><p>* Average time to deliver a view, measured on 250 views over the two quarters before and after the migration.</p></div>
 <div class="txt">
 <h2>What I learned</h2>
 <p><b>Developer adoption took the most time.</b> Restructuring the components meant engineering had to adapt their libraries to match, and that work sat in their sprints, not mine. If I did it again, I would involve developers earlier, while the component structure is still being defined, rather than after it is set.</p>

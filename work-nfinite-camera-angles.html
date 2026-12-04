@@ -188,6 +188,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 .band .res3{grid-template-columns:repeat(3,1fr)}
 .band .res2{grid-template-columns:repeat(2,1fr);max-width:32rem}
 .band hr{border:0;border-top:1px solid var(--rule);margin:2rem 0 1.5rem}
+.notes{margin:-2.9rem 0 3rem!important;max-width:36rem}.notes p{margin:0 0 .3rem!important;color:var(--mute);font-size:.8rem;line-height:1.5}
 .band .caveat{margin:1.5rem 0 0;color:var(--mute);max-width:36rem}
 .glance .kicker{margin:0 0 1.5rem}
 .glance .res{margin:0}
@@ -278,7 +279,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Split the process into three entry points</h3>
 <p><b>Why.</b> The old process only covered creating a template from scratch. Updating existing files, which are sometimes corrupted, and adding camera angles had no flow of their own.</p>
-<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short A/B tests with the user panel. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Each entry point runs through the same sequence: upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
+<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short comparison tests of upload variants with the user panel. The main one compared a separate upload for each pipeline with a single bulk upload. We kept separate uploads for two reasons: users sometimes mix files when they upload, which is very hard to correct in the platform, and a bulk upload meant an error rate we could not accept. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Each entry point runs through the same sequence: upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
 <p><b>Effect.</b> We had the whole flow mapped and, for each section, we knew with the developers which parts to rebuild and which to update.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-flows.webp" alt="Three parallel user flows: create a new scene template, update a scene template, add a variation" loading="lazy"></div><figcaption>The three entry points as parallel flows, with the quality-control loops going back to the previous step.</figcaption></figure>
@@ -306,11 +307,12 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <p class="lab">After implementation</p>
 <div class="res">
 <div><b>7</b><span>templates processed per day on average after launch, up from 2 with the legacy workflow</span></div>
-<div><b>68%</b><span>reduction in end-to-end processing time per template, even with up to four camera angles per scene</span></div>
+<div><b>68%</b><span>reduction in end-to-end processing time per template, even with up to four camera angles per scene*</span></div>
 <div><b>0</b><span>extra QA hires needed to absorb the multi-angle rollout for US retail clients</span></div>
 <div><b>10/10</b><span>team members adopted the new flow within two weeks, including the two senior operators who had been reluctant in the workshops</span></div>
 </div>
 </div>
+<div class="notes"><p>* Measured on a sample of 12 templates.</p></div>
 <div class="txt">
 <h2>What I learned</h2>
 <p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save. Within two weeks of release, all ten team members were using it.</p>
