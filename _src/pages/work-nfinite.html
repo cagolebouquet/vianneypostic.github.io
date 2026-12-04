@@ -75,7 +75,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <a class="back" href="index.html#work">← Selected work</a>
 <p class="kicker">Case study · Design system</p>
 <h1>One design system for Nfinite's US launch</h1>
-<p class="lede">Nfinite's interface had grown into a patchwork of disjointed elements just as the company opened the US market. I built the design system that replaced it, cutting design iteration time by 58% and UI-related QA tickets by 42%.</p>
+<p class="lede">Nfinite's interface had grown into a patchwork of disjointed elements just as the company opened the US market. I built the design system that replaced it, cutting the time to deliver a standard view by 58% and UI-related QA tickets by 42%.</p>
 <dl class="meta">
 <div><dt>Company</dt><dd>Nfinite</dd></div>
 <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
@@ -84,7 +84,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 </dl>
 <div class="glance"><p class="kicker">At a glance</p>
 <div class="res">
-<div><b>58%</b><span>less design iteration time on recurring mini-app flows, measured as the average time to deliver a new view</span></div>
+<div><b>58%</b><span>less time to deliver a standard view</span></div>
 <div><b>140+</b><span>reusable components and tokens, synced from Figma to code</span></div>
 <div><b>42%</b><span>fewer UI-related Jira tickets flagged in pre-release QA, against previous sprints</span></div>
 <div><b>4</b><span>mini-apps unified under one shared library before the US launch</span></div>
@@ -117,9 +117,9 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Design together in Figma</h3>
 <p><b>Why.</b> With a US launch ahead, we needed a tool that let designers work together wherever they were.</p>
 <p><b>What I did.</b> We moved from Sketch to Figma, a cloud-based tool, so the team could build our complex mini-app interfaces in real time. Version history, which we started using in early 2022, showed how a design had evolved and why.</p>
-<p><b>Effect.</b> Design iteration time on recurring mini-app flows dropped by 58%, measured as the average time to deliver a new view, because decisions became easier to review.</p>
+<p><b>Effect.</b> The average time to deliver a standard view dropped by 58%, because decisions became easier to review.</p>
 </div>
-<figure><div class="img"><img src="work/nfinite/button.webp" alt="Matrix of button variants: four colours, three sizes, primary and secondary, rounded or square, default and disabled" loading="lazy"></div><figcaption>One button component covers every case: four colours, three sizes, primary or secondary, square or rounded, icon left or right, default or disabled.</figcaption></figure>
+<figure><div class="img"><img src="work/nfinite/button.webp" alt="Matrix of button variants: colours, sizes, primary and secondary, rounded or square, default and disabled" loading="lazy"></div><figcaption>One button component covers every case: colours, sizes from S to XL, primary or secondary, square or rounded, icon left or right, and its states.</figcaption></figure>
 </div>
 <div class="split">
 <div class="txt">
@@ -127,12 +127,12 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <p><b>Why.</b> Documentation alone doesn't keep a growing product consistent.</p>
 <p><b>What I did.</b> I codified colours, typography, spacing and component styles as design tokens. More than 140 components and tokens are now defined this way. I defined the token format: standard JSON, with names built from the component (button, for example), the colour level (primary) and the opacity when needed. Tokens are exported from Figma with the Tokens Studio plugin straight to ZeroHeight, and the developers sync them from there to the GitHub repository.</p>
 <p>Components follow standard Figma practice: one main component (a button, for example) with size variants aligned on Material Design guidelines, in multiples of 4. Sizes run S, M, L and XL, with heights going 32, 40, 48 and 56, for example. The structure runs component, size, with or without icon, start or end icon, then states: default, hover, focused and disabled. Boolean toggles handle the icon options, which keeps the number of variants in the main component down. I am the only person who changes the components. Each change goes to a staging repository connected to the developers&rsquo; Storybook variations. The developers compare the two states by hand and validate the change or not.</p>
-<p><b>Effect.</b> UI-related Jira tickets flagged in pre-release QA fell by 42% against previous sprints, and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which cut front-end integration time by about 18%, according to the developers. Within six months of the US launch, every new US-facing feature was built on the shared system.</p>
+<p><b>Effect.</b> UI-related Jira tickets flagged in pre-release QA fell by 42% against previous sprints, and the mini-apps looked more consistent. A design change now reaches the product without manual translation, which cut front-end integration time by about 18%, as measured by the developers. Within six months of the US launch, every new US-facing feature was built on the shared system.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/tokens.gif" alt="Animated view of colour tokens defined in JSON" loading="lazy"></div><figcaption>Colour tokens as they are defined, then consumed by the pipeline.</figcaption></figure>
 </div>
 <div class="duo">
-<figure><div class="img"><img src="work/nfinite/colors.webp" alt="Process colour palette named by workflow step, with hex values" loading="lazy"></div><figcaption>Colours are named after the workflow step they stand for, so a designer picks a meaning rather than a hex value.</figcaption></figure>
+<figure><div class="img"><img src="work/nfinite/colors.webp" alt="Process colour palette named by workflow step, with hex values" loading="lazy"></div><figcaption>The process colour palette: one colour for each workflow step, with its levels and opacities.</figcaption></figure>
 <figure><div class="img"><img src="work/nfinite/cards.webp" alt="Task, template, visual and location card designs" loading="lazy"></div><figcaption>Card components, the next level up from atoms.</figcaption></figure>
 </div>
 <figure><div class="img"><img src="work/nfinite/toolbar.webp" alt="Product toolbar shown once per selected tool, with a Complete button" loading="lazy"></div><figcaption>In the product: the toolbar component, one variant per selected tool.</figcaption></figure>
@@ -147,7 +147,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="res">
 <div><b>58%</b><span>less time to deliver a standard view after the Figma migration*</span></div>
 <div><b>42%</b><span>drop in UI-related Jira tickets flagged during pre-release QA</span></div>
-<div><b>~18%</b><span>less front-end integration time, reported by developers using the automated JSON token pipeline</span></div>
+<div><b>~18%</b><span>less front-end integration time, measured by the developers using the automated JSON token pipeline</span></div>
 <div><b>100%</b><span>of new US-facing features built on the shared system within six months of launch</span></div>
 </div>
 </div>

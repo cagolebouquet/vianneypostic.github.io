@@ -86,14 +86,14 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="res">
 <div><b>×3.5</b><span>templates delivered per day, up from 2 to 7</span></div>
 <div><b>−68%</b><span>average handling time per scene template, from about 3h30 to about 1h05</span></div>
-<div><b>4</b><span>camera angles supported per template without adding headcount</span></div>
-<div><b>8</b><span>weeks from the first user interviews to production release</span></div>
+<div><b>≤4</b><span>camera angles per template supported without adding headcount</span></div>
+<div><b>8</b><span>weeks from the start of the design work to production release</span></div>
 </div></div>
 <div class="txt">
 <h2>Context</h2>
 <p>Nfinite sells a B2B platform for 3D commercial imagery, often described as Canva for marketing departments. Its main feature is a mini-app called Scene Master, where marketing teams build still images or dynamic displays by placing pre-rendered products, from a retailer's catalogue for instance, into a ready-made scene.</p>
 <p>Those scenes start from scene templates: a 2D background with products overlaid, one template per ambience. A QA team prepares each one by uploading the 3D product models and the scripted files that drive camera angles and backgrounds, placing the products, and delivering a customizable scene to the client.</p>
-<p>Until then, a template had a single static background. The decision to offer up to four camera angles per template meant more files for every template, and the existing process would not hold.</p>
+<p>Until then, a template had a single static background. The decision to offer up to four camera angles per template meant more files for every template, and the existing process would not hold. This came as the platform was opening to US retail clients.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-scene.webp" alt="A living-room scene with six armchair products placed on selectable points" loading="lazy"></div><figcaption>A dynamic display as the client sees it: products placed on a scene template. Each camera angle needs its own set of files behind the scenes.</figcaption></figure>
 <div class="txt">
@@ -111,8 +111,8 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Design with the people who run the process</h3>
 <p><b>Why.</b> Uploaders and QA depended on each other, yet neither could see the other's progress.</p>
-<p><b>What I did.</b> After the interviews I ran a card-sorting workshop to sort tasks and features into categories. Both groups asked to follow each other's progress, so tracking and notifications became one category. We then built four personas for the roles in the process: uploader, file integrity control, product integration and final quality control. Each participant took on at least two of these roles, to understand what the others need. A whiteboarding session with the product team grouped the ideas, and quick low-fidelity sketches fed a PICTIVE workshop.</p>
-<p><b>Effect.</b> 80% of the four key roles, on a ten-person team, said they were excited and felt their daily problems were understood. The remaining 20% were senior members, unhappy about starting over on a process they had mastered despite its complexity.</p>
+<p><b>What I did.</b> The interviews ran in the sprint before the design work started. After them, I ran a card-sorting workshop to sort tasks and features into categories. Both groups asked to follow each other's progress, so tracking and notifications became one category. We then built four personas for the roles in the process: uploader, file integrity control, product integration and final quality control. Each participant took on at least two of these roles, to understand what the others need. A whiteboarding session with the product team grouped the ideas, and quick low-fidelity sketches fed a PICTIVE workshop.</p>
+<p><b>Effect.</b> 8 of the 10 said they were excited and felt their daily problems were understood. The remaining two were senior members, unhappy about starting over on a process they had mastered despite its complexity.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-lofi-upload.webp" alt="Low-fidelity upload screen with a file drop area and a confirmation message" loading="lazy"></div><figcaption>One of the low-fidelity screens we used in the PICTIVE workshop: a drop area for files and a clear confirmation once they arrive.</figcaption></figure>
 </div>
@@ -120,7 +120,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="txt">
 <h3>Split the process into three entry points</h3>
 <p><b>Why.</b> The old process only covered creating a template from scratch. Updating existing files, which are sometimes corrupted, and adding camera angles had no flow of their own.</p>
-<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short comparison tests of upload variants with the user panel. The main one compared a separate upload for each pipeline with a single bulk upload. We kept separate uploads for two reasons: users sometimes mix files when they upload, which is very hard to correct in the platform, and a bulk upload meant an error rate we could not accept. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Each entry point runs through the same sequence: upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
+<p><b>What I did.</b> Over about two weeks we iterated on quick prototypes, scrapped some of them and ran short comparison tests of upload variants with the user panel. The main one compared a separate upload for each pipeline with a single bulk upload. We kept separate uploads for two reasons: users sometimes mix files when they upload, which is very hard to correct in the platform, and a bulk upload meant an error rate we could not accept. The screen has several drop zones, one per file type, so several files go up together without being mixed. I mapped the flow in Lucidchart around three entry points: create a template, update existing files (new) and add camera angles (new). Each entry point runs through the same sequence: upload, a template editor (a simpler version of Scene Master for placing products), QA control, ready for testing and ready for activation. Because many steps are quality checks, each one has a yes/no condition and can send the work back to the previous person.</p>
 <p><b>Effect.</b> We had the whole flow mapped and, for each section, we knew with the developers which parts to rebuild and which to update.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-flows.webp" alt="Three parallel user flows: create a new scene template, update a scene template, add a variation" loading="lazy"></div><figcaption>The three entry points as parallel flows, with the quality-control loops going back to the previous step.</figcaption></figure>
@@ -130,7 +130,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <h3>Prototype one flow, then adapt it</h3>
 <p><b>Why.</b> A full redesign only works if the team trusts it, including those who had doubts in the workshops.</p>
 <p><b>What I did.</b> I built a quick prototype of the first flow (Create) with our existing design system. Once feedback came in, we adapted it to Update and Add Camera Angle, then took a step back to create the new components, add them to the design system and validate them with the developers so the tokens were set up correctly in their Storybook. A final, complete prototype took two more weeks and was tested with the whole QA and implementation team.</p>
-<p><b>Effect.</b> 100% satisfaction, even from the 20% who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and bulk validation of updates across several templates. The team estimated it would cut their workload by a factor of at least three. After release, the average handling time per scene template fell by 68%, from about 3h30 to about 1h05.</p>
+<p><b>Effect.</b> 100% satisfaction, even from the two who had been reluctant. The upload step drew the most praise: several drag-and-drop fields instead of a single button, the ability to go back after a mistake without re-uploading and re-checking a whole file, and validating updates for several templates at once. The team estimated it would cut their workload by a factor of at least three. After release, the average handling time per scene template fell by 68%, from about 3h30 to about 1h05.</p>
 </div>
 <figure><div class="img"><img src="work/nfinite/cam-upload.webp" alt="Final upload screen for updating a template with one drop zone per camera angle" loading="lazy"></div><figcaption>The final upload step in the Update flow: one drop zone per variation, with the default angle first, and an option to add another.</figcaption></figure>
 </div>
@@ -156,7 +156,7 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div class="notes"><p>* Measured on a sample of 12 templates.</p></div>
 <div class="txt">
 <h2>What I learned</h2>
-<p><b>A prototype won over the people the workshops hadn't.</b> The reluctant 20% were the senior members, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save. Within two weeks of release, all ten team members were using it.</p>
+<p><b>A prototype won over the people the workshops hadn't.</b> The two reluctant members were the senior ones, who were efficient with the old process. They stayed sceptical through the workshops, and became convinced once they could try the new flow and see the time they would save. Within two weeks of release, all ten team members were using it.</p>
 <p><b>Legacy tools stayed.</b> Some of the old mini-apps had to remain for compatibility. Designing the new flow around them is what let it reach production.</p>
 </div>
 </article></main>
