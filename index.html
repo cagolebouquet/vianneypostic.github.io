@@ -305,7 +305,7 @@ window.addEventListener("DOMContentLoaded",function(){
 var b=document.getElementById("reqbtn"),d=document.getElementById("rq");if(!b||!d||!d.showModal)return;
 var f=document.getElementById("rqf"),m=document.getElementById("rqm"),cw=document.getElementById("rqcw"),c=document.getElementById("rqc");
 var FREE=" gmail googlemail hotmail outlook live msn yahoo ymail icloud me mac aol proton protonmail pm gmx free orange wanadoo laposte sfr neuf bbox yandex mail zoho fastmail hey ";
-var ENDPOINT="";/* optional: a form service URL (Formspree, Web3Forms...) to send the request automatically */
+var ENDPOINT="https://formspree.io/f/mljnrzjj";
 function company(e){var h=(e.split("@")[1]||"").toLowerCase().split(".");if(h.length<2)return "";var n=h.length>2&&" co com org net ac gov ".indexOf(" "+h[h.length-2]+" ")>-1?h[h.length-3]:h[h.length-2];if(FREE.indexOf(" "+n+" ")>-1)return "";return n.charAt(0).toUpperCase()+n.slice(1)}
 b.addEventListener("click",function(){d.classList.remove("sent");d.showModal();m.focus()});
 document.getElementById("rqx").addEventListener("click",function(){d.close()});
@@ -313,7 +313,7 @@ d.addEventListener("click",function(e){if(e.target===d)d.close()});
 m.addEventListener("input",function(){var free=m.value.indexOf("@")>0&&m.value.split("@")[1].indexOf(".")>0&&!company(m.value);cw.classList.toggle("on",free)});
 f.addEventListener("submit",function(e){e.preventDefault();var em=m.value.trim(),co=company(em)||c.value.trim()||"[company]";
 var sub="Equativ cases access request",body="Hi, I'm a recruiter from "+co+", I would like access to these cases.\n\n"+em;
-if(ENDPOINT){fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({email:em,company:co,_subject:sub,message:body})}).then(function(){d.classList.add("sent");d.querySelector(".ok").textContent="Thank you. I will get back to you shortly."}).catch(function(){location.href="mailto:hello@vianneypostic.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body)});return}
+if(ENDPOINT){fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({email:em,company:co,_subject:sub,message:body})}).then(function(r){if(!r.ok)throw 0;d.classList.add("sent");d.querySelector(".ok").textContent="Thank you. I will get back to you shortly."}).catch(function(){location.href="mailto:hello@vianneypostic.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body)});return}
 d.classList.add("sent");location.href="mailto:hello@vianneypostic.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body)});
 })();
 });
