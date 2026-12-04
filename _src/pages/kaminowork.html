@@ -1,6 +1,6 @@
 ---
 title: Kamino work – Vianney Postic
-description: Condensed case studies from Kamino, now Equativ: two product designs for a retail media platform, without figures or client data.
+description: Two product designs for a retail media platform, at Kamino (now Equativ).
 sticky: yes
 noindex: yes
 sitemap: no
@@ -101,13 +101,25 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 .uc:hover .t,.uc:focus-visible .t{color:var(--acc)}
 .uc:hover .t svg,.uc:focus-visible .t svg{transform:translate(2px,-2px)}
 .hubw{padding-bottom:5rem}
+.kl{list-style:none;margin:2.5rem 0 0;padding:0;max-width:40rem}
+.kl li{border-top:1px solid var(--rule)}.kl li:last-child{border-bottom:1px solid var(--rule)}
+.kl a{display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;align-items:baseline;padding:1.4rem 0;text-decoration:none;color:var(--ink);transition:color .25s}
+.kl a:hover,.kl a:focus-visible{color:var(--acc)}
+.kl .kt{font:500 1.5rem/1.2 "Literata",Georgia,serif;letter-spacing:-.01em}
+.kl .kd{grid-column:1;color:var(--mute);font-size:.98rem}
+.kl .kg{display:flex;gap:.35rem;grid-column:2;grid-row:1;justify-content:flex-end}
+.kl .kg em{font-style:normal;font-size:.58rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:rgba(74,74,72,.88);border-radius:999px;padding:.3rem .6rem;line-height:1;white-space:nowrap}
+@media(max-width:560px){.kl a{grid-template-columns:1fr}.kl .kg{grid-column:1;grid-row:auto;justify-content:flex-start}}
 .hubw .ucs{margin-top:2rem}
 @@main
 <main id="main"><div class="wrap cs hubw">
 <a class="back" href="index.html#work">← Selected work</a>
-<p class="kicker">Equativ (ex-Kamino Retail) · Condensed versions</p>
+<p class="kicker">Equativ (ex-Kamino Retail)</p>
 <h1>Kamino work</h1>
-<p class="lede">The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision. Two cases, from product definition to specs, in a shorter version: no figures, no client data.</p>
-<ul class="ucs"><li><a class="uc" href="kaminowork-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/kaminowork/card-smart-optimizations.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Recommendations</em></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="kaminowork-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/kaminowork/card-start-your-day.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Workflow</em></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul>
+<p class="lede">The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision. Two cases, from the problem to what shipped.</p>
+<ul class="kl">
+<li><a href="kaminowork-smart-optimizations.html"><span class="kt">Smart Optimizations</span><span class="kg"><em>AI</em><em>Recommendations</em></span><span class="kd">Turning alerts into one-click fixes</span></a></li>
+<li><a href="kaminowork-start-your-day.html"><span class="kt">Start Your Day</span><span class="kg"><em>AI</em><em>Workflow</em></span><span class="kd">A home page that tells AdOps where to act</span></a></li>
+</ul>
 </div></main>
 @@js

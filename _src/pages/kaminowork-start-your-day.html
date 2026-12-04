@@ -1,6 +1,6 @@
 ---
-title: Start Your Day (condensed) – Vianney Postic
-description: Condensed case study: the landing page of a retail media platform, without figures or client data.
+title: Start Your Day – Vianney Postic
+description: Case study: the landing page of a retail media platform, from morning summary to first action.
 sticky: yes
 noindex: yes
 sitemap: no
@@ -88,71 +88,45 @@ nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
 <div><dt>Company</dt><dd>Equativ (ex-Kamino Retail)</dd></div>
 <div><dt>Role</dt><dd>Staff Product Designer</dd></div>
 <div><dt>Year</dt><dd>2026</dd></div>
-<div><dt>Scope</dt><dd>Product definition, UX, specs</dd></div>
+<div><dt>Scope</dt><dd>UX design, with engineering and data science</dd></div>
 </dl>
 <div class="txt">
 <h2>Context</h2>
 <p>Kamino, now part of Equativ, is a retail media platform. AdOps and traffic managers run a growing number of campaigns on it, from sponsored products to guaranteed display, and the number keeps growing.</p>
 <p>The platform had no home page worth the name. Users entered through a campaign listing, then went looking for the campaign that needed them, in the platform and in other tools.</p>
 <h2>My role</h2>
-<p>I defined the page with the product team and designed it: the content of each section, the rules that keep them consistent, the states when data is missing, and the specs engineering built from.</p>
+<p>I designed the page with the product team: the content of each section, the rules that keep them consistent and the states when data is missing. I worked with the developers and the data team sprint by sprint, and I fitted the design to what each sprint could take.</p>
 <p>I joined as the eighth employee and founding designer, and built the design system these screens are made from.</p>
 <h2>The problem</h2>
 <p>Every morning started the same way: checking campaign health by hand, opening Jira and spreadsheets, and entering campaigns one by one, because that was the only way to reach the data. That fragmentation cost time, let anomalies go unnoticed, and turned some of them into avoidable make-goods, the free ad space a platform owes when it under-delivers.</p>
 <p>The goal was to push the critical information to the user on login, and to get them to a first action quickly. AdOps should spend their first minutes on this page to get oriented, then leave it.</p>
-</div>
-<figure><div class="img"><img src="work/kaminowork/syd-hub.webp" alt="Start your day page with an AI summary, a campaign search bar, a carousel of recommendation cards and three columns of campaign activities" loading="lazy"></div><figcaption>The page as the user lands on it: an AI summary and a search bar on top, the recommendation cards below, then the campaign activities for the days ahead. Sample data.</figcaption></figure>
-<div class="txt">
 <h2>Approach</h2>
 <p>The page gets the user oriented in a few minutes, then sends them to where the work happens. Four decisions follow from that.</p>
-</div>
-<div class="split">
-<div class="txt">
 <h3>Summarise yesterday in a sentence</h3>
 <p><b>Why.</b> With a table of metrics, the user does the analysis. They first want to know, within thirty seconds, whether yesterday needs their attention.</p>
 <p><b>What I did.</b> An AI-generated summary opens the page, pushed on login with no action required: a greeting, one sentence on the previous day and a direct link to the priority surface. It is generated each morning from the previous day's data only, which limits what the model can invent and matches what the data team could deliver as a daily batch. The tone is factual, balanced and calm. If the day went well, the summary says so and raises no alert. If a data source fails, it makes no claim about the affected campaigns and says plainly that data is unavailable.</p>
-<p><b>Effect.</b> The summary informs and does not prescribe. Prescribing is the job of the recommendation cards below it, so the two do not compete.</p>
-</div>
-<figure><div class="img"><img src="work/kaminowork/syd-summary.webp" alt="Good morning card with a two-sentence summary of yesterday, a button linking to the critical campaigns and a search field" loading="lazy"></div><figcaption>A greeting, a sentence on yesterday, one link. On a calm day it says it was calm.</figcaption></figure>
-</div>
-<div class="split">
-<div class="txt">
+<p><b>Effect.</b> The summary informs, and the recommendation cards below it tell the user what to do, so the two do not compete.</p>
 <h3>Find any campaign from the first keystroke</h3>
 <p><b>Why.</b> Reaching a campaign through a tabular listing was the slowest part of the old routine.</p>
 <p><b>What I did.</b> A search bar sits in the hero block. As soon as it is focused, before anything is typed, it lists the user's last campaigns with their type, mode and status. From the first character it searches by ID, name and brand. Choosing a result opens the campaign directly. A "Create campaign" button stays visible at all times, with the typed keyword pre-filled as the campaign name, and a search with no result says so.</p>
 <p><b>Effect.</b> The bar replaces the listing as the main way into a campaign, and the same component was designed to be reused on the other dashboards.</p>
-</div>
-<figure><div class="img"><img src="work/kaminowork/syd-search-bar.webp" alt="Two states of the search bar: last campaigns on focus, and autocomplete results for the letters Hearth with a Create campaign button" loading="lazy"></div><figcaption>Left: the last campaigns, shown on focus. Right: autocomplete from the first letters, with type, mode, status and a persistent way to create a campaign.</figcaption></figure>
-</div>
-<div class="split">
-<div class="txt">
 <h3>One view of the days ahead</h3>
 <p><b>Why.</b> Campaigns tend to go wrong at launch and at closeout: a launch that is not ready, a closeout that will land short.</p>
 <p><b>What I did.</b> Campaign activities shows three columns over a short horizon. "Starting soon, incomplete" lists campaigns still being configured, with those starting soonest first and a badge saying what is missing. "Starting soon, ready" confirms what is set. "Ending soon" shows the projected final delivery as a coloured percentage. One click opens the campaign. There are no filters on purpose, since the section is there for orientation.</p>
 <p><b>Effect.</b> The user can see which launches need a creative or a targeting fix, and which closeouts need a push, without opening a single campaign.</p>
-</div>
-<figure><div class="img"><img src="work/kaminowork/syd-campaign-activities.webp" alt="Three columns: starting soon incomplete, starting soon ready, and ending soon with projected delivery percentages" loading="lazy"></div><figcaption>Incomplete launches first, then the ones that are ready, then the closeouts with their projected delivery.</figcaption></figure>
-</div>
-<div class="split">
-<div class="txt">
 <h3>The full schedule, one click away</h3>
 <p><b>Why.</b> A short horizon is enough to act on and too short to plan.</p>
 <p><b>What I did.</b> "View full schedule" opens a modal over the page: a timeline centred on today, with campaigns grouped by status (programming, running, paused), a counter per group, a status filter and a choice of granularity. Closing it brings the user back to the page exactly as they left it. The modal is a first step: it is meant to give way to a dedicated planning view with a full Gantt chart and pre-booking by selecting a date range. That view was too large for the same sprints, so the modal is the version that fit.</p>
 <p><b>Effect.</b> The hub stays light, and the longer view exists without a navigation detour.</p>
-</div>
-<figure><div class="img"><img src="work/kaminowork/syd-schedule-modal.webp" alt="Campaign Schedule modal with a weekly timeline and campaigns grouped under Programming, Running and Paused" loading="lazy"></div><figcaption>The schedule modal: a weekly timeline centred on today, grouped by status.</figcaption></figure>
-</div>
-<div class="txt">
 <h2>Constraints and trade-offs</h2>
-<p>The summary depends on a daily batch pipeline owned by the data team. Before writing the failure states, I went through with them what a late or failed batch looks like. The result: it must degrade the page without blocking it. The other sections keep working and the summary says it has no data.</p>
+<p>The summary depends on a daily batch pipeline owned by the data team. Before drawing the failure states, I went through with them what a late or failed batch looks like. The result: it must degrade the page without blocking it. The other sections keep working and the summary says it has no data.</p>
 <p>Every section uses the same scope, the campaigns the user has marked as favourites. I reused the existing favourites mechanism, which kept it within the sprint, and made consistency a rule: when the summary mentions the number of campaigns ending soon, it must equal the count in the "Ending soon" column, with the same filter and the same horizon. One mismatch would make users distrust both.</p>
-<p>The spec held more than one release could take, so the scope was set with the developers, who sized each section against their sprints, and I drew the design to match. The core hub came first: the summary, the search bar and the three columns. Some questions were left open because they depended on data and usage we did not have yet: whether the summary should refresh during the day, when it is a daily batch today, and whether the page should adapt to the user&rsquo;s role.</p>
-</div>
-<div class="txt">
+<p>The whole page was more than one release could take, so we set the scope together. The developers sized each section against their sprints, and I drew the design to match. The core hub came first: the summary, the search bar and the three columns. Some questions were left open because they depended on data and usage we did not have yet: whether the summary should refresh during the day, when it is a daily batch today, and whether the page should adapt to the user&rsquo;s role.</p>
 <h2>What I learned</h2>
 <p><b>Every widget had to link to an action.</b> Each one shows how urgent it is and links to where the work happens. I left out metrics that only inform.</p>
 <p><b>The summary needed its own writing rules.</b> I wrote down when it celebrates, when it stays quiet and when it says it does not know. That took as much work as the layout, because a summary that raises an alert on a calm day gets ignored on the day it matters.</p>
 <p><b>Scope was a negotiation with the developers.</b> For each section I kept the part users read first and let the rest wait for a later sprint.</p>
 </div>
 </article></main>
+
 @@js
