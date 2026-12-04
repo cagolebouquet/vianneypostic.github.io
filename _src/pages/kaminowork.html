@@ -1,0 +1,113 @@
+---
+title: Kamino work – Vianney Postic
+description: Condensed case studies from Kamino, now Equativ: two product designs for a retail media platform, without figures or client data.
+sticky: yes
+noindex: yes
+sitemap: no
+path: kaminowork.html
+---
+@@css
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{padding-bottom:1.75rem}
+nav{display:flex;gap:1.75rem;align-items:baseline}
+nav a,nav summary{color:var(--mute);text-decoration:none;cursor:pointer;list-style:none}
+nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
+.cs{padding:3rem 1.5rem 5rem}
+.cs .back{display:inline-block;color:var(--mute);text-decoration:none;font-size:.95rem;margin-bottom:2.5rem}
+.cs .back:hover{color:var(--acc)}
+.cs .kicker{color:var(--acc);font-weight:500;margin:0 0 .75rem}
+.cs h1{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 1.25rem;max-width:18ch}
+.cs .lede{font-size:1.2rem;line-height:1.55;color:var(--mute);max-width:40rem;margin:0 0 2.5rem}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem 2rem;margin:0 0 3rem;padding:1.5rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.meta dt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 .35rem}
+.meta dd{margin:0}
+.cs figure{margin:2.5rem 0}
+.cs figure .img{border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.cs figure img{display:block;width:100%;height:auto}
+.cs figcaption{color:var(--mute);font-size:.9rem;margin-top:.75rem}
+.txt{max-width:40rem;margin:0 auto 0 0}
+.cs h2{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.015em;line-height:1.2;margin:4rem 0 1rem}
+.cs h3{font-family:"Literata",Georgia,serif;font-weight:600;font-size:1.25rem;letter-spacing:-.01em;margin:2.25rem 0 .75rem}
+:root{--band:#EFE6D4}
+:root[data-theme=dark]{--band:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.glance,.band{background:var(--band);border-radius:14px;padding:2rem 2rem 2.25rem;margin:0 0 1rem}
+.band{margin:4rem 0}
+.band h2{margin:0 0 .5rem}
+.band .lab{color:var(--mute);margin:0 0 1.5rem}
+.band .res{margin:0}
+.band .res div{border-top:0;padding-top:0}
+.band .res b{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:.6rem}
+.band .res3{grid-template-columns:repeat(3,1fr)}
+.band .res2{grid-template-columns:repeat(2,1fr);max-width:32rem}
+.band hr{border:0;border-top:1px solid var(--rule);margin:2rem 0 1.5rem}
+.band .caveat{margin:1.5rem 0 0;color:var(--mute);max-width:36rem}
+.notes{margin:-2.9rem 0 3rem!important;max-width:36rem}.notes p{margin:0 0 .3rem!important;color:var(--mute);font-size:.8rem;line-height:1.5}
+.glance .kicker{margin:0 0 1.5rem}
+.glance .res{margin:0}
+.glance .res div{border-top:0;padding-top:0}
+.glance .res b{font-size:clamp(2.4rem,4.4vw,3.6rem);white-space:nowrap;margin-bottom:.6rem}
+.cs figure .img{background:color-mix(in srgb,var(--ink) 5%,var(--bg));border:0;border-radius:14px;padding:1.25rem}
+.cs figure img{border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.09)}
+.split{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start;margin:4rem 0}
+.split .txt{position:sticky;top:2rem}
+.split .txt h3{margin-top:0}
+.split figure{margin:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;margin:4rem 0 0}
+.duo figure{margin:0}
+@media(max-width:760px){.split,.duo{grid-template-columns:1fr;gap:1.5rem;margin:3rem 0}.split .txt{position:static}.glance,.band{padding:1.5rem 1.25rem}.band .res3{grid-template-columns:repeat(2,1fr)}.cs figure .img{padding:.75rem}}
+.cs p{line-height:1.7;margin:0 0 1.1rem}
+.cs .txt a{color:var(--acc)}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
+.res div{border-top:2px solid var(--acc);padding-top:.9rem}
+.res b{display:block;font-family:"Literata",Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:600;letter-spacing:-.02em;line-height:1;color:var(--acc);margin-bottom:.5rem}
+.res span{color:var(--mute);font-size:.95rem;line-height:1.4;display:block}
+.pull{border-left:2px solid var(--acc);padding:.25rem 0 .25rem 1.25rem;margin:2rem 0;font-family:"Literata",Georgia,serif;font-size:1.25rem;line-height:1.5;max-width:36rem}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.85rem 1.6rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}
+.cta span{position:relative}
+.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.cta .ar{position:relative;width:1.15em;height:1.15em;transition:transform .25s ease}
+.cta:hover,.cta:focus-visible{color:var(--btn)}
+.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+@media(max-width:760px){header .wrap{gap:.9rem}nav{gap:1rem}.meta,.res{grid-template-columns:repeat(2,1fr)}.cs{padding-top:2rem}.cs h2{margin-top:3rem}}
+
+.flow{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:2rem;border-radius:14px;background:color-mix(in srgb,var(--ink) 5%,var(--bg))}
+.flow .ar{color:var(--mute);font-size:1.4rem}.flow .outs{display:flex;flex-direction:column;gap:.5rem}
+.st{display:inline-block;padding:.3rem .75rem;border-radius:6px;font-size:.9rem;font-weight:500;color:#fff;background:#6b7280}
+.st.p{background:#7c5cd6}.st.v{background:#1f9d6a}.st.pv{background:#1f9d6a;opacity:.7}.st.r{background:#e5322d}.st.e{background:#8a919c}
+.ph{border:1.5px dashed var(--rule);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute);min-height:15rem;padding:2rem;font-size:.95rem}
+
+.ucs{display:flex;flex-wrap:wrap;gap:1.25rem;list-style:none;margin:1.5rem 0 0;padding:0}
+.uc{display:block;width:12rem;color:var(--ink);text-decoration:none}
+.uc .th{position:relative;display:block;aspect-ratio:4/3;padding:8px;transition:transform .3s ease}
+.uc .th .fr{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.uc .th .fr path{fill:none;stroke:color-mix(in srgb,var(--ink) 30%,var(--bg));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.uc:hover .th .fr path,.uc:focus-visible .th .fr path{stroke:var(--acc)}
+.uc .th img{display:block;width:100%;height:100%;object-fit:cover;border-radius:7px}
+.uc .ty{display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;box-sizing:border-box;border-radius:7px;padding:.9rem 1rem;background:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.uc .ty b{font:500 3.2rem/1 "Literata",Georgia,serif;letter-spacing:-.03em}
+.uc .ty i{display:flex;gap:.35rem;font-style:normal}
+.uc .ty u{width:1.1rem;height:1.1rem;border-radius:50%;background:var(--acc);opacity:.85;text-decoration:none}
+.uc .ty u:nth-child(2){opacity:.55}.uc .ty u:nth-child(3){opacity:.3}.uc .ty u:nth-child(4){background:var(--ink);opacity:.8}
+.uc .ty small{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.uc .t{display:flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.95rem;font-weight:500;transition:color .25s}
+.uc .t svg{width:.9em;height:.9em;transition:transform .25s ease}
+.uc.s{cursor:default}.uc.s:hover .th{transform:none}.uc.s .t{display:block}.uc .t small{display:block;font-weight:400;font-size:.82rem;line-height:1.35;color:var(--mute);margin-top:.15rem}
+.uc .th img{object-fit:cover;object-position:top left;border:1px solid var(--rule);box-sizing:border-box;background:#fff}
+.uc .tags{position:absolute;left:15px;bottom:15px;right:15px;display:flex;flex-wrap:nowrap;gap:.3rem}
+.uc .tags em{font-style:normal;font-size:.58rem;line-height:1;font-weight:600;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;color:#fff;background:rgba(74,74,72,.88);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.34rem .52rem;box-shadow:none}
+.uc:hover .th,.uc:focus-visible .th{transform:translateY(-3px)}
+.uc:hover .t,.uc:focus-visible .t{color:var(--acc)}
+.uc:hover .t svg,.uc:focus-visible .t svg{transform:translate(2px,-2px)}
+.hubw{padding-bottom:5rem}
+.hubw .ucs{margin-top:2rem}
+@@main
+<main id="main"><div class="wrap cs hubw">
+<a class="back" href="index.html#work">← Selected work</a>
+<p class="kicker">Equativ (ex-Kamino Retail) · Condensed versions</p>
+<h1>Kamino work</h1>
+<p class="lede">The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision. Two cases, from product definition to specs, in a shorter version: no figures, no client data.</p>
+<ul class="ucs"><li><a class="uc" href="kaminowork-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/kaminowork/card-smart-optimizations.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Recommendations</em></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="kaminowork-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/kaminowork/card-start-your-day.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Workflow</em></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul>
+</div></main>
+@@js

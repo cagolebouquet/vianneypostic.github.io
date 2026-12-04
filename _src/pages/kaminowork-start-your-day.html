@@ -1,0 +1,158 @@
+---
+title: Start Your Day (condensed) – Vianney Postic
+description: Condensed case study: the landing page of a retail media platform, without figures or client data.
+sticky: yes
+noindex: yes
+sitemap: no
+path: kaminowork-start-your-day.html
+---
+@@css
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{padding-bottom:1.75rem}
+nav{display:flex;gap:1.75rem;align-items:baseline}
+nav a,nav summary{color:var(--mute);text-decoration:none;cursor:pointer;list-style:none}
+nav a:hover,nav summary:hover,nav [aria-current]{color:var(--acc)}
+.cs{padding:3rem 1.5rem 5rem}
+.cs .back{display:inline-block;color:var(--mute);text-decoration:none;font-size:.95rem;margin-bottom:2.5rem}
+.cs .back:hover{color:var(--acc)}
+.cs .kicker{color:var(--acc);font-weight:500;margin:0 0 .75rem}
+.cs h1{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 1.25rem;max-width:18ch}
+.cs .lede{font-size:1.2rem;line-height:1.55;color:var(--mute);max-width:40rem;margin:0 0 2.5rem}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem 2rem;margin:0 0 3rem;padding:1.5rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.meta dt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 .35rem}
+.meta dd{margin:0}
+.cs figure{margin:2.5rem 0}
+.cs figure .img{border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.cs figure img{display:block;width:100%;height:auto}
+.cs figcaption{color:var(--mute);font-size:.9rem;margin-top:.75rem}
+.txt{max-width:40rem;margin:0 auto 0 0}
+.cs h2{font-family:"Literata",Georgia,serif;font-weight:600;font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.015em;line-height:1.2;margin:4rem 0 1rem}
+.cs h3{font-family:"Literata",Georgia,serif;font-weight:600;font-size:1.25rem;letter-spacing:-.01em;margin:2.25rem 0 .75rem}
+:root{--band:#EFE6D4}
+:root[data-theme=dark]{--band:color-mix(in srgb,var(--acc) 9%,var(--bg))}
+.glance,.band{background:var(--band);border-radius:14px;padding:2rem 2rem 2.25rem;margin:0 0 1rem}
+.band{margin:4rem 0}
+.band h2{margin:0 0 .5rem}
+.band .lab{color:var(--mute);margin:0 0 1.5rem}
+.band .res{margin:0}
+.band .res div{border-top:0;padding-top:0}
+.band .res b{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:.6rem}
+.band .res3{grid-template-columns:repeat(3,1fr)}
+.band .res2{grid-template-columns:repeat(2,1fr);max-width:32rem}
+.band hr{border:0;border-top:1px solid var(--rule);margin:2rem 0 1.5rem}
+.band .caveat{margin:1.5rem 0 0;color:var(--mute);max-width:36rem}
+.notes{margin:-2.9rem 0 3rem!important;max-width:36rem}.notes p{margin:0 0 .3rem!important;color:var(--mute);font-size:.8rem;line-height:1.5}
+.glance .kicker{margin:0 0 1.5rem}
+.glance .res{margin:0}
+.glance .res div{border-top:0;padding-top:0}
+.glance .res b{font-size:clamp(2.4rem,4.4vw,3.6rem);white-space:nowrap;margin-bottom:.6rem}
+.cs figure .img{background:color-mix(in srgb,var(--ink) 5%,var(--bg));border:0;border-radius:14px;padding:1.25rem}
+.cs figure img{border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.09)}
+.split{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start;margin:4rem 0}
+.split .txt{position:sticky;top:2rem}
+.split .txt h3{margin-top:0}
+.split figure{margin:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;margin:4rem 0 0}
+.duo figure{margin:0}
+@media(max-width:760px){.split,.duo{grid-template-columns:1fr;gap:1.5rem;margin:3rem 0}.split .txt{position:static}.glance,.band{padding:1.5rem 1.25rem}.band .res3{grid-template-columns:repeat(2,1fr)}.cs figure .img{padding:.75rem}}
+.cs p{line-height:1.7;margin:0 0 1.1rem}
+.cs .txt a{color:var(--acc)}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
+.res div{border-top:2px solid var(--acc);padding-top:.9rem}
+.res b{display:block;font-family:"Literata",Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:600;letter-spacing:-.02em;line-height:1;color:var(--acc);margin-bottom:.5rem}
+.res span{color:var(--mute);font-size:.95rem;line-height:1.4;display:block}
+.pull{border-left:2px solid var(--acc);padding:.25rem 0 .25rem 1.25rem;margin:2rem 0;font-family:"Literata",Georgia,serif;font-size:1.25rem;line-height:1.5;max-width:36rem}
+.cta{display:inline-flex;position:relative;align-items:center;gap:.6rem;padding:.85rem 1.6rem;color:var(--ink);text-decoration:none;font-weight:500;transition:color .25s}
+.cta span{position:relative}
+.cta .ob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta .ob path{fill:transparent;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.cta .ar{position:relative;width:1.15em;height:1.15em;transition:transform .25s ease}
+.cta:hover,.cta:focus-visible{color:var(--btn)}
+.cta:hover .ob path,.cta:focus-visible .ob path{fill:var(--acc);stroke:var(--acc)}
+.cta:hover .ar,.cta:focus-visible .ar{transform:translate(2px,-2px)}
+@media(max-width:760px){header .wrap{gap:.9rem}nav{gap:1rem}.meta,.res{grid-template-columns:repeat(2,1fr)}.cs{padding-top:2rem}.cs h2{margin-top:3rem}}
+
+.flow{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:2rem;border-radius:14px;background:color-mix(in srgb,var(--ink) 5%,var(--bg))}
+.flow .ar{color:var(--mute);font-size:1.4rem}.flow .outs{display:flex;flex-direction:column;gap:.5rem}
+.st{display:inline-block;padding:.3rem .75rem;border-radius:6px;font-size:.9rem;font-weight:500;color:#fff;background:#6b7280}
+.st.p{background:#7c5cd6}.st.v{background:#1f9d6a}.st.pv{background:#1f9d6a;opacity:.7}.st.r{background:#e5322d}.st.e{background:#8a919c}
+.ph{border:1.5px dashed var(--rule);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute);min-height:15rem;padding:2rem;font-size:.95rem}
+
+@@main
+<main id="main"><article class="wrap cs">
+<a class="back" href="kaminowork.html">← Kamino work</a>
+<p class="kicker">Case study · Landing page and AI summary</p>
+<h1>A home page that tells AdOps where to act</h1>
+<p class="lede">AdOps used to land on a campaign listing and spend the first part of every morning checking campaigns, tickets and spreadsheets. I designed Start Your Day, the landing page that summarises yesterday with AI, shows what is about to launch or end, and sends the user straight to the place where the work happens.</p>
+<dl class="meta">
+<div><dt>Company</dt><dd>Equativ (ex-Kamino Retail)</dd></div>
+<div><dt>Role</dt><dd>Staff Product Designer</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Scope</dt><dd>Product definition, UX, specs</dd></div>
+</dl>
+<div class="txt">
+<h2>Context</h2>
+<p>Kamino, now part of Equativ, is a retail media platform. AdOps and traffic managers run a growing number of campaigns on it, from sponsored products to guaranteed display, and the number keeps growing.</p>
+<p>The platform had no home page worth the name. Users entered through a campaign listing, then went looking for the campaign that needed them, in the platform and in other tools.</p>
+<h2>My role</h2>
+<p>I defined the page with the product team and designed it: the content of each section, the rules that keep them consistent, the states when data is missing, and the specs engineering built from.</p>
+<p>I joined as the eighth employee and founding designer, and built the design system these screens are made from.</p>
+<h2>The problem</h2>
+<p>Every morning started the same way: checking campaign health by hand, opening Jira and spreadsheets, and entering campaigns one by one, because that was the only way to reach the data. That fragmentation cost time, let anomalies go unnoticed, and turned some of them into avoidable make-goods, the free ad space a platform owes when it under-delivers.</p>
+<p>The goal was to push the critical information to the user on login, and to get them to a first action quickly. AdOps should spend their first minutes on this page to get oriented, then leave it.</p>
+</div>
+<figure><div class="img"><img src="work/kaminowork/syd-hub.webp" alt="Start your day page with an AI summary, a campaign search bar, a carousel of recommendation cards and three columns of campaign activities" loading="lazy"></div><figcaption>The page as the user lands on it: an AI summary and a search bar on top, the recommendation cards below, then the campaign activities for the days ahead. Sample data.</figcaption></figure>
+<div class="txt">
+<h2>Approach</h2>
+<p>The page gets the user oriented in a few minutes, then sends them to where the work happens. Four decisions follow from that.</p>
+</div>
+<div class="split">
+<div class="txt">
+<h3>Summarise yesterday in a sentence</h3>
+<p><b>Why.</b> With a table of metrics, the user does the analysis. They first want to know, within thirty seconds, whether yesterday needs their attention.</p>
+<p><b>What I did.</b> An AI-generated summary opens the page, pushed on login with no action required: a greeting, one sentence on the previous day and a direct link to the priority surface. It is generated each morning from the previous day's data only, which limits what the model can invent and matches what the data team could deliver as a daily batch. The tone is factual, balanced and calm. If the day went well, the summary says so and raises no alert. If a data source fails, it makes no claim about the affected campaigns and says plainly that data is unavailable.</p>
+<p><b>Effect.</b> The summary informs and does not prescribe. Prescribing is the job of the recommendation cards below it, so the two do not compete.</p>
+</div>
+<figure><div class="img"><img src="work/kaminowork/syd-summary.webp" alt="Good morning card with a two-sentence summary of yesterday, a button linking to the critical campaigns and a search field" loading="lazy"></div><figcaption>A greeting, a sentence on yesterday, one link. On a calm day it says it was calm.</figcaption></figure>
+</div>
+<div class="split">
+<div class="txt">
+<h3>Find any campaign from the first keystroke</h3>
+<p><b>Why.</b> Reaching a campaign through a tabular listing was the slowest part of the old routine.</p>
+<p><b>What I did.</b> A search bar sits in the hero block. As soon as it is focused, before anything is typed, it lists the user's last campaigns with their type, mode and status. From the first character it searches by ID, name and brand. Choosing a result opens the campaign directly. A "Create campaign" button stays visible at all times, with the typed keyword pre-filled as the campaign name, and a search with no result says so.</p>
+<p><b>Effect.</b> The bar replaces the listing as the main way into a campaign, and the same component was designed to be reused on the other dashboards.</p>
+</div>
+<figure><div class="img"><img src="work/kaminowork/syd-search-bar.webp" alt="Two states of the search bar: last campaigns on focus, and autocomplete results for the letters Hearth with a Create campaign button" loading="lazy"></div><figcaption>Left: the last campaigns, shown on focus. Right: autocomplete from the first letters, with type, mode, status and a persistent way to create a campaign.</figcaption></figure>
+</div>
+<div class="split">
+<div class="txt">
+<h3>One view of the days ahead</h3>
+<p><b>Why.</b> Campaigns tend to go wrong at launch and at closeout: a launch that is not ready, a closeout that will land short.</p>
+<p><b>What I did.</b> Campaign activities shows three columns over a short horizon. "Starting soon, incomplete" lists campaigns still being configured, with those starting soonest first and a badge saying what is missing. "Starting soon, ready" confirms what is set. "Ending soon" shows the projected final delivery as a coloured percentage. One click opens the campaign. There are no filters on purpose, since the section is there for orientation.</p>
+<p><b>Effect.</b> The user can see which launches need a creative or a targeting fix, and which closeouts need a push, without opening a single campaign.</p>
+</div>
+<figure><div class="img"><img src="work/kaminowork/syd-campaign-activities.webp" alt="Three columns: starting soon incomplete, starting soon ready, and ending soon with projected delivery percentages" loading="lazy"></div><figcaption>Incomplete launches first, then the ones that are ready, then the closeouts with their projected delivery.</figcaption></figure>
+</div>
+<div class="split">
+<div class="txt">
+<h3>The full schedule, one click away</h3>
+<p><b>Why.</b> A short horizon is enough to act on and too short to plan.</p>
+<p><b>What I did.</b> "View full schedule" opens a modal over the page: a timeline centred on today, with campaigns grouped by status (programming, running, paused), a counter per group, a status filter and a choice of granularity. Closing it brings the user back to the page exactly as they left it. The modal is a first step: it is meant to give way to a dedicated planning view with a full Gantt chart and pre-booking by selecting a date range. That view was too large for the same sprints, so the modal is the version that fit.</p>
+<p><b>Effect.</b> The hub stays light, and the longer view exists without a navigation detour.</p>
+</div>
+<figure><div class="img"><img src="work/kaminowork/syd-schedule-modal.webp" alt="Campaign Schedule modal with a weekly timeline and campaigns grouped under Programming, Running and Paused" loading="lazy"></div><figcaption>The schedule modal: a weekly timeline centred on today, grouped by status.</figcaption></figure>
+</div>
+<div class="txt">
+<h2>Constraints and trade-offs</h2>
+<p>The summary depends on a daily batch pipeline owned by the data team. Before writing the failure states, I went through with them what a late or failed batch looks like. The result: it must degrade the page without blocking it. The other sections keep working and the summary says it has no data.</p>
+<p>Every section uses the same scope, the campaigns the user has marked as favourites. I reused the existing favourites mechanism, which kept it within the sprint, and made consistency a rule: when the summary mentions the number of campaigns ending soon, it must equal the count in the "Ending soon" column, with the same filter and the same horizon. One mismatch would make users distrust both.</p>
+<p>The spec held more than one release could take, so the scope was set with the developers, who sized each section against their sprints, and I drew the design to match. The core hub came first: the summary, the search bar and the three columns. Some questions were left open because they depended on data and usage we did not have yet: whether the summary should refresh during the day, when it is a daily batch today, and whether the page should adapt to the user&rsquo;s role.</p>
+</div>
+<div class="txt">
+<h2>What I learned</h2>
+<p><b>Every widget had to link to an action.</b> Each one shows how urgent it is and links to where the work happens. I left out metrics that only inform.</p>
+<p><b>The summary needed its own writing rules.</b> I wrote down when it celebrates, when it stays quiet and when it says it does not know. That took as much work as the layout, because a summary that raises an alert on a calm day gets ignored on the day it matters.</p>
+<p><b>Scope was a negotiation with the developers.</b> For each section I kept the part users read first and let the rest wait for a later sprint.</p>
+</div>
+</article></main>
+@@js
