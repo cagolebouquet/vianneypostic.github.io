@@ -82,6 +82,22 @@ header .wrap{gap:.9rem}nav{gap:1rem}
 .alt{display:table;margin:1.25rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
+.uc .nda{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .8rem;border-radius:999px;background:rgba(74,74,72,.9);color:#fff;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.uc .nda svg{width:.95em;height:.95em}
+.proj .ndan{margin:.9rem 0 0;font-weight:600;color:var(--ink)}
+.ndan .alt{display:inline-flex;align-items:center;gap:.35rem;margin:0 0 0 .35rem;padding:0 0 1px;background:none;border:0;border-bottom:1px solid var(--rule);font:inherit;font-weight:500;cursor:pointer}
+.ndan .alt svg{width:.95em;height:.95em;transition:transform .25s ease}.ndan .alt:hover svg{transform:translateX(3px)}
+.rq{border:1px solid var(--rule);border-radius:10px;padding:1.75rem;max-width:26rem;width:calc(100% - 2rem);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.rq::backdrop{background:rgba(27,26,24,.5)}
+.rq h3{font:500 1.5rem/1.15 "Literata",Georgia,serif;letter-spacing:-.01em;margin:0 0 .5rem}
+.rq p{margin:0 0 1.1rem;color:var(--mute);font-size:.95rem;line-height:1.5}
+.rq label{display:block;font-size:.85rem;font-weight:500;margin:0 0 .3rem}
+.rq input{width:100%;box-sizing:border-box;padding:.65rem .8rem;border:1px solid var(--rule);border-radius:6px;background:transparent;color:var(--ink);font:inherit;margin:0 0 .9rem}
+.rq .co{display:none}.rq .co.on{display:block}
+.rq .row{display:flex;gap:.75rem;align-items:center;justify-content:flex-end;margin-top:.25rem}
+.rq .go{padding:.6rem 1.2rem;border:0;border-radius:6px;background:var(--acc);color:var(--btn);font:inherit;font-weight:500;cursor:pointer}
+.rq .x{background:none;border:0;color:var(--mute);font:inherit;cursor:pointer}
+.rq .ok{display:none;margin:0}.rq.sent .ok{display:block}.rq.sent form{display:none}
 @@main
 <main>
 <div class="wrap">
@@ -101,7 +117,7 @@ header .wrap{gap:.9rem}nav{gap:1rem}
   <h2>Selected work</h2>
   <article class="proj">
     <span class="num">01</span>
-    <div><div class="hd"><h3>Equativ<span class="aka">(Ex-Kamino Retail)</span></h3></div><p>The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision.</p><ul class="ucs"><li><a class="uc" href="work-kamino-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/smart-optimizations.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Recommendations</em></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-kamino-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/start-your-day.webp" alt="" loading="lazy" width="720" height="540"><span class="tags"><em>AI</em><em>Workflow</em></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
+    <div><div class="hd"><h3>Equativ<span class="aka">(Ex-Kamino Retail)</span></h3></div><p>The next generation retail media platform. Dense data, complex workflows, high financial stakes behind every decision.</p><p class="ndan"><b>Cases under NDA.</b> <button type="button" class="alt req" id="reqbtn">Request access <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></p><ul class="ucs"><li><a class="uc" href="work-kamino-smart-optimizations.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/smart-optimizations.webp" alt="" loading="lazy" width="720" height="540"><span class="nda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Under NDA</span><span class="tags"><em>AI</em><em>Recommendations</em></span></span><span class="t">Smart Optimizations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li><li><a class="uc" href="work-kamino-start-your-day.html"><span class="th"><svg class="fr" aria-hidden="true"><path d=""/></svg><img src="work/cards/start-your-day.webp" alt="" loading="lazy" width="720" height="540"><span class="nda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Under NDA</span><span class="tags"><em>AI</em><em>Workflow</em></span></span><span class="t">Start Your Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li></ul></div>
     <div class="side"><span class="role">Staff Product Designer</span><span class="yrs">2023 – 2026</span></div>
   </article>
   <article class="proj">
@@ -120,5 +136,25 @@ header .wrap{gap:.9rem}nav{gap:1rem}
 
 </div>
 </main>
+<dialog class="rq" id="rq" aria-labelledby="rqt"><form method="dialog" id="rqf"><h3 id="rqt">Request access</h3><p>The Equativ cases are under NDA. Leave your work email and I will send you the password.</p><label for="rqm">Work email</label><input id="rqm" type="email" required autocomplete="email" placeholder="name@company.com"><div class="co" id="rqcw"><label for="rqc">Company</label><input id="rqc" type="text" autocomplete="organization" placeholder="Your company"></div><div class="row"><button type="button" class="x" id="rqx">Cancel</button><button type="submit" class="go">Send request</button></div></form><p class="ok" id="rqok">Thank you. Your email app should open with the request ready to send.</p></dialog>
 @@js
 
+<script>
+window.addEventListener("DOMContentLoaded",function(){
+(function(){
+var b=document.getElementById("reqbtn"),d=document.getElementById("rq");if(!b||!d||!d.showModal)return;
+var f=document.getElementById("rqf"),m=document.getElementById("rqm"),cw=document.getElementById("rqcw"),c=document.getElementById("rqc");
+var FREE=" gmail googlemail hotmail outlook live msn yahoo ymail icloud me mac aol proton protonmail pm gmx free orange wanadoo laposte sfr neuf bbox yandex mail zoho fastmail hey ";
+var ENDPOINT="";/* optional: a form service URL (Formspree, Web3Forms...) to send the request automatically */
+function company(e){var h=(e.split("@")[1]||"").toLowerCase().split(".");if(h.length<2)return "";var n=h.length>2&&" co com org net ac gov ".indexOf(" "+h[h.length-2]+" ")>-1?h[h.length-3]:h[h.length-2];if(FREE.indexOf(" "+n+" ")>-1)return "";return n.charAt(0).toUpperCase()+n.slice(1)}
+b.addEventListener("click",function(){d.classList.remove("sent");d.showModal();m.focus()});
+document.getElementById("rqx").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});
+m.addEventListener("input",function(){var free=m.value.indexOf("@")>0&&m.value.split("@")[1].indexOf(".")>0&&!company(m.value);cw.classList.toggle("on",free)});
+f.addEventListener("submit",function(e){e.preventDefault();var em=m.value.trim(),co=company(em)||c.value.trim()||"[company]";
+var sub="Equativ cases access request",body="Hi, I'm a recruiter from "+co+", I would like access to these cases.\n\n"+em;
+if(ENDPOINT){fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({email:em,company:co,_subject:sub,message:body})}).then(function(){d.classList.add("sent");d.querySelector(".ok").textContent="Thank you. I will get back to you shortly."}).catch(function(){location.href="mailto:hello@vianneypostic.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body)});return}
+d.classList.add("sent");location.href="mailto:hello@vianneypostic.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body)});
+})();
+});
+</script>
