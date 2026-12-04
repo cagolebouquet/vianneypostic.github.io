@@ -58,11 +58,37 @@ def fill(tpl, vals):
         tpl = tpl.replace('{{%s}}' % k, v)
     return tpl
 
+
+def encrypt_page(html, name):
+    """Embed the page's images, then encrypt the whole page with StatiCrypt (AES-256, decrypted in the browser)."""
+    import base64, mimetypes, subprocess, tempfile, shutil
+    def emb(m):
+        f = os.path.join(SRC, 'private', m.group(1))
+        if not os.path.isfile(f): return m.group(0)
+        return 'src="data:%s;base64,%s"' % (mimetypes.guess_type(f)[0], base64.b64encode(open(f, 'rb').read()).decode())
+    html = re.sub(r'src="(work/[^"]+)"', emb, html)
+    tmp = tempfile.mkdtemp()
+    src = os.path.join(tmp, name); open(src, 'w', encoding='utf-8').write(html)
+    cmd = ['npx', '--prefix', os.environ.get('STATICRYPT_DIR', '/home/claude/sc'), 'staticrypt', src, '-p', os.environ['PAGE_PASSWORD'],
+           '-d', os.path.join(tmp, 'out'), '-c', '_src/staticrypt.json', '--short', '--remember', '30',
+           '--template-title', 'Case study, password protected',
+           '--template-instructions', 'This case study contains details shared with care. Enter the password I sent you to read it, or write to hello@vianneypostic.com.',
+           '--template-button', 'Open', '--template-placeholder', 'Password', '--template-remember', 'Remember me on this device',
+           '--template-color-primary', '#2d5a4d', '--template-color-secondary', '#f7f4ee']
+    subprocess.run(cmd, check=True, capture_output=True, cwd=os.path.dirname(SRC))
+    out = open(os.path.join(tmp, 'out', name), encoding='utf-8').read()
+    shutil.rmtree(tmp)
+    out = out.replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow">', 1)
+    return out
+
 pages = []
-for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
+PW = os.environ.get('PAGE_PASSWORD')  # password of the pages marked encrypt: yes (sources live in _src/private, never committed in clear)
+for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html')) + glob.glob(os.path.join(SRC, 'private', 'pages', '*.html'))):
     meta, parts = parse(p)
     name = os.path.basename(p)
     if name[:-5] in HIDDEN: continue
+    if meta.get('encrypt') == 'yes' and not PW:
+        print('skipped (set PAGE_PASSWORD):', name); continue
     base = meta.get('base', '')
     url = SITE + ('' if name == 'index.html' else name[:-5]) if meta.get('canonical', 'yes') == 'yes' else ''
     cur = lambda n: ' aria-current="page"' if name == n + '.html' else ''
@@ -101,6 +127,8 @@ for p in sorted(glob.glob(os.path.join(SRC, 'pages', '*.html'))):
     if meta.get('canonical') == 'no':
         html = re.sub(r'<link rel="canonical" href="">\n?', '', html)
         html = re.sub(r'<meta property="og:url" content="">\n?', '', html)
+    if meta.get('encrypt') == 'yes':
+        html = encrypt_page(html, name)
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(html)
     if meta.get('sitemap', 'yes') == 'yes':
         pages.append(url)
